@@ -119,6 +119,8 @@ python -m http.server 8000
 
 配合 GitHub Pages（目录选 `/ (root)`，前端入口 `/web/`）即可获得公网访问地址。
 
+**线上地址（已部署）**：<https://mr-prjt.github.io/PR-MIRROR2/>（根路径自动跳转到 `web/`）。
+
 ## 维护指南
 
 - **加/改课题组**：编辑 `data/groups.json`（一个组一条：groupId、piName、
