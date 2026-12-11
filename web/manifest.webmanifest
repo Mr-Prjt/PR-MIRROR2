@@ -1,0 +1,16 @@
+{
+  "name": "OptoDaily · 每日光电文献速递",
+  "short_name": "OptoDaily",
+  "description": "每日光电文献速递：OLED / QLED / LED / 太阳能电池方向的课题组动态，带中文翻译与影响因子筛选。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#4f46e5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

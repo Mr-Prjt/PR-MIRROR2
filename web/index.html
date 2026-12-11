@@ -2,20 +2,30 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>OptoDaily · 每日光电文献速递</title>
+  <meta name="description" content="每日光电文献速递：OLED / QLED / LED / 太阳能电池方向的课题组动态，带中文翻译与影响因子筛选。">
+  <!-- PWA：可加到手机桌面、离线打开 -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="OptoDaily">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
   <!-- 样式全部本地化：不依赖境外 CDN（Tailwind 已预编译为本地文件） -->
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="tailwind.css">
-  <!-- Supabase 仅云端收藏模式需要；加载失败自动降级本地模式，不影响页面 -->
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <!-- 手机端专用布局：最后加载，只在窄屏生效，不影响电脑端 -->
+  <link rel="stylesheet" href="mobile.css">
 </head>
 <body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col">
 
   <!-- 顶部导航 -->
   <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center gap-3">
-      <div class="flex items-center gap-2 mr-2">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center gap-3 header-inner">
+      <div class="flex items-center gap-2 mr-2 brand-block">
         <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-lg">O</div>
         <div>
           <div class="font-bold text-lg leading-tight">OptoDaily</div>
@@ -49,8 +59,34 @@
     <!-- 列表视图（Hash 路由 #/paper/<id> 进入详情时整体隐藏，返回时原样恢复含滚动位置） -->
     <div id="list-view">
 
-    <!-- 筛选栏 -->
-    <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 mb-5 space-y-3">
+    <!-- 手机端工具栏：搜索 + 筛选入口 + 领域横滑条（电脑端隐藏） -->
+    <div id="m-toolbar" class="mobile-only">
+      <div class="m-search-row">
+        <div class="m-search-box">
+          <svg class="m-search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 21l-4.35-4.35M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16z"/></svg>
+          <input id="m-search" type="search" inputmode="search" enterkeyhint="search"
+                 placeholder="搜索标题 / 摘要 / 作者 / 期刊" autocomplete="off">
+          <button id="m-search-clear" class="m-search-clear hidden" aria-label="清空搜索">×</button>
+        </div>
+        <button id="m-filter-btn" class="m-filter-btn" aria-label="打开筛选">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+          <span>筛选</span>
+          <span id="m-filter-count" class="m-filter-count hidden">0</span>
+        </button>
+      </div>
+
+      <div id="m-cat-tabs" class="m-cat-scroll">
+        <button data-cat="" class="m-cat">全部 <span class="m-cat-count" data-count-for=""></span></button>
+        <button data-cat="QLED" class="m-cat">QLED <span class="m-cat-count" data-count-for="QLED"></span></button>
+        <button data-cat="OLED" class="m-cat">OLED <span class="m-cat-count" data-count-for="OLED"></span></button>
+        <button data-cat="LED" class="m-cat">LED <span class="m-cat-count" data-count-for="LED"></span></button>
+        <button data-cat="太阳能电池" class="m-cat">太阳能电池 <span class="m-cat-count" data-count-for="太阳能电池"></span></button>
+        <button data-cat="其他前沿" class="m-cat">其他前沿 <span class="m-cat-count" data-count-for="其他前沿"></span></button>
+      </div>
+    </div>
+
+    <!-- 筛选栏（电脑端原样；手机端隐藏，改由底部抽屉承载） -->
+    <section class="filter-panel bg-white rounded-xl shadow-sm border border-slate-200 p-4 mb-5 space-y-3">
       <!-- 第一行：课题组 + IF -->
       <div class="flex flex-wrap gap-3 items-end">
         <div class="flex flex-col gap-1">
@@ -153,12 +189,44 @@
         <button id="detail-back" class="detail-back-btn" title="回到文献列表（保留筛选与滚动位置）">← 返回文献列表</button>
       </div>
       <div id="detail-body"></div>
+      <!-- 手机端底部固定操作栏（电脑端隐藏） -->
+      <div id="detail-mobile-bar" class="mobile-only">
+        <button id="m-detail-mark" class="m-bar-btn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>
+          <span>收藏</span>
+        </button>
+        <button id="m-detail-copy" class="m-bar-btn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h9a2 2 0 0 1 2 2v9M6 7h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/></svg>
+          <span>BibTeX</span>
+        </button>
+        <a id="m-detail-origin" class="m-bar-btn m-bar-primary" href="#" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+          <span>原文</span>
+        </a>
+      </div>
     </div>
   </main>
 
   <footer class="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-400">
     OptoDaily · 数据来源：OpenAlex / Crossref / arXiv / 期刊官网 RSS · 仅供个人研究学习使用
   </footer>
+
+  <!-- 手机端筛选抽屉（电脑端隐藏；内容由 app.js 渲染） -->
+  <div id="m-sheet" class="mobile-only" hidden>
+    <div class="m-sheet-backdrop" data-sheet-close="1"></div>
+    <div class="m-sheet-panel" role="dialog" aria-modal="true" aria-label="筛选">
+      <div class="m-sheet-grip"></div>
+      <div class="m-sheet-head">
+        <div class="m-sheet-title">筛选</div>
+        <button id="m-sheet-done" class="m-sheet-done">完成</button>
+      </div>
+      <div id="m-sheet-body" class="m-sheet-body"></div>
+      <div class="m-sheet-foot">
+        <button id="m-sheet-reset" class="m-sheet-reset">重置</button>
+        <button id="m-sheet-apply" class="m-sheet-apply">查看结果</button>
+      </div>
+    </div>
+  </div>
 
   <!-- 登录弹窗 -->
   <div id="login-modal" class="modal-backdrop hidden">
@@ -198,6 +266,15 @@
   </div>
 
   <script src="config.js"></script>
+  <script>
+    // Supabase 只在真的配置了云端账号时才拉取（本地模式下不必访问境外 CDN）
+    (function () {
+      var c = window.OPTODAILY_CONFIG || {};
+      if ((c.SUPABASE_URL || "").trim() && (c.SUPABASE_ANON_KEY || "").trim()) {
+        document.write('<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"><\/script>');
+      }
+    })();
+  </script>
   <script src="auth_bookmarks.js"></script>
   <script src="app.js"></script>
 </body>
