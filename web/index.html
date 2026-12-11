@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OptoDaily · 每日光电文献速递</title>
+  <!-- 样式全部本地化：不依赖境外 CDN（Tailwind 已预编译为本地文件） -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tailwind.css">
+  <!-- Supabase 仅云端收藏模式需要；加载失败自动降级本地模式，不影响页面 -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- 顶部导航 -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center gap-3">
+      <div class="flex items-center gap-2 mr-2">
+        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-lg">O</div>
+        <div>
+          <div class="font-bold text-lg leading-tight">OptoDaily</div>
+          <div class="text-xs text-slate-500" id="meta-updated">加载中…</div>
+        </div>
+      </div>
+
+      <!-- Tab 切换 -->
+      <nav class="flex gap-1 bg-slate-100 rounded-lg p-1">
+        <button id="tab-daily" class="tab-btn px-4 py-1.5 rounded-md text-sm font-medium">每日文献</button>
+        <button id="tab-bookmarks" class="tab-btn px-4 py-1.5 rounded-md text-sm font-medium">我的收藏 <span id="bookmark-count" class="text-xs"></span></button>
+      </nav>
+
+      <div class="flex-1"></div>
+
+      <!-- 账号区 -->
+      <div id="account-area" class="flex items-center gap-2 text-sm"></div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl w-full mx-auto px-4 py-5 flex-1">
+
+    <!-- 数据加载失败提示 -->
+    <div id="load-error" class="hidden mb-4 bg-red-50 border border-red-200 text-red-700 rounded-lg px-4 py-3 text-sm"></div>
+
+    <!-- 本地模式提示（未配置 Supabase 时显示） -->
+    <div id="local-mode-tip" class="hidden mb-4 bg-amber-50 border border-amber-200 text-amber-800 rounded-lg px-4 py-2.5 text-sm">
+      本地模式：未配置云端账号服务，收藏将保存在当前浏览器（localStorage）中，换浏览器/清缓存会丢失。
+    </div>
+
+    <!-- 列表视图（Hash 路由 #/paper/<id> 进入详情时整体隐藏，返回时原样恢复含滚动位置） -->
+    <div id="list-view">
+
+    <!-- 筛选栏 -->
+    <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 mb-5 space-y-3">
+      <!-- 第一行：课题组 + IF -->
+      <div class="flex flex-wrap gap-3 items-end">
+        <div class="flex flex-col gap-1">
+          <label class="text-xs text-slate-500">课题组</label>
+          <select id="filter-group" class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm bg-white min-w-52">
+            <option value="">全部课题组</option>
+          </select>
+        </div>
+        <label id="lead-only-wrap" class="hidden flex items-center gap-1.5 text-sm cursor-pointer pb-1.5">
+          <input type="checkbox" id="filter-lead-only" class="rounded border-slate-300">
+          <span>仅看本组主导</span>
+        </label>
+
+        <div class="flex flex-col gap-1">
+          <label class="text-xs text-slate-500">影响因子快捷</label>
+          <div class="flex flex-wrap gap-1" id="if-chips">
+            <button data-if="all" class="if-chip">全部</button>
+            <button data-if="30" class="if-chip">≥30</button>
+            <button data-if="15" class="if-chip">≥15</button>
+            <button data-if="10" class="if-chip">≥10</button>
+            <button data-if="lt10" class="if-chip">&lt;10</button>
+            <button data-if="preprint" class="if-chip">预印本</button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <label class="text-xs text-slate-500">自定义最低 IF</label>
+          <input id="filter-if-min" type="number" min="0" step="0.5" placeholder="如 8.5"
+                 class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm w-32">
+        </div>
+      </div>
+
+      <!-- 第二行：日期 + 排序 + 搜索 -->
+      <div class="flex flex-wrap gap-3 items-end">
+        <div class="flex flex-col gap-1">
+          <label class="text-xs text-slate-500">日期</label>
+          <select id="filter-date" class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm bg-white">
+            <option value="all">全部</option>
+            <option value="7">近 7 天</option>
+            <option value="30">近 1 个月</option>
+            <option value="90">近 3 个月</option>
+            <option value="182">近半年</option>
+            <option value="365">近 1 年</option>
+            <option value="1095">近 3 年</option>
+            <option value="exact">具体日期…</option>
+          </select>
+        </div>
+        <div id="exact-date-wrap" class="hidden flex flex-col gap-1">
+          <label class="text-xs text-slate-500">选择日期</label>
+          <input id="filter-date-exact" type="date" class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm">
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <label class="text-xs text-slate-500">排序</label>
+          <select id="filter-sort" class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm bg-white">
+            <option value="date">最新优先</option>
+            <option value="if">IF 从高到低</option>
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-1 flex-1 min-w-56">
+          <label class="text-xs text-slate-500">全文搜索（标题/摘要/作者/期刊）</label>
+          <input id="filter-search" type="search" placeholder="输入关键词，实时过滤…"
+                 class="border border-slate-300 rounded-lg px-3 py-1.5 text-sm w-full">
+        </div>
+      </div>
+
+      <!-- 领域 Tab -->
+      <div class="flex flex-wrap gap-1.5 pt-1 border-t border-slate-100" id="category-tabs">
+        <button data-cat="" class="cat-tab">全部 <span class="cat-count" data-count-for=""></span></button>
+        <button data-cat="QLED" class="cat-tab">QLED <span class="cat-count" data-count-for="QLED"></span></button>
+        <button data-cat="OLED" class="cat-tab">OLED <span class="cat-count" data-count-for="OLED"></span></button>
+        <button data-cat="LED" class="cat-tab">LED <span class="cat-count" data-count-for="LED"></span></button>
+        <button data-cat="太阳能电池" class="cat-tab">太阳能电池 <span class="cat-count" data-count-for="太阳能电池"></span></button>
+        <button data-cat="其他前沿" class="cat-tab">其他前沿 <span class="cat-count" data-count-for="其他前沿"></span></button>
+      </div>
+    </section>
+
+    <!-- 文献列表 -->
+    <section id="paper-list" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></section>
+
+    <!-- 空状态 -->
+    <div id="empty-state" class="hidden text-center py-16 text-slate-400">
+      <div class="text-5xl mb-3">📄</div>
+      <div class="text-lg">没有符合条件的文献</div>
+      <div class="text-sm mt-1">试着放宽筛选条件，或运行 scripts/run_daily.py 抓取最新数据</div>
+    </div>
+
+    <div class="text-center mt-6">
+      <button id="load-more" class="hidden px-6 py-2.5 bg-white border border-slate-300 rounded-lg text-sm font-medium hover:bg-slate-50 shadow-sm">
+        加载更多（还剩 <span id="remain-count">0</span> 篇）
+      </button>
+    </div>
+
+    </div><!-- /#list-view -->
+
+    <!-- 详情子页面（Hash 路由 #/paper/<id>；列表卡片点击进入，返回恢复列表原状态） -->
+    <div id="detail-view" class="hidden">
+      <div class="detail-topbar">
+        <button id="detail-back" class="detail-back-btn" title="回到文献列表（保留筛选与滚动位置）">← 返回文献列表</button>
+      </div>
+      <div id="detail-body"></div>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-400">
+    OptoDaily · 数据来源：OpenAlex / Crossref / arXiv / 期刊官网 RSS · 仅供个人研究学习使用
+  </footer>
+
+  <!-- 登录弹窗 -->
+  <div id="login-modal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <h3 class="text-lg font-bold mb-1">受邀登录</h3>
+      <p class="text-xs text-slate-500 mb-4">本站为邀请制，不开放公开注册。账号由管理员通过邮箱邀请创建。</p>
+      <div class="space-y-3">
+        <input id="login-email" type="email" placeholder="邮箱" class="modal-input">
+        <input id="login-password" type="password" placeholder="密码" class="modal-input">
+      </div>
+      <div id="login-error" class="hidden text-sm text-red-600 mt-2"></div>
+      <div class="flex justify-between items-center mt-5">
+        <button id="forgot-password" class="text-xs text-indigo-600 hover:underline">忘记密码？</button>
+        <div class="flex gap-2">
+          <button id="login-cancel" class="px-4 py-2 text-sm rounded-lg border border-slate-300 hover:bg-slate-50">取消</button>
+          <button id="login-submit" class="px-5 py-2 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 font-medium">登录</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 首次设密弹窗（受邀邮件跳转后触发） -->
+  <div id="password-setup-modal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <h3 class="text-lg font-bold mb-1">设置密码</h3>
+      <p class="text-xs text-slate-500 mb-4">首次登录或重置密码：为你的受邀账号设置一个新密码（至少 6 位）。</p>
+      <div class="space-y-3">
+        <input id="setup-password" type="password" placeholder="新密码" class="modal-input">
+        <input id="setup-password-confirm" type="password" placeholder="再次输入新密码" class="modal-input">
+      </div>
+      <div id="setup-error" class="hidden text-sm text-red-600 mt-2"></div>
+      <div class="flex justify-end gap-2 mt-5">
+        <button id="setup-cancel" class="px-4 py-2 text-sm rounded-lg border border-slate-300 hover:bg-slate-50">取消</button>
+        <button id="setup-submit" class="px-5 py-2 text-sm rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 font-medium">保存密码</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="auth_bookmarks.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "47194b832ff6",
+    "category": "其他前沿",
+    "date": "1987-12-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Lattice models of polymer solutions: Monomers occupying several lattice sites",
+    "authors": "A. M. Nemirovsky, Moungi G. Bawendi, Karl F. Freed",
+    "abstract": "An exact field theory is presented to describe a system of self-avoiding lattice polymer chains with arbitrary regularly branched architecture. Equivalently, the chains can be viewed as linear and as composed of structural units (monomers) having a chosen shape and size and therefore each occupying more than one lattice site. The mean field approximation coincides with Flory’s theory, and it does not distinguish among chain geometries. However, we develop a systematic expansion for corrections to mean field approximation in powers of z−1 where z is the lattice coordination number. The entropy per site, the pressure and the chain insertion probability are computed for various chain architectures to O(z−2). At equal lattice site coverages per chain and total polymer volume fraction, the more compact the polymer chain geometry the higher is the insertion probability.",
+    "tags": [],
+    "doi": "10.1063/1.453320",
+    "url": "https://doi.org/10.1063/1.453320",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a17d94269d17",
+    "category": "其他前沿",
+    "date": "1987-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Applied Polymer Science",
+    "issn": "0021-8995",
+    "impactFactor": 3.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "bjtu",
+        "name": "北京交通大学（唐爱伟/滕枫）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Thin polymer films from fluidized electrode bed reactors",
+    "authors": "Feng Teng, R. Mahalingam",
+    "abstract": "The formation and deposition of a polymer as a thin, uniform solid film on a metal particle substrate is investigated in detail in a fluidized electrode bed reactor. Experiments were carried out in different designs of fluidized bed electrode cell reactor, using various metal particles and monomers. It was observed that diacetone acrylamide (DAA) monomer in 0.1N H2SO4 with aluminum particles (3530 μm) as cathode, in a concentric dual compartment cell, appeared to yield the best films. Infrared and elemental analyses were used to characterize the polymer film on the metal particles. Scanning electron microscopy (SEM) was employed to examine the surface and cross‐sectional profiles of the films. The potential profiles in both particulate and solution phases were measured and the importance of particulate electrical conductivity in the polym …",
+    "tags": [],
+    "doi": "10.1002/app.1987.070340818",
+    "url": "https://doi.org/10.1002/app.1987.070340818",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "35b0b7b6f593",
+    "category": "其他前沿",
+    "date": "1987-11-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A lattice field theory for polymer systems with nearest-neighbor interaction energies",
+    "authors": "Moungi G. Bawendi, Karl F. Freed, Udayan Mohanty",
+    "abstract": "We generalize a lattice field theory that formally provides an exact description of the statistical mechanical entropy of nonoverlapping flexible polymers to enable treatment of nearest-neighbor interaction energies. The theory is explicitly solved within an extended mean field approximation for a system of polymer chains and voids, and we also provide mean field results for polymer–solvent–void and binary blend–void mixtures. In addition to recovering the Flory–Huggins mean field approximation for these systems, our extended definition of the mean field approximation contains a set of corrections to Flory–Huggins theory in the form of an expansion in powers of the nearest-neighbor interaction energies.",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "10.1063/1.453638",
+    "url": "https://doi.org/10.1063/1.453638",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "f3630bfdb991",
+    "category": "太阳能电池",
+    "date": "1987-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Soluble polyaniline",
+    "authors": "Suzhen Li, Yong Cao, Zhijian Xue",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(87)90553-4",
+    "url": "https://doi.org/10.1016/0379-6779(87)90553-4",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "43842a6352c9",
+    "category": "其他前沿",
+    "date": "1987-03-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A lattice model for self- and mutually avoiding semiflexible polymer chains",
+    "authors": "Moungi G. Bawendi, Karl F. Freed",
+    "abstract": "We introduce a spin field theory for many self- and mutually avoiding polymers with arbitrary stiffness on a regular lattice. The model allows for the complete crossover between flexible polymers and rods. The model also includes arbitrary polymer length distributions and arbitrary volume fractions from the highly dilute regime to the melt. The mean field approximation to the full theory reproduces Flory theory, but our model permits a rigorous and systematic evaluation of corrections to the mean field approximation. The corrections are in the form of a double expansion in powers of the volume fraction ψ and, formally, in powers of the inverse lattice coordination number z−1. We present the correction to first order in z−1 and discuss its relevance to the entropic contribution to the Flory χ parameter for semiflexible polymers.",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "10.1063/1.451974",
+    "url": "https://doi.org/10.1063/1.451974",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "c1a756688670",
+    "category": "太阳能电池",
+    "date": "1987-02-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Studies on iodine doped thiophene oligomers",
+    "authors": "Yong Cao, Ding Guo, Pang Mei, Renyuan Qian",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(87)90876-9",
+    "url": "https://doi.org/10.1016/0379-6779(87)90876-9",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "2024763ad5cc",
+    "category": "其他前沿",
+    "date": "1987-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Unknown Journal",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Adaptive control of the water level in steam generator = 증기발생기 수위에 대한 적응 제어",
+    "authors": "Tae-Woo Lee, 이태우",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://koasas.kaist.ac.kr/handle/10203/49151",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

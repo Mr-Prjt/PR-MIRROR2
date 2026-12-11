@@ -1,0 +1,122 @@
+[
+  {
+    "id": "2b34e5893a0d",
+    "category": "其他前沿",
+    "date": "1985-09-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A Wiener integral model for stiff polymer chains",
+    "authors": "Moungi G. Bawendi, Karl F. Freed",
+    "abstract": "A Wiener integral model for stiff polymer chains is developed following the approach of Bixon and Zwanzig. The model is mathematically tractable yet retains the general physics of the crossover between a flexible chain and a rod. Previous approaches to this problem are reviewed and compared to this model in the context of their applicability to the study of nonideal stiff polymer chains.",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "10.1063/1.449296",
+    "url": "https://doi.org/10.1063/1.449296",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "52a38daf80ef",
+    "category": "太阳能电池",
+    "date": "1985-09-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chinese Journal of Applied Chemistry",
+    "issn": "1000-0518",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "AIR-STABILITY OF POLYACETYLENE(PA)PREPARED WITH DIFFERENT CATALYST SYSTEMS",
+    "authors": "Fosong Wang, Xiaojiang Zhao, Tanying Wang, Yong Cao, Renyuan Qian",
+    "abstract": "A comparison of air-stability of polyacetylenes(PA) prepared by rare-earth catalyst(Ln-PA) and Shirakawa's catalyst (Ti-PA) through examination of ESR, IR, weight uptake and change of electrical conductivity on long time exposure of these PA films to air is presented. It is found that the cis/trans ratio and conductivity decreased with increasing the exposure time for both types of polymers, but the thermal isomerization rate and the decrease of conductivity of Ln-PA film appeared slower than those of Ti-PA film. Similary, a gradual decrease of conductivity was observed for I2-doped Ln-PA.Spin concentration calculated from ESR intensity decreased with increasing exposure time in the initial stage of oxidation, then increased slightly and decreased. This seems to suggests the occurence of the oxidation reactions (see p.75 eqs. 1, 2).",
+    "tags": [],
+    "doi": "10.3724/j.issn.1000-0518.1985.3.7476",
+    "url": "https://doi.org/10.3724/j.issn.1000-0518.1985.3.7476",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "dcd3a4c84d89",
+    "category": "太阳能电池",
+    "date": "1985-05-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Die Makromolekulare Chemie",
+    "issn": "0025-116X",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Chemical oxidation of a neutral electrochemically prepared polythiophene film",
+    "authors": "Yong Cao, Ping Wang, Renyuan Qian",
+    "abstract": "Neutral polythiophene films obtained by NH4OH compensation of electrochemically polymerized samples were re‐oxidized chemically to the metallic state by a wide range of oxidants. The electrochemically and chemically oxidized polythiophene films were found to be quite stable in air. Results of IR, SEM and WAXS studies are described and discussed. The feasibility of chemical re‐oxidation of neutral electrochemically prepared polythiophene films offers a convenient means to produce flexible highly conductive polythiophene films.",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "10.1002/macp.1985.021860519",
+    "url": "https://doi.org/10.1002/macp.1985.021860519",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "79108cd41bf7",
+    "category": "其他前沿",
+    "date": "1985-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Acta Chimica Sinica",
+    "issn": "0256-7660",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "XPS Studies of PtCl4 and H2PtCl6·6H20 doped polyacetylene",
+    "authors": "Yong Cao, Guo Ke-Zhen, Qian Ren-Yuan",
+    "abstract": "The PtCl4 and H2PtCl6-6H2O doped polyacetylene were studied by X-ray photoelection spectroscopy and transmission electron microscopy. We found that both Pt 4f and Cl 2p peaks could be resolved into two components both with a splitting of ca. 1.5 eV. The higher binding energy components of Pt 4f peak is attributed to Pt4+ and the lower binding energy one to Pt2+ species. From quantitative analysis of the results of decomposition of both Pt 4f and Cl 2p peaks it was found that an atomic ratio of chlorine to platinum for Pt2+ species is (Cl) / (Pt) = 2 and that for Pt4+ species is (Cl) / (Pt) = 6 for both PtCl4 and H2PtCl6·6H2O doped polyacetylene. The C 1s peaks could be decomposed into two components separated by ca. 1 eV. The intensity of the higher binding energy component increased with increasing dopant concentration. These indicate th …",
+    "tags": [],
+    "doi": "10.1002/cjoc.19850030106",
+    "url": "https://doi.org/10.1002/cjoc.19850030106",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

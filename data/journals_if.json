@@ -1,0 +1,780 @@
+{
+  "note": "参考 IF 为 2023 JCR 量级近似值，仅用于筛选与排序参考；未收录期刊由 OpenAlex 2yr_mean_citedness 自动估算。",
+  "byIssn": {
+    "0028-0836": {
+      "name": "Nature",
+      "if": 50.5,
+      "quartile": "Q1"
+    },
+    "1476-4687": {
+      "name": "Nature",
+      "if": 50.5,
+      "quartile": "Q1"
+    },
+    "0036-8075": {
+      "name": "Science",
+      "if": 44.8,
+      "quartile": "Q1"
+    },
+    "0193-4511": {
+      "name": "Science",
+      "if": 44.8,
+      "quartile": "Q1"
+    },
+    "1095-9203": {
+      "name": "Science",
+      "if": 44.8,
+      "quartile": "Q1"
+    },
+    "2041-1723": {
+      "name": "Nature Communications",
+      "if": 14.7,
+      "quartile": "Q1"
+    },
+    "2375-2548": {
+      "name": "Science Advances",
+      "if": 11.7,
+      "quartile": "Q1"
+    },
+    "0027-8424": {
+      "name": "Proceedings of the National Academy of Sciences",
+      "if": 9.4,
+      "quartile": "Q1"
+    },
+    "1091-6490": {
+      "name": "Proceedings of the National Academy of Sciences",
+      "if": 9.4,
+      "quartile": "Q1"
+    },
+    "2045-2322": {
+      "name": "Scientific Reports",
+      "if": 3.8,
+      "quartile": "Q2"
+    },
+    "0305-1048": {
+      "name": "Nucleic Acids Research",
+      "if": 8.9,
+      "quartile": "Q1"
+    },
+    "1362-4954": {
+      "name": "Nucleic Acids Research",
+      "if": 8.9,
+      "quartile": "Q1"
+    },
+    "1362-4962": {
+      "name": "Nucleic Acids Research",
+      "if": 8.9,
+      "quartile": "Q1"
+    },
+    "1476-1122": {
+      "name": "Nature Materials",
+      "if": 37.2,
+      "quartile": "Q1"
+    },
+    "1476-4660": {
+      "name": "Nature Materials",
+      "if": 37.2,
+      "quartile": "Q1"
+    },
+    "1749-4885": {
+      "name": "Nature Photonics",
+      "if": 32.3,
+      "quartile": "Q1"
+    },
+    "1749-4893": {
+      "name": "Nature Photonics",
+      "if": 32.3,
+      "quartile": "Q1"
+    },
+    "1748-3387": {
+      "name": "Nature Nanotechnology",
+      "if": 38.3,
+      "quartile": "Q1"
+    },
+    "1748-3395": {
+      "name": "Nature Nanotechnology",
+      "if": 38.3,
+      "quartile": "Q1"
+    },
+    "2058-7546": {
+      "name": "Nature Energy",
+      "if": 49.7,
+      "quartile": "Q1"
+    },
+    "2520-1131": {
+      "name": "Nature Electronics",
+      "if": 30.9,
+      "quartile": "Q1"
+    },
+    "1745-2473": {
+      "name": "Nature Physics",
+      "if": 19.6,
+      "quartile": "Q1"
+    },
+    "1745-2481": {
+      "name": "Nature Physics",
+      "if": 19.6,
+      "quartile": "Q1"
+    },
+    "1755-4330": {
+      "name": "Nature Chemistry",
+      "if": 19.6,
+      "quartile": "Q1"
+    },
+    "1755-4349": {
+      "name": "Nature Chemistry",
+      "if": 19.6,
+      "quartile": "Q1"
+    },
+    "2397-4621": {
+      "name": "npj Flexible Electronics",
+      "if": 12.4,
+      "quartile": "Q1"
+    },
+    "0935-9648": {
+      "name": "Advanced Materials",
+      "if": 27.4,
+      "quartile": "Q1"
+    },
+    "1521-4095": {
+      "name": "Advanced Materials",
+      "if": 27.4,
+      "quartile": "Q1"
+    },
+    "1614-6832": {
+      "name": "Advanced Energy Materials",
+      "if": 22.0,
+      "quartile": "Q1"
+    },
+    "1614-6840": {
+      "name": "Advanced Energy Materials",
+      "if": 22.0,
+      "quartile": "Q1"
+    },
+    "1616-301X": {
+      "name": "Advanced Functional Materials",
+      "if": 18.6,
+      "quartile": "Q1"
+    },
+    "1616-3028": {
+      "name": "Advanced Functional Materials",
+      "if": 18.6,
+      "quartile": "Q1"
+    },
+    "2195-1071": {
+      "name": "Advanced Optical Materials",
+      "if": 8.0,
+      "quartile": "Q1"
+    },
+    "2199-160X": {
+      "name": "Advanced Electronic Materials",
+      "if": 6.0,
+      "quartile": "Q1"
+    },
+    "1613-6810": {
+      "name": "Small",
+      "if": 13.0,
+      "quartile": "Q1"
+    },
+    "1613-6829": {
+      "name": "Small",
+      "if": 13.0,
+      "quartile": "Q1"
+    },
+    "2366-9608": {
+      "name": "Small Methods",
+      "if": 10.7,
+      "quartile": "Q1"
+    },
+    "2567-3165": {
+      "name": "InfoMat",
+      "if": 22.7,
+      "quartile": "Q1"
+    },
+    "2770-5110": {
+      "name": "InfoMat",
+      "if": 22.7,
+      "quartile": "Q1"
+    },
+    "2198-3844": {
+      "name": "Advanced Science",
+      "if": 14.1,
+      "quartile": "Q1"
+    },
+    "2567-3173": {
+      "name": "EcoMat",
+      "if": 13.0,
+      "quartile": "Q1"
+    },
+    "1754-5692": {
+      "name": "Energy & Environmental Science",
+      "if": 32.5,
+      "quartile": "Q1"
+    },
+    "1754-5706": {
+      "name": "Energy & Environmental Science",
+      "if": 32.5,
+      "quartile": "Q1"
+    },
+    "0306-0012": {
+      "name": "Chemical Society Reviews",
+      "if": 40.4,
+      "quartile": "Q1"
+    },
+    "1460-4744": {
+      "name": "Chemical Society Reviews",
+      "if": 40.4,
+      "quartile": "Q1"
+    },
+    "0009-2665": {
+      "name": "Chemical Reviews",
+      "if": 51.4,
+      "quartile": "Q1"
+    },
+    "1520-6890": {
+      "name": "Chemical Reviews",
+      "if": 51.4,
+      "quartile": "Q1"
+    },
+    "2051-6347": {
+      "name": "Materials Horizons",
+      "if": 12.7,
+      "quartile": "Q1"
+    },
+    "2051-6355": {
+      "name": "Materials Horizons",
+      "if": 12.7,
+      "quartile": "Q1"
+    },
+    "2050-7496": {
+      "name": "Journal of Materials Chemistry A",
+      "if": 10.7,
+      "quartile": "Q1"
+    },
+    "2050-7488": {
+      "name": "Journal of Materials Chemistry A",
+      "if": 10.7,
+      "quartile": "Q1"
+    },
+    "2050-7526": {
+      "name": "Journal of Materials Chemistry C",
+      "if": 6.4,
+      "quartile": "Q1"
+    },
+    "2050-7534": {
+      "name": "Journal of Materials Chemistry C",
+      "if": 6.4,
+      "quartile": "Q1"
+    },
+    "2040-3364": {
+      "name": "Nanoscale",
+      "if": 6.7,
+      "quartile": "Q1"
+    },
+    "2040-3372": {
+      "name": "Nanoscale",
+      "if": 6.7,
+      "quartile": "Q1"
+    },
+    "2055-6756": {
+      "name": "Nanoscale Horizons",
+      "if": 8.9,
+      "quartile": "Q1"
+    },
+    "2055-6764": {
+      "name": "Nanoscale Horizons",
+      "if": 8.9,
+      "quartile": "Q1"
+    },
+    "0002-7863": {
+      "name": "Journal of the American Chemical Society",
+      "if": 14.4,
+      "quartile": "Q1"
+    },
+    "1520-5126": {
+      "name": "Journal of the American Chemical Society",
+      "if": 14.4,
+      "quartile": "Q1"
+    },
+    "1943-2984": {
+      "name": "Journal of the American Chemical Society",
+      "if": 14.4,
+      "quartile": "Q1"
+    },
+    "1433-7851": {
+      "name": "Angewandte Chemie International Edition",
+      "if": 16.1,
+      "quartile": "Q1"
+    },
+    "1521-3773": {
+      "name": "Angewandte Chemie International Edition",
+      "if": 16.1,
+      "quartile": "Q1"
+    },
+    "1936-0851": {
+      "name": "ACS Nano",
+      "if": 15.8,
+      "quartile": "Q1"
+    },
+    "1936-086X": {
+      "name": "ACS Nano",
+      "if": 15.8,
+      "quartile": "Q1"
+    },
+    "1530-6984": {
+      "name": "Nano Letters",
+      "if": 9.5,
+      "quartile": "Q1"
+    },
+    "1530-6992": {
+      "name": "Nano Letters",
+      "if": 9.5,
+      "quartile": "Q1"
+    },
+    "0897-4756": {
+      "name": "Chemistry of Materials",
+      "if": 8.6,
+      "quartile": "Q1"
+    },
+    "1520-5002": {
+      "name": "Chemistry of Materials",
+      "if": 8.6,
+      "quartile": "Q1"
+    },
+    "2380-8195": {
+      "name": "ACS Energy Letters",
+      "if": 19.5,
+      "quartile": "Q1"
+    },
+    "2330-4022": {
+      "name": "ACS Photonics",
+      "if": 6.5,
+      "quartile": "Q1"
+    },
+    "1944-8244": {
+      "name": "ACS Applied Materials & Interfaces",
+      "if": 8.3,
+      "quartile": "Q1"
+    },
+    "1944-8252": {
+      "name": "ACS Applied Materials & Interfaces",
+      "if": 8.3,
+      "quartile": "Q1"
+    },
+    "2637-6113": {
+      "name": "ACS Applied Electronic Materials",
+      "if": 4.6,
+      "quartile": "Q2"
+    },
+    "2574-0962": {
+      "name": "ACS Applied Energy Materials",
+      "if": 4.6,
+      "quartile": "Q2"
+    },
+    "2639-4979": {
+      "name": "ACS Materials Letters",
+      "if": 11.7,
+      "quartile": "Q1"
+    },
+    "2542-4351": {
+      "name": "Joule",
+      "if": 38.6,
+      "quartile": "Q1"
+    },
+    "2542-4785": {
+      "name": "Joule",
+      "if": 38.6,
+      "quartile": "Q1"
+    },
+    "2590-2385": {
+      "name": "Matter",
+      "if": 15.9,
+      "quartile": "Q1"
+    },
+    "2590-2393": {
+      "name": "Matter",
+      "if": 15.9,
+      "quartile": "Q1"
+    },
+    "2211-2855": {
+      "name": "Nano Energy",
+      "if": 16.8,
+      "quartile": "Q1"
+    },
+    "2211-3282": {
+      "name": "Nano Energy",
+      "if": 16.8,
+      "quartile": "Q1"
+    },
+    "1369-7021": {
+      "name": "Materials Today",
+      "if": 18.9,
+      "quartile": "Q1"
+    },
+    "1873-4103": {
+      "name": "Materials Today",
+      "if": 18.9,
+      "quartile": "Q1"
+    },
+    "0927-0248": {
+      "name": "Solar Energy Materials and Solar Cells",
+      "if": 6.0,
+      "quartile": "Q1"
+    },
+    "1879-3398": {
+      "name": "Solar Energy Materials and Solar Cells",
+      "if": 6.0,
+      "quartile": "Q1"
+    },
+    "1062-7995": {
+      "name": "Progress in Photovoltaics Research and Applications",
+      "if": 6.5,
+      "quartile": "Q1"
+    },
+    "1099-159X": {
+      "name": "Progress in Photovoltaics Research and Applications",
+      "if": 6.5,
+      "quartile": "Q1"
+    },
+    "2367-198X": {
+      "name": "Solar RRL",
+      "if": 7.2,
+      "quartile": "Q1"
+    },
+    "0038-092X": {
+      "name": "Solar Energy",
+      "if": 4.6,
+      "quartile": "Q2"
+    },
+    "1471-1257": {
+      "name": "Solar Energy",
+      "if": 4.6,
+      "quartile": "Q2"
+    },
+    "2589-0042": {
+      "name": "iScience",
+      "if": 4.6,
+      "quartile": "Q1"
+    },
+    "2047-7538": {
+      "name": "Light Science & Applications",
+      "if": 19.4,
+      "quartile": "Q1"
+    },
+    "2095-5545": {
+      "name": "Light Science & Applications",
+      "if": 19.4,
+      "quartile": "Q1"
+    },
+    "1863-8880": {
+      "name": "Laser & Photonics Review",
+      "if": 9.8,
+      "quartile": "Q1"
+    },
+    "1863-8899": {
+      "name": "Laser & Photonics Review",
+      "if": 9.8,
+      "quartile": "Q1"
+    },
+    "2334-2536": {
+      "name": "Optica",
+      "if": 6.2,
+      "quartile": "Q1"
+    },
+    "2327-9125": {
+      "name": "Photonics Research",
+      "if": 7.1,
+      "quartile": "Q1"
+    },
+    "1094-4087": {
+      "name": "Optics Express",
+      "if": 3.8,
+      "quartile": "Q1"
+    },
+    "0146-9592": {
+      "name": "Optics Letters",
+      "if": 3.6,
+      "quartile": "Q2"
+    },
+    "1071-2763": {
+      "name": "Optics Letters",
+      "if": 3.6,
+      "quartile": "Q2"
+    },
+    "1539-4794": {
+      "name": "Optics Letters",
+      "if": 3.6,
+      "quartile": "Q2"
+    },
+    "2577-5421": {
+      "name": "Advanced Photonics",
+      "if": 10.6,
+      "quartile": "Q1"
+    },
+    "2096-4579": {
+      "name": "Opto-Electronic Advances",
+      "if": 13.1,
+      "quartile": "Q1"
+    },
+    "2097-3993": {
+      "name": "Opto-Electronic Advances",
+      "if": 13.1,
+      "quartile": "Q1"
+    },
+    "2097-0382": {
+      "name": "Opto-Electronic Science",
+      "if": 8.3,
+      "quartile": "Q1"
+    },
+    "2097-4000": {
+      "name": "Opto-Electronic Science",
+      "if": 8.3,
+      "quartile": "Q1"
+    },
+    "2662-8643": {
+      "name": "eLight",
+      "if": 15.0,
+      "quartile": "Q1"
+    },
+    "2097-1710": {
+      "name": "eLight",
+      "if": 15.0,
+      "quartile": "Q1"
+    },
+    "2192-8614": {
+      "name": "Nanophotonics",
+      "if": 6.2,
+      "quartile": "Q1"
+    },
+    "2192-8606": {
+      "name": "Nanophotonics",
+      "if": 6.2,
+      "quartile": "Q1"
+    },
+    "2095-2759": {
+      "name": "Frontiers of Optoelectronics",
+      "if": 3.7,
+      "quartile": "Q2"
+    },
+    "2095-2767": {
+      "name": "Frontiers of Optoelectronics",
+      "if": 3.7,
+      "quartile": "Q2"
+    },
+    "0003-6951": {
+      "name": "Applied Physics Letters",
+      "if": 3.5,
+      "quartile": "Q2"
+    },
+    "1077-3118": {
+      "name": "Applied Physics Letters",
+      "if": 3.5,
+      "quartile": "Q2"
+    },
+    "1520-8842": {
+      "name": "Applied Physics Letters",
+      "if": 3.5,
+      "quartile": "Q2"
+    },
+    "0021-8979": {
+      "name": "Journal of Applied Physics",
+      "if": 2.6,
+      "quartile": "Q2"
+    },
+    "1089-7550": {
+      "name": "Journal of Applied Physics",
+      "if": 2.6,
+      "quartile": "Q2"
+    },
+    "1520-8850": {
+      "name": "Journal of Applied Physics",
+      "if": 2.6,
+      "quartile": "Q2"
+    },
+    "1931-9401": {
+      "name": "Applied Physics Reviews",
+      "if": 11.9,
+      "quartile": "Q1"
+    },
+    "0031-9007": {
+      "name": "Physical Review Letters",
+      "if": 8.1,
+      "quartile": "Q1"
+    },
+    "1079-7114": {
+      "name": "Physical Review Letters",
+      "if": 8.1,
+      "quartile": "Q1"
+    },
+    "1092-0145": {
+      "name": "Physical Review Letters",
+      "if": 8.1,
+      "quartile": "Q1"
+    },
+    "2331-7019": {
+      "name": "Physical Review Applied",
+      "if": 4.2,
+      "quartile": "Q1"
+    },
+    "2331-7043": {
+      "name": "Physical Review Applied",
+      "if": 4.2,
+      "quartile": "Q1"
+    },
+    "1948-7185": {
+      "name": "The Journal of Physical Chemistry Letters",
+      "if": 6.4,
+      "quartile": "Q1"
+    },
+    "1463-9076": {
+      "name": "Physical Chemistry Chemical Physics",
+      "if": 3.3,
+      "quartile": "Q2"
+    },
+    "1463-9084": {
+      "name": "Physical Chemistry Chemical Physics",
+      "if": 3.3,
+      "quartile": "Q2"
+    },
+    "0741-3106": {
+      "name": "IEEE Electron Device Letters",
+      "if": 3.8,
+      "quartile": "Q2"
+    },
+    "1558-0563": {
+      "name": "IEEE Electron Device Letters",
+      "if": 3.8,
+      "quartile": "Q2"
+    },
+    "0018-9383": {
+      "name": "IEEE Transactions on Electron Devices",
+      "if": 2.5,
+      "quartile": "Q2"
+    },
+    "1557-9646": {
+      "name": "IEEE Transactions on Electron Devices",
+      "if": 2.5,
+      "quartile": "Q2"
+    },
+    "1077-260X": {
+      "name": "IEEE Journal of Selected Topics in Quantum Electronics",
+      "if": 4.1,
+      "quartile": "Q1"
+    },
+    "1558-4542": {
+      "name": "IEEE Journal of Selected Topics in Quantum Electronics",
+      "if": 4.1,
+      "quartile": "Q1"
+    },
+    "1071-0922": {
+      "name": "Journal of the Society for Information Display",
+      "if": 2.4,
+      "quartile": "Q3"
+    },
+    "1938-3657": {
+      "name": "Journal of the Society for Information Display",
+      "if": 2.4,
+      "quartile": "Q3"
+    },
+    "0141-9382": {
+      "name": "Displays",
+      "if": 3.7,
+      "quartile": "Q2"
+    },
+    "1872-7387": {
+      "name": "Displays",
+      "if": 3.7,
+      "quartile": "Q2"
+    },
+    "2041-6520": {
+      "name": "Chemical Science",
+      "if": 7.6,
+      "quartile": "Q1"
+    },
+    "2041-6539": {
+      "name": "Chemical Science",
+      "if": 7.6,
+      "quartile": "Q1"
+    },
+    "0020-1669": {
+      "name": "Inorganic Chemistry",
+      "if": 4.6,
+      "quartile": "Q2"
+    },
+    "1520-510X": {
+      "name": "Inorganic Chemistry",
+      "if": 4.6,
+      "quartile": "Q2"
+    },
+    "2052-1545": {
+      "name": "Inorganic Chemistry Frontiers",
+      "if": 6.6,
+      "quartile": "Q1"
+    },
+    "2052-1553": {
+      "name": "Inorganic Chemistry Frontiers",
+      "if": 6.6,
+      "quartile": "Q1"
+    },
+    "0022-2313": {
+      "name": "Journal of Luminescence",
+      "if": 3.5,
+      "quartile": "Q2"
+    },
+    "1872-7883": {
+      "name": "Journal of Luminescence",
+      "if": 3.5,
+      "quartile": "Q2"
+    },
+    "2095-9273": {
+      "name": "Science Bulletin",
+      "if": 18.2,
+      "quartile": "Q1"
+    },
+    "2095-9281": {
+      "name": "Science Bulletin",
+      "if": 18.2,
+      "quartile": "Q1"
+    },
+    "2095-8226": {
+      "name": "Science China Materials",
+      "if": 8.8,
+      "quartile": "Q1"
+    },
+    "2199-4501": {
+      "name": "Science China Materials",
+      "if": 8.8,
+      "quartile": "Q1"
+    },
+    "2053-714X": {
+      "name": "National Science Review",
+      "if": 16.3,
+      "quartile": "Q1"
+    },
+    "2095-5138": {
+      "name": "National Science Review",
+      "if": 16.3,
+      "quartile": "Q1"
+    },
+    "1998-0000": {
+      "name": "Nano Research",
+      "if": 9.5,
+      "quartile": "Q1"
+    },
+    "1998-0124": {
+      "name": "Nano Research",
+      "if": 9.5,
+      "quartile": "Q1"
+    },
+    "1674-4926": {
+      "name": "Journal of Semiconductors",
+      "if": 5.1,
+      "quartile": "Q1"
+    },
+    "2058-6140": {
+      "name": "Journal of Semiconductors",
+      "if": 5.1,
+      "quartile": "Q1"
+    }
+  }
+}

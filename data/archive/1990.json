@@ -1,0 +1,350 @@
+[
+  {
+    "id": "65069a4ce980",
+    "category": "其他前沿",
+    "date": "1990-11-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Laboratory observation of hot bands of H+3",
+    "authors": "Moungi G. Bawendi, Brent D. Rehfuss, Takeshi Oka",
+    "abstract": "The (2ν2,l=2←ν2), (2ν2,l=0←ν2), and (ν1+ν2←ν1) hot bands of H+3 were observed. The vibrationally hot ions were produced in a liquid nitrogen cooled 6 kHz ac discharge using gas mixtures of H2 and He. The spectra were detected in direct absorption using a newly extended tunable difference frequency spectrometer using both LiNbO3 and LiIO3 crystals as nonlinear optical elements. The range of this spectrometer is now ∼5300–∼1900 cm−1. The positions of the rovibrational transitions compare extremely well with the theoretical predictions of Miller and Tennyson. A vibrational temperature study of the discharge indicates a significant population inversion between the ν1 and ν2 levels.",
+    "tags": [],
+    "doi": "10.1063/1.458989",
+    "url": "https://doi.org/10.1063/1.458989",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "5f07db73ee80",
+    "category": "其他前沿",
+    "date": "1990-09-24",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical Review Letters",
+    "issn": "0031-9007",
+    "impactFactor": 8.1,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Electronic structure and photoexcited-carrier dynamics in nanometer-size CdSe clusters",
+    "authors": "Moungi G. Bawendi, William L. Wilson, Lewis J. Rothberg, Patrick J. Carroll, Thomas M. Jedju, Michael L. Steigerwald et al.",
+    "abstract": "We use transient optical hole burning and photoluminescence to investigate the static and dynamic electronic properties of 32-\\AA{} CdSe quantum dots. We observe a number of discrete electronic transitions, resolve LO-phonon progressions, and obtain homogeneous linewidths and electron--LO-phonon couplings. We find that the band-gap luminescence is not from the exciton state, but from a surface trapped state. Rapid (\\ensuremath{\\sim}160 fs) trapping into these surface states results in long-lived (\\ensuremath{\\sim}10--100 ns) bleach and induced-absorption features in pump-probe experiments.",
+    "tags": [],
+    "doi": "10.1103/physrevlett.65.1623",
+    "url": "https://doi.org/10.1103/physrevlett.65.1623",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "163af10ea018",
+    "category": "其他前沿",
+    "date": "1990-09-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Marine Policy",
+    "issn": "0308-597X",
+    "impactFactor": 6.1,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Korean shipping policy",
+    "authors": "Tae‐Woo Lee",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0308-597x(90)90004-b",
+    "url": "https://doi.org/10.1016/0308-597x(90)90004-b",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "935df1d94509",
+    "category": "其他前沿",
+    "date": "1990-05-21",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Unknown Journal",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Subpicosecond optical hole burning in CdSe microcrystallites",
+    "authors": "Lewis J. Rothberg, Thomas M. Jedju, William L. Wilson, Moungi G. Bawendi, Michael L. Steigerwald, Louis E. Brus",
+    "abstract": "Restriction of excitons in semiconductor structures of reduced dimensionality results in increased oscillator strength in the excitonic absorption, which can be exploited in the design of nonlinear optical devices.1 We report transient bleaching studies of CdSe quantum dots whose size (35 A) is small compared to the exciton radius in bulk CdSe. The clusters are grown by a new synthetic method,2 which results in high quantum yield of band edge luminescence, low saturation intensities (~100 μj/cm2), and long bleaching recovery times (nanoseconds). Most of our measurements are done at 25 K in dilute glasses containing the clusters.",
+    "tags": [],
+    "doi": "",
+    "url": "https://www.osapublishing.org/abstract.cfm?URI=IQEC-1990-QTUA2",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "12bfa97a426f",
+    "category": "其他前沿",
+    "date": "1990-05-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+    "issn": "0277-786X",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Photophysics of capped CdSe microcrystallites exhibiting quantum confinement",
+    "authors": "William L. Wilson, Moungi G. Bawendi, Lewis J. Rothberg, Thomas M. Jedju, Paul J. Carroll, Louis E. Brus et al.",
+    "abstract": "We use nanosecond and picosecond optical spectroscopic techniques to isolate and study the photodynamics of the single particle spectrum of 35A CdSe nanoclusters exhibiting three-dimensional quantum confinement.",
+    "tags": [],
+    "doi": "10.1117/12.18112",
+    "url": "https://doi.org/10.1117/12.18112",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "445f57d11964",
+    "category": "其他前沿",
+    "date": "1990-02-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of the American Chemical Society",
+    "issn": "0002-7863",
+    "impactFactor": 14.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Nucleation and Growth of CdSe on ZnS Quantum Crystallite Seeds, and Vice Versa, in Inverse Micelle Media",
+    "authors": "A. Refik Kortan, R. Hull, R. L. Opila, Moungi G. Bawendi, M. L. Steigerwald, P. J. Carroll et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/ja00160a005",
+    "url": "https://doi.org/10.1021/ja00160a005",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "06552bcbbf19",
+    "category": "其他前沿",
+    "date": "1990-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Annual Review of Physical Chemistry",
+    "issn": "0066-426X",
+    "impactFactor": 11.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "The Quantum Mechanics Of Larger Semiconductor Clusters (",
+    "authors": "Moungi G. Bawendi, M L Steigerwald, L E Brus",
+    "abstract": "Machine learning (ML) is transforming all areas of science. The complex and time-consuming calculations in molecular simulations are particularly suitable for an ML revolution and have already been profoundly affected by the application of existing ML ...Read More",
+    "tags": [],
+    "doi": "10.1146/annurev.pc.41.100190.002401",
+    "url": "https://doi.org/10.1146/annurev.pc.41.100190.002401",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "0ea4014ed6f6",
+    "category": "其他前沿",
+    "date": "1990-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Acta Physico-Chimica Sinica",
+    "issn": "1000-6818",
+    "impactFactor": 11.4,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "The Crystal Structure of Trithiophene TCNQ Complex——The Application of MM Method and Computer Graphic Technique in the Determination of Crystal Structure",
+    "authors": "Minxie Qian, Yong Cao, Fu Heng, Tang You-Qi, Zhang Fu-Gui",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.3866/pku.whxb19900306",
+    "url": "https://doi.org/10.3866/pku.whxb19900306",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "0a0614b41fd3",
+    "category": "其他前沿",
+    "date": "1990-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Springer eBooks",
+    "issn": "",
+    "impactFactor": 0.6,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Dihydrogen Addition Studies by the Pasadena Effect",
+    "authors": "Clifford R. Bowers, P. J. Carson, David J. Norris, D. P. Weitekamp",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1007/978-3-642-76072-3_77",
+    "url": "https://doi.org/10.1007/978-3-642-76072-3_77",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "44e8056c2dd3",
+    "category": "其他前沿",
+    "date": "1990-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "New Physics Sae Mulli",
+    "issn": "0374-4914",
+    "impactFactor": 0.3,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "극좌표계에서의 N-body Simulation에 관한 연구",
+    "authors": "이기혁, 이태우, 김수용",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://koasas.kaist.ac.kr/handle/10203/60910",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "703061209346",
+    "category": "其他前沿",
+    "date": "1990-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Springer series in chemical physics",
+    "issn": "0172-6218",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Absorption Saturation Dynamics in Capped CdSe Microcrystallites Exhibiting Quantum Confinement",
+    "authors": "William L. Wilson, Moungi G. Bawendi, Lewis J. Rothberg, Paul J. Carroll, Thomas M. Jedju, Louis E. Brus et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1007/978-3-642-84269-6_78",
+    "url": "https://doi.org/10.1007/978-3-642-84269-6_78",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3f6463b75ec8",
+    "category": "其他前沿",
+    "date": "1990-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "International Conference on Ultrafast Phenomena",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Absorption Saturation Dynamics in Capped CdSe Microcrystallites Exhibiting Quantum Confinement",
+    "authors": "William L. Wilson, Moungi G. Bawendi, Lewis J. Rothberg, Thomas M. Jedju, Louis E. Brus, Michael L. Steigerwald",
+    "abstract": "Restriction of carrier wave functions in semiconductor structures of reduced dimensionality results in increased oscillator strength in the excitonic absorption which can be exploited in the design of novel nonlinear optical devices[1]. We report transient bleaching studies of CdSe \"quantum dots\" whose size is small relative to the bulk material exciton radius. Subpicosecond hole burning and steady-state luminescence spectroscopies are used to characterize the spectral dynamics and isolate the single particle spectrum of these 45 Å diameter CdSe microcrystallites. These clusters, which are grown by a new synthetic method,[2], have well developed wurtzite crystal structure,[3], high quantum yield of band edge luminescence, low saturation intensities, (≈100µJ/cm2) and long bleaching recovery times. Our measurements were performed at 25K in dilute glasses.",
+    "tags": [],
+    "doi": "10.1364/up.1990.thc10",
+    "url": "https://doi.org/10.1364/up.1990.thc10",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

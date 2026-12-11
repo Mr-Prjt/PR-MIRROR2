@@ -1,0 +1,2334 @@
+[
+  {
+    "id": "ded71cece1e5",
+    "category": "其他前沿",
+    "date": "2001-12-05",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Physics D Applied Physics",
+    "issn": "0022-3727",
+    "impactFactor": 3.4,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "An extended `quantum confinement' theory: surface-coordination imperfection modifies the entire band structure of a nanosolid",
+    "authors": "Chang Q. Sun, T. P. Chen, Beng Kang Tay, S. Li, Y. B. Zhang, Haitao Huang et al.",
+    "abstract": "With the miniaturization of a solid, quantum and interface effects become increasingly important. As a result, the band structure of a nanometric semiconductor changes: the band gap expands, the core level shifts, the bandwidth revises, and the sublevel separation within a band increases. Unfortunately, such a thorough change goes beyond the scope of currently available models such as the `quantum confinement' theory. A consistent understanding of the factors dominating the band-structure change is highly desirable. Here we present a new approach for the size-induced unusual change by adding the effect of surface-coordination deficiency-induced bond contraction to the convention of an extended solid of which the Hamiltonian contains the intraatomic trapping interaction and the interatomic binding interaction. Agreement between modelling p …",
+    "tags": [],
+    "doi": "10.1088/0022-3727/34/24/308",
+    "url": "https://doi.org/10.1088/0022-3727/34/24/308",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "7ef2d89bbf79",
+    "category": "其他前沿",
+    "date": "2001-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "uchicago",
+        "name": "芝加哥大学（Talapin）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A New Approach to Crystallization of CdSe Nanoparticles into Ordered Three-Dimensional Superlattices",
+    "authors": "Dmitri V. Talapin, Elena V. Shevchenko, A. Kornowski, Nikolai P. Gaponik, Markus Haase, Andrey L. Rogach et al.",
+    "abstract": "The growth of colloidal crystals of CdSe via controlled oversaturation is reported by these authors. In individual 3D quantum dot arrays formed in this manner, individual CdSe nanocrystals play the role of building blocks—artificial atoms in the next level of hierarchy (see also cover). Two different types of crystals— irregular and perfectly faceted hexagonal (see Figure)—can be prepared, depending on the speed of nucleation.",
+    "tags": [],
+    "doi": "10.1002/1521-4095(200112)13:24<1868::aid-adma1868>3.0.co;2-0",
+    "url": "https://doi.org/10.1002/1521-4095(200112)13:24<1868::aid-adma1868>3.0.co;2-0",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "67b1576b0c40",
+    "category": "其他前沿",
+    "date": "2001-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "MRS Bulletin",
+    "issn": "0883-7694",
+    "impactFactor": 3.7,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Doping and Charging in Colloidal Semiconductor Nanocrystals",
+    "authors": "Moonsub Shim, Congjun Wang, David J. Norris, Philippe Guyot‐Sionnest",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1557/mrs2001.257",
+    "url": "https://doi.org/10.1557/mrs2001.257",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "f3085a9a6664",
+    "category": "其他前沿",
+    "date": "2001-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "MRS Bulletin",
+    "issn": "0883-7694",
+    "impactFactor": 3.7,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "New Aspects of Nanocrystal Research",
+    "authors": "Luis M. Liz‐Marzán, David J. Norris",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1557/mrs2001.253",
+    "url": "https://doi.org/10.1557/mrs2001.253",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "d3dd9fa26947",
+    "category": "其他前沿",
+    "date": "2001-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "MRS Bulletin",
+    "issn": "0883-7694",
+    "impactFactor": 3.7,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Ultrafast Carrier Dynamics, Optical Amplification, and Lasing in Nanocrystal Quantum Dots",
+    "authors": "Victor I. Klimov, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1557/mrs2001.256",
+    "url": "https://doi.org/10.1557/mrs2001.256",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "04eb8915cc52",
+    "category": "OLED",
+    "date": "2001-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Nanoscience and Nanotechnology",
+    "issn": "1533-4880",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Time-Resolved Luminescence in Conducting Polymer/Antidot Nanocomposites",
+    "authors": "L. Bakueva, S. F. Musikhin, Edward Hartley Sargent",
+    "abstract": "We report modification of the structure and properties of conjugated polymers through controlled embedding wide-gap nanocrystals (antidots) within the polymer matrix. Investigations were carried out by means of stationary and time-resolved photoluminescence. Antidots strongly modify the luminescence spectrum of poly(p-phenylene vinylene) but have almost no influence on the spectrum of poly(2-(6-cyano-6'-methylheptyloxy)-1, 4-phenylene. We explain this observation with respect to the different chain structure and electron density distribution in these two materials. The temporal evolution of luminescence spectra in polymer/antidot composites contains a series of characteristic times. The shortest of these (0.35-0.6 ns) are independent of antidot material and characterize processes in the polymer matrix. Larger times considerably exceeding …",
+    "tags": [],
+    "doi": "10.1166/jnn.2001.062",
+    "url": "https://doi.org/10.1166/jnn.2001.062",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "dd96d81bbe6e",
+    "category": "其他前沿",
+    "date": "2001-11-28",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nanotechnology",
+    "issn": "0957-4484",
+    "impactFactor": 3.1,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Non-equilibrium carriers and recombination phenomena in type-II quantum dots",
+    "authors": "Alexander Shik, Harry E. Ruda, Edward Hartley Sargent",
+    "abstract": "Non-equilibrium properties of quantum dots forming type-II heterostructures with the matrix material are analysed theoretically. Their main distinction from standard type-I dots results from the separation of non-equilibrium carriers in a staggered band diagram and, hence, a decisive role of Coulomb potentials creating potential barriers for recombination. Depending on the material parameters and temperature, these barriers are overcome either by activation or by tunnelling. For both recombination mechanisms, the amplitude of potential, the quantum dot charge, the recombination time, the luminescence spectrum and some other non-equilibrium characteristics are calculated for different intensities of optical excitation.",
+    "tags": [],
+    "doi": "10.1088/0957-4484/12/4/330",
+    "url": "https://doi.org/10.1088/0957-4484/12/4/330",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "8636ab310ced",
+    "category": "其他前沿",
+    "date": "2001-11-28",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Polarization spectroscopy of single CdSe quantum rods",
+    "authors": "X. Chen, Amjad Y. Nazzal, David J. Goorskey, Min Xiao, Z. Adam Peng, Xiaogang Peng",
+    "abstract": "Excitation and emission spectra of CdSe single quantum rods with aspect ratios of 2 and 4 were investigated by far-field microscopic technique. Typical spectral linewidths of the rods are less than 60 meV at room temperature. Both excitation and emission of the single rods exhibit strong polarization dependence, indicating that dipole moment exists along the long axis of the rods, e.g., the unique axis c of the wurtzite structure.",
+    "tags": [],
+    "doi": "10.1103/physrevb.64.245304",
+    "url": "https://doi.org/10.1103/physrevb.64.245304",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ef91c2280b0d",
+    "category": "其他前沿",
+    "date": "2001-11-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry B",
+    "issn": "1520-5207",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "uchicago",
+        "name": "芝加哥大学（Talapin）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Evolution of an Ensemble of Nanoparticles in a Colloidal Solution: Theoretical Study",
+    "authors": "Dmitri V. Talapin, Andrey L. Rogach, Markus Haase, Horst Weller",
+    "abstract": "The evolution of a nanosized particle in colloidal solution has been studied theoretically. The model developed is based on the size dependence of the activation energies of the growth and dissolution processes and takes into account the mass transport dynamics. Using this model, Monte Carlo simulations of the evolution of an ensemble of growing nanoparticles during Ostwald ripening have been performed, and conditions leading to either “focusing” or “defocusing” of the particle size distribution were found. The stationary particle size distribution inherent to the Ostwald ripening process in ensembles of nanoparticles less than 5 nm in radius is narrower and more symmetric than that predicted by the Lifshitz−Slyozov−Wagner theory valid for ensembles of larger (>20 nm in radius) colloidal particles. The growth of nanoparticles in the diffu …",
+    "tags": [],
+    "doi": "10.1021/jp012229m",
+    "url": "https://doi.org/10.1021/jp012229m",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "d1e747f89cae",
+    "category": "其他前沿",
+    "date": "2001-11-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nature",
+    "issn": "0028-0836",
+    "impactFactor": 50.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "On-chip natural assembly of silicon photonic bandgap crystals",
+    "authors": "Yurii A. Vlasov, Xiang-Zheng Bo, James C. Sturm, David J. Norris",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1038/35104529",
+    "url": "https://doi.org/10.1038/35104529",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "28285569557e",
+    "category": "LED",
+    "date": "2001-11-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Current Applied Physics",
+    "issn": "1567-1739",
+    "impactFactor": 2.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Excitation energy transfer in dye-doped ternary polymer blends for light-emitting diodes and lasers",
+    "authors": "Tae‐Woo Lee, O Ok Park, Hyun Nam Cho, Young‐Chul Kim",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s1567-1739(01)00036-0",
+    "url": "https://doi.org/10.1016/s1567-1739(01)00036-0",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ae13feaf5ec8",
+    "category": "OLED",
+    "date": "2001-10-19",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+    "issn": "0277-786X",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Decay behavior of electroluminescence of europium complex molecules dispersed in a poly(N-vinycarbazole)",
+    "authors": "Junbiao Peng, Noriyuki Takada, Nobutsugu Minami",
+    "abstract": "The process of electroluminescence (EL) decay of devices made by a trivalent europium (Eu) complex, Eu(DBM)3(phen)(DBM=dibenzoylmethane, phen=phenanthroline), dispersed in poly(N-vinycarbazole) (PVK), has been studied. The decay process exhibits the characteristics of the time constant being independent of the intensity of pulsed drive voltage and the EL intensity having nearly single exponential dependence on the decay time. The decay process is considered as the monomolecular recombination process. By analyzing the process, we believe that the charged carrier concentrations (involving both holes and electrons) at initial state (the decay time t=o) do not influence the time constant, indicating that injected holes and electrons within PVK film are of unbalance seriously. From this point of view, we discussed an efficient device based on Eu(DBM)3 (phen) dispersed in polymer structure.",
+    "tags": [],
+    "doi": "10.1117/12.444996",
+    "url": "https://doi.org/10.1117/12.444996",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "34a913a86ad5",
+    "category": "其他前沿",
+    "date": "2001-10-10",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chinese Physics Letters",
+    "issn": "0256-307X",
+    "impactFactor": 5.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Time-Dependent Analysis of High-Gain Triggering in Semi-insulating GaAs Photoconductive Switches",
+    "authors": "Shi Wei, Zhao Wei, Zhenxian Liang, Xiao Wei Sun",
+    "abstract": "The transient transport of photo-generated carriers and temporal variation of the built-in field, during triggering in semi-insulating GaAs photoconductive switches, have been investigated by using a special Monte Carlo particle simulator. It shows that the built-in field can exceed the intrinsic avalanche field of semi-insulating GaAs under certain optical and electrical conditions. In such a case, local breakdown ionization is considered to be responsible for the transition in GaAs high-gain switching. The optical and electrical triggering thresholds are calculated and the calculated values of optical and electrical thresholds and partial delay time are in agreement with the published experimental data.",
+    "tags": [],
+    "doi": "10.1088/0256-307x/18/11/317",
+    "url": "https://doi.org/10.1088/0256-307x/18/11/317",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "22ee169dbc19",
+    "category": "OLED",
+    "date": "2001-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Applied Physics",
+    "issn": "0021-8979",
+    "impactFactor": 2.6,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Direct observation of structural changes in organic light emitting devices during degradation",
+    "authors": "Dmitry Kolosov, Douglas S. English, Vladimir Bulović, Paul F. Barbara, Stephen R. Forrest, Mark E. Thompson",
+    "abstract": "A method for studying the degradation of organic light emitting devices (OLEDs) in real time is described. Transparent OLEDs allow for the spatial correlation of cathode topographic images with optical images (transmission, photoluminescence, and electroluminescence) of the devices throughout the degradation process. In this study we focused on the evolution of nonemissive, “dark” spots during device operation. We conclude that the electroluminescent dark spots originate as nonconductive regions at the cathode/organic interface and expand or grow as a result of exposure to atmosphere. We propose a mechanism of dark spot growth involving aerobic oxidation of the cathode/organic interfacial region, leading to a highly resistive, carrier blocking interface at the dark spot locations. No initial defects on the cathode surface, which might be …",
+    "tags": [
+      "OLED"
+    ],
+    "doi": "10.1063/1.1389760",
+    "url": "https://doi.org/10.1063/1.1389760",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "935cd749ab2b",
+    "category": "LED",
+    "date": "2001-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Molecular crystals and liquid crystals science technology. Section A, Molecular crystals and liquid crystals/Molecular crystals and liquid crystals science and technology. Section A, Molecular crystals and liquid crystals",
+    "issn": "1026-5422",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "White Emission from a Polymer Blend Light-Emitting Diode by Incomplete Cascade Energy Transfer",
+    "authors": "Tae‐Woo Lee, O. Ok Park, Hyun Nam Cho, Jae‐Min Hong, Young Chul Kim",
+    "abstract": "White light emission was obtained from a polymer light-emitting diode (LED) made of a ternary polymer blend comprised of poly(9-vinylcarbazole) (PVK), poly(9,9′-dihexlyfluorene-2,7-divinylene-mphenylenevinylene-stat-p-phenylenevinylene) (CPDHFPV), and poly[2-methoxy-5-(2′-(ethyl-hexyloxy)-1,4-phenylenevinylene) (MEH-PPV) (19:1:1 by wt.). Incomplete cascade energy transfer was employed to obtain white emission from the polymer blend LED. Compatibility between PVK and CPDHFPV facilitated the Förster-type energy transfer from PVK to CPDHFPV. However, poor compatibility between CPDHFPV and MEH-PPV resulted in a partial energy transfer between the polymers causing the blend to emit two colors simultaneously. Consequently, pure white color near CIE coordinate (0.33, 0.33) could be obtained with a low sensitivity to the drive voltage.",
+    "tags": [],
+    "doi": "10.1080/10587250108024777",
+    "url": "https://doi.org/10.1080/10587250108024777",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "1bc3c8fde66d",
+    "category": "LED",
+    "date": "2001-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Molecular crystals and liquid crystals science technology. Section A, Molecular crystals and liquid crystals/Molecular crystals and liquid crystals science and technology. Section A, Molecular crystals and liquid crystals",
+    "issn": "1026-5422",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Use of a Single Anionic Conductor as a Hole-Injecting Material for Polymer Light-Emitting Diodes",
+    "authors": "Tae‐Woo Lee, O. Ok Park",
+    "abstract": "A single anionic conductor (SAC) was employed to improve the hole injection properties in an Al anode/SAC/poly[2-methoxy-5-(2′-(ethylhexyloxy)-1,4-phenylenevinylene) emissive layer/indium tin oxide cathode device. The SAC possesses an excellent hole-injection property, because of ionic space charge accumulation near the anode by the good chain segmental motion of the soft block in the polymer chains of the SAC. Thus, a balanced injection of an electron-hole pair can be achieved to greatly improve the quantum efficiency.",
+    "tags": [],
+    "doi": "10.1080/10587250108024723",
+    "url": "https://doi.org/10.1080/10587250108024723",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "8d8d07d503b6",
+    "category": "OLED",
+    "date": "2001-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "한국고분자학회 학술대회 연구논문 초록집",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Nanoparticle approach to enthance Lifetime of conjugated polymer devices",
+    "authors": "임용택, 이태우, 이호철, 정희태, 박오옥",
+    "abstract": "",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "",
+    "url": "http://www.dbpia.co.kr/Article/NODE06254366",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "51838a753bd0",
+    "category": "其他前沿",
+    "date": "2001-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "한국고분자학회 학술대회 연구논문 초록집",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Well-ordered Polymer.clay Layer-by-Layer film formation through spin-assembly",
+    "authors": "이호철, 이태우, 박오옥",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE06254634",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "bebd52e30ca4",
+    "category": "其他前沿",
+    "date": "2001-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "한국고분자학회 학술대회 연구논문 초록집",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Lasing in Liquid crystalline polymer blends",
+    "authors": "김영철, 이태우, 박오옥, 조현남",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE06254570",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "048e8f40dbed",
+    "category": "其他前沿",
+    "date": "2001-09-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Materials Science Materials in Electronics",
+    "issn": "0957-4522",
+    "impactFactor": 3.3,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Azobenzenes for photonic network applications: Third-order nonlinear optical properties",
+    "authors": "Lukasz Brzozowski, Edward Hartley Sargent",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1023/a:1012446007088",
+    "url": "https://doi.org/10.1023/a:1012446007088",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "e635ee070baf",
+    "category": "LED",
+    "date": "2001-09-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Applied Physics",
+    "issn": "0021-8979",
+    "impactFactor": 2.6,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Polymer light-emitting devices using ionomers as an electron injecting and hole blocking layer",
+    "authors": "Tae‐Woo Lee, O Ok Park, Lee‐Mi Do, Taehyoung Zyung, Taek Ahn, Hong‐Ku Shim",
+    "abstract": "The effect of ion concentration, neutralization level and counterions in ionomers was systematically studied to obtain the optimal electroluminescent (EL) characteristics in polymer light-emitting diodes using poly[2-methoxy-5-(2′-ethyl-hexyloxy)-1,4-phenylenevinylene] (MEH-PPV) for the emissive layer and sulfonated polystyrene (SPS) ionomers for the electron-injecting layer. The optimum ion concentration of NaSPS was determined to be at 6.7 mol %. Ionomers with a higher neutralization level make the EL device more efficient, with the highest efficiency being at 200% overneutralization. The ionomer with a smaller metal counter ion greatly enhances the efficiency of EL devices with the indium–tin–oxide/MEH-PPV/LiSPS/Al device having the highest EL quantum efficiency, 1.18% photons/electron. The dominant factor in enhancing the luminance is …",
+    "tags": [],
+    "doi": "10.1063/1.1391215",
+    "url": "https://doi.org/10.1063/1.1391215",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a1db71750dc9",
+    "category": "其他前沿",
+    "date": "2001-09-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Applied Physics",
+    "issn": "0021-8979",
+    "impactFactor": 2.6,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Bond contraction and lone pair interaction at nitride surfaces",
+    "authors": "Changqing Sun, Beng Kang Tay, Shu Ping Lau, Xiao Wei Sun, Xiaofei Zeng, S. Li et al.",
+    "abstract": "It is shown that bond contraction and nonbonding lone-pair interaction dominate at nitride surfaces. The maximum elastic recovery of a nitride surface was found to be 100% under a relatively lower nanoindentation load (<1.0 mN) and the hardness of the surface was found to be 100% higher than the bulk value. It is interpreted that the spontaneous bond contraction, estimated at 12%–14%, strengthens the binding energy and hence the hardness and Young’s modulus at the surface. The lone-pair weak interaction claims the responsibility for (i) the high elastic recovery, (ii) the lower Raman frequencies of vibration, and (iii) the existence of critical loads for slide friction or lone-pair broken.",
+    "tags": [],
+    "doi": "10.1063/1.1390305",
+    "url": "https://doi.org/10.1063/1.1390305",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "d74a60e82086",
+    "category": "其他前沿",
+    "date": "2001-08-30",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nano Letters",
+    "issn": "1530-6984",
+    "impactFactor": 9.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "ugent",
+        "name": "根特大学（Hens）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Shell-Tunneling Spectroscopy of the Single-Particle Energy Levels of Insulating Quantum Dots",
+    "authors": "Erik P. A. M. Bakkers, Zeger Hens, Alex Zunger, Alberto Franceschetti, Leo P. Kouwenhoven, Leonid Gurevich et al.",
+    "abstract": "The energy levels of CdSe quantum dots are studied by scanning tunneling spectroscopy. By varying the tip−dot distance, we switch from “shell-filling” spectroscopy (where electrons accumulate in the dot and experience mutual repulsion) to “shell-tunneling” spectroscopy (where electrons tunnel, one at a time, through the dot). Shell-tunneling spectroscopy provides the single-particle energy levels of the CdSe quantum dot. The results of both types of tunneling spectroscopy are compared with pseudopotential many-body calculations.",
+    "tags": [],
+    "doi": "10.1021/nl015572b",
+    "url": "https://doi.org/10.1021/nl015572b",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "d73f150d4f83",
+    "category": "其他前沿",
+    "date": "2001-08-20",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Applied Physics Letters",
+    "issn": "0003-6951",
+    "impactFactor": 3.5,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Intense and stable blue-light emission of Pb(ZrxTi1−x)O3",
+    "authors": "Chang Q. Sun, Da Jin, Ji Zhou, S. Li, Beng Kang Tay, Shu Ping Lau et al.",
+    "abstract": "A single band of photoluminescence (PL) has been detected at room temperature from the Pb(ZrxTi1−x)O3 (x=0–1.0) surface. The intense and stable PL band covers 475±50 nm (or 2.67±0.25 eV) wavelengths and the corresponding photoexcitation (PE) band is in the range of 305±45 nm. It is found that changing the x value causes a negligible shift of the PL and PE peaks, and the light emission is subject to the Pb presence. The minimal lifetime of the excited photons was found to be 0.03 ms at x=0.5 and the maximum lifetime of 0.60 ms can be achieved by either decreasing or increasing the x values.",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1063/1.1394946",
+    "url": "https://doi.org/10.1063/1.1394946",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "956b05924ecc",
+    "category": "LED",
+    "date": "2001-08-17",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Polymer Science Part A Polymer Chemistry",
+    "issn": "0887-624X",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Synthesis and luminescence of polyphosphazenes with carbazolyl side chains",
+    "authors": "Zhen Li, Jingui Qin, Xianyu Deng, Yong Cao",
+    "abstract": "Two new blue‐light‐emitting polyphosphazenes (1 and 2) containing carbazolyl groups as side chains were synthesized from a highly reactive macromolecular intermediate by a nucleophilic substitution reaction. Molecular structural characterization for the polymers was presented by 1H NMR, IR, and ultraviolet–visible spectra, gel permeation chromatography, and differential scanning calorimetry. The polymers exhibited excellent solubility in common organic solvents and were thermally stable. A fluorescence analysis of the two materials in tetrahydrofuran showed a strong blue light emitting. The quantum yields of the polyphosphazenes were 0.55 for 1 and 0.64 for 2, relative to quinoline (in 0.1 N H2SO4). An electroluminescent diode was fabricated, and a bright blue light was observed; the maximum external quantum efficiency was about 0.026% at …",
+    "tags": [],
+    "doi": "10.1002/pola.1324",
+    "url": "https://doi.org/10.1002/pola.1324",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "9a64b9f5f314",
+    "category": "其他前沿",
+    "date": "2001-08-16",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of the American Chemical Society",
+    "issn": "0002-7863",
+    "impactFactor": 14.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Photochemical Instability of CdSe Nanocrystals Coated by Hydrophilic Thiols",
+    "authors": "José Aldana, Y. Andrew Wang, Xiaogang Peng",
+    "abstract": "The photochemical instability of CdSe nanocrystals coated by hydrophilic thiols was studied nondestructively and systematically in water. The results revealed that the photochemical instability of the nanocrystals actually included three distinguishable processes, namely the photocatalytic oxidation of the thiol ligands on the surface of nanocrystals, the photooxidation of the nanocrystals, and the precipitation of the nanocrystals. At first, the thiol ligands on the surface of a nanocrystal were gradually photocatalytically oxidized using the CdSe nanocrystal core as the photocatalyst. This photocatalytic oxidation process was observed as a zero-order reaction in terms of the concentration of the free thiols in the solution. The photogenerated holes in a nanocrystal were trapped onto the thiol ligands bound on the surface of the nanocrys …",
+    "tags": [],
+    "doi": "10.1021/ja016424q",
+    "url": "https://doi.org/10.1021/ja016424q",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "5cf1a84f86fa",
+    "category": "OLED",
+    "date": "2001-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Materials Science and Engineering B",
+    "issn": "0921-5107",
+    "impactFactor": 6.4,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Synthesis and characterization of novel fluorene–thiophene-based conjugated copolymers",
+    "authors": "Bin Liu, Wang‐Lin Yu, Jian Pei, Yee‐Hing Lai, Wei Huang, Yu‐Hua Niu et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0921-5107(01)00593-1",
+    "url": "https://doi.org/10.1016/s0921-5107(01)00593-1",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "145f1a53a3c8",
+    "category": "OLED",
+    "date": "2001-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Carrier mobilities of polymer/organo-clay nanocomposite electroluminescent devices",
+    "authors": "Tae‐Woo Lee, O Ok Park, Jae‐Min Hong, Dong Young Kim, Young Chul Kim",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0040-6090(01)01113-0",
+    "url": "https://doi.org/10.1016/s0040-6090(01)01113-0",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "c0e4eecd1ff0",
+    "category": "OLED",
+    "date": "2001-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Lasing actions from a liquid crystalline polymer blend",
+    "authors": "Tae‐Woo Lee, O Ok Park, Hyun Nam Cho, Dong Young Kim, Chung Yup Kim, Young‐Chul Kim",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0040-6090(01)01105-1",
+    "url": "https://doi.org/10.1016/s0040-6090(01)01105-1",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "9fd1c5d117c1",
+    "category": "其他前沿",
+    "date": "2001-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "IEEE Photonics Technology Letters",
+    "issn": "1041-1135",
+    "impactFactor": 2.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Modal characteristics of ARROW-type vertical-cavity surface-emitting lasers",
+    "authors": "Tae‐Woo Lee, Susan C. Hagness, Delai Zhou, Luke James Mawst",
+    "abstract": "Antiresonant reflecting optical waveguide (ARROW-type) vertical-cavity surface-emitting lasers are designed for high-power single-mode operation. A detailed full-vector finite-difference time-domain (FDTD) study shows strong modal discrimination in favor of the fundamental mode for large aperture (>6 μm), large index-step (/spl Delta/n>0.025) simplified ARROW-type devices. The FDTD model identifies the polarization-dependent radiation losses of the higher order modes, which prevent them from reaching laser threshold.",
+    "tags": [],
+    "doi": "10.1109/68.935798",
+    "url": "https://doi.org/10.1109/68.935798",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "d5186dd68e68",
+    "category": "LED",
+    "date": "2001-07-30",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Applied Physics Letters",
+    "issn": "0003-6951",
+    "impactFactor": 3.5,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Efficient polymer light emitting diodes with metal fluoride/Al cathodes",
+    "authors": "Xiaohui Yang, Yueqi Mo, Wei Yang, Gang Yu, Yong Cao",
+    "abstract": "We reported efficient polymer light emitting diodes with alkali and alkaline earth metal fluoride Al cathodes. The quantum efficiencies of these devices are more than two orders of magnitude higher than those in devices without fluoride layer, comparable to the best data reported with similar electroluminescent polymers. The mechanism of the metal fluoride/Al bilayer cathodes was also discussed based on photovoltaic, ac impedance, and photoluminescence efficiency measurement.",
+    "tags": [],
+    "doi": "10.1063/1.1389323",
+    "url": "https://doi.org/10.1063/1.1389323",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "208a08ffa7c8",
+    "category": "其他前沿",
+    "date": "2001-07-17",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Physics D Applied Physics",
+    "issn": "0022-3727",
+    "impactFactor": 3.4,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Dielectric suppression and its effect on photoabsorption of nanometric semiconductors",
+    "authors": "Chang Q. Sun, Xiao Wei Sun, Beng Kang Tay, Shu Ping Lau, Haitao Huang, Shuangyou Li",
+    "abstract": "Deeper insight is presented into the origin of the dielectric suppression and its effect on the photoabsorption of nanometric semiconductors. Consistency between modelling predictions and experimental observations reveals that the dielectric suppression originates from the enhancement of the crystal field due to surface bond contraction and the rise of the surface-to-volume ratio with decreasing particle size. The suppression of the dielectric function will lead to a blue shift in photoabsorption edges, which may find application in microelectronic and photonic devices of nanometre scales.",
+    "tags": [],
+    "doi": "10.1088/0022-3727/34/15/316",
+    "url": "https://doi.org/10.1088/0022-3727/34/15/316",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "54d479ffde4a",
+    "category": "其他前沿",
+    "date": "2001-07-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Optical and Quantum Electronics",
+    "issn": "0306-8919",
+    "impactFactor": 3.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "ntu",
+        "name": "南洋理工大学（Demir）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Optically controlled optical gate with an optoelectronic dual diode structure – theory and experiment",
+    "authors": "Micah B. Yairi, Hilmi Volkan Demir, David A. B. Miller",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1023/a:1017516826832",
+    "url": "https://doi.org/10.1023/a:1017516826832",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "819e5601d46b",
+    "category": "OLED",
+    "date": "2001-07-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Luminescence",
+    "issn": "0022-2313",
+    "impactFactor": 3.5,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Electroluminescence of fullerene C60-doped poly(methyl methacrylate)",
+    "authors": "Gui Zhi Li, Junbiao Peng, Nobutsugu Minami",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0022-2313(01)00195-8",
+    "url": "https://doi.org/10.1016/s0022-2313(01)00195-8",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "422176feeecf",
+    "category": "其他前沿",
+    "date": "2001-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nano Letters",
+    "issn": "1530-6984",
+    "impactFactor": 9.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Alternative Routes toward High Quality CdSe Nanocrystals",
+    "authors": "Lianhua Qu, Z. Adam Peng, Xiaogang Peng",
+    "abstract": "Different kinds of safe, common, and low-cost compounds were proven to be good solvents/precursors for the synthesis of high quality CdSe nanocrystals. The size, shape, and crystal structure of CdSe nanocrystals synthesized by these alternative routes can be varied in a controllable manner in a very broad size range, from about 1.5 nm to above 25 nm. Without any size sorting, the size distribution of the wurtzite nanocrystals in the size range smaller than about 15 nm can be readily controlled as narrow as with 5−10% relative standard deviation. The highest photoluminescence quantum efficiency of the nanocrystals was up to 20−30%. Cd(Ac) 2 and fatty acids were found to be the most versatile cadmium precursor and solvent/ligand, respectively. The synthesis of high quality CdSe nanocrystals in the current systems is not feasible when the sy …",
+    "tags": [],
+    "doi": "10.1021/nl0155532",
+    "url": "https://doi.org/10.1021/nl0155532",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "689ac3be3da9",
+    "category": "其他前沿",
+    "date": "2001-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Combustion and Flame",
+    "issn": "0010-2180",
+    "impactFactor": 6.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Measurements of minimum ignition energy by using laser sparks for hydrocarbon fuels in air: propane, dodecane, and jet-A fuel",
+    "authors": "Tae‐Woo Lee, Vivek Jain, Stuart Kozola",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0010-2180(01)00248-6",
+    "url": "https://doi.org/10.1016/s0010-2180(01)00248-6",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "d167f761ac30",
+    "category": "OLED",
+    "date": "2001-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "White emission from a ternary polymer blend by incomplete cascade energy transfer",
+    "authors": "Tae‐Woo Lee, O Ok Park, Hyun Nam Cho, Jae‐Min Hong, Chung Yup Kim, Young Chul Kim",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0379-6779(00)00566-x",
+    "url": "https://doi.org/10.1016/s0379-6779(00)00566-x",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "018414c2019a",
+    "category": "其他前沿",
+    "date": "2001-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Crystal Growth",
+    "issn": "0022-0248",
+    "impactFactor": 2.6,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "hongik",
+        "name": "弘益大学（Heesun Yang）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Effects of pre-anneal treatment on the optical characteristics of lead tungstate single crystal",
+    "authors": "Do-Hyung Kim, Heesun Yang, Kyung-Dong Chang, Hyoyeol Park, Myoung‐Bok Lee, Jinho Lee et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0022-0248(01)01372-0",
+    "url": "https://doi.org/10.1016/s0022-0248(01)01372-0",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "1767524d832d",
+    "category": "太阳能电池",
+    "date": "2001-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Defense Technical Information Center (DTIC)",
+    "issn": "",
+    "impactFactor": 0.3,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Non-Equilibrium Carriers in Type-II Quantum Dots",
+    "authors": "Alexander Shik, Harry E. Ruda, Edward Hartley Sargent",
+    "abstract": "The spatial distribution and recombination of nonequilibrium electrons and holes in a system of type-II quantum dots is considered theoretically. In this system contrary to the well known type-I quantum dots system one type of carrier is confined to the dot whereas the other type is localized in a Coulomb potential well outside the dot. The alters the recombination processes dramatically and results in new intensity and temperature dependencies in the photoconductivity. Possible device applications of type-II quantum dots, in particular for photovoltaic structures, are discussed.",
+    "tags": [],
+    "doi": "",
+    "url": "http://oai.dtic.mil/oai/oai?&verb=getRecord&metadataPrefix=html&identifier=ADP013236",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "7cbc2c6e29b3",
+    "category": "OLED",
+    "date": "2001-05-23",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chemistry of Materials",
+    "issn": "0897-4756",
+    "impactFactor": 8.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Efficient Photoluminescence and Electroluminescence from Environmentally Stable Polymer/Clay Nanocomposites",
+    "authors": "Tae‐Woo Lee, O. O. Park, Jang‐Joo Kim, Jae‐Min Hong, Young C. Kim",
+    "abstract": "The potential use of polymer light-emitting devices is ultimately limited by their low quantum efficiency as well as by their poor stability against oxygen and moisture. To simultaneously solve these drawbacks, light-emitting devices using the polymer/layered silicate nanocomposite with good gas-barrier properties were fabricated by blending poly[2-methoxy-5-(2‘-ethyl-hexyloxy)-1,4-phenylenevinylene] (MEH-PPV) with organoclay. The 2-dimensional nanocomposite film shows higher photoluminescence (PL) output and better photostability when compared with the pure MEH-PPV film of the same thickness. Electroluminescence (EL) efficiency is also enhanced. This 2-dimensional lamellar type nanocomposite structure efficiently confines not only both electrons and holes to enhance the recombination rate but also excitons to improve singlet radiative de …",
+    "tags": [],
+    "doi": "10.1021/cm010201h",
+    "url": "https://doi.org/10.1021/cm010201h",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "cbe8cb4242ee",
+    "category": "其他前沿",
+    "date": "2001-05-02",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Blinking statistics in single semiconductor nanocrystal quantum dots",
+    "authors": "Ken T. Shimizu, R. Neuhäuser, Catherine A. Leatherdale, S. A. Empedocles, Wing-Keung Woo, Moungi G. Bawendi",
+    "abstract": "Statistical studies of fluorescence intermittency in single CdSe nanocrystal quantum dots (QD's) reveal a temperature-independent power-law distribution in the histogram of on and off times---the time periods before the QD turns from emitting to nonemitting (bright to dark) and vice versa. Every QD shows a similar power-law behavior for the off-time distribution regardless of temperature, excitation intensity, surface morphology or size. We propose a dynamic model of tunneling between core and trapped charged states to explain the universal power-law statistics of the blinking events observed. The on-time probability distributions show evidence of both a tunneling mechanism similar to the off-time statistics and a secondary, photoinduced process that leads to a truncation of the power law. The same blinking statistics are also observed for single CdTe nanocrystal QD's.",
+    "tags": [],
+    "doi": "10.1103/physrevb.63.205316",
+    "url": "https://doi.org/10.1103/physrevb.63.205316",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "47443746a669",
+    "category": "太阳能电池",
+    "date": "2001-05-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry B",
+    "issn": "1520-5207",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "uchicago",
+        "name": "芝加哥大学（Talapin）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Structural, Optical, and Photoelectrochemical Properties of Nanocrystalline TiO2−In2O3Composite Solids and Films Prepared by Sol−Gel Method",
+    "authors": "Sergey K. Poznyak, Dmitri V. Talapin, Anatoly I. Kulak",
+    "abstract": "Nanocrystalline titanium and indium oxides and TiO 2 −In 2 O 3 composites have been prepared by sol−gel technique using concentrated hydrous titanium dioxide and indium hydroxide sols. Structure, optical, and photoelectrochemical properties of the composites with different molar ratios of TiO 2 to In 2 O 3 have been studied. The binary oxide films and xerogels annealed at temperatures from 200 to 700 °C have a nanocrystalline structure without the chemical interaction between the oxides. However, there is a strong mutual influence of the components of the binary oxide systems, during their annealing which manifests itself in thermogravimetry and differential scanning calorimetry measurements and in a marked effect on the oxide crystallite size. Highly transparent TiO 2 −In 2 O 3 films fabricated by spin-coating technique exhibit extreme d …",
+    "tags": [],
+    "doi": "10.1021/jp003247r",
+    "url": "https://doi.org/10.1021/jp003247r",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "af5bd61925f9",
+    "category": "其他前沿",
+    "date": "2001-04-24",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Spin spectroscopy of dark excitons in CdSe quantum dots to 60 T",
+    "authors": "Ezekiel Johnston‐Halperin, D. D. Awschalom, Scott A. Crooker, Al. L. Éfros, Matthew Scott Rosen, Xiaogang Peng et al.",
+    "abstract": "Polarization-resolved magnetophotoluminescence spectroscopy is used to study exciton spin states in 40--80 \\AA{} diameter chemically synthesized CdSe quantum dots (QDs) at temperatures $T=1.2--50\\mathrm{K}.$ The spin polarization is found not to saturate in magnetic fields to 60 T and time-resolved studies indicate a thermal population of exciton states. A simple model incorporating the angle-dependent Zeeman splitting and bright-dark level mixing in these randomly oriented quantum dots is constructed in quantitative agreement with the data. Fits using this model yield a dark exciton g factor of \\ensuremath{\\sim}0.9 at $T=1.45\\mathrm{K},$ which is independent of QD diameter and exhibits a surprising increase with increasing temperature.",
+    "tags": [],
+    "doi": "10.1103/physrevb.63.205309",
+    "url": "https://doi.org/10.1103/physrevb.63.205309",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "068306cc7bf5",
+    "category": "其他前沿",
+    "date": "2001-04-04",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Observation of solvatochromism in CdSe colloidal quantum dots",
+    "authors": "Catherine A. Leatherdale, Moungi G. Bawendi",
+    "abstract": "We report solvatochromatic shifts in the absorption spectra of colloidal CdSe quantum dots that are consistent with the change in polarization energy of the quantum-confined exciton. Good agreement with theory is found when the screening from the ligand shell is included. The polarization energy also accounts for the spectral shift between dilute dispersions and close-packed quantum dot solids. Experiments with pure and mixed-size quantum dot solids suggest that solvatochromism dominates the redshift observed with quantum dot (2--6-nm diameter) solids.",
+    "tags": [],
+    "doi": "10.1103/physrevb.63.165315",
+    "url": "https://doi.org/10.1103/physrevb.63.165315",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "8277b98cd994",
+    "category": "其他前沿",
+    "date": "2001-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "IEEE Communications Letters",
+    "issn": "1089-7798",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Optical CDMA using 2-D codes: the optimal single-user detector",
+    "authors": "Tsung-Wen Chang, Edward Hartley Sargent",
+    "abstract": "We consider the error performance of an optical code-division multiple access network in which two-dimensional codes are generated in time and wavelength. We show from first principles that the optimum single-user detection scheme which yields is the AND detector. By replacing the widely considered SUM detector with the AND detector, the channel capacity can be at least doubled for a given data rate, number of active users, and bit error rate. We have also shown that the error performance of a random code gives a tight upper bound on the performance of deterministic code with the same weight and dimension.",
+    "tags": [],
+    "doi": "10.1109/4234.917103",
+    "url": "https://doi.org/10.1109/4234.917103",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "f3408fe822ed",
+    "category": "其他前沿",
+    "date": "2001-03-16",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nano Letters",
+    "issn": "1530-6984",
+    "impactFactor": 9.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "uchicago",
+        "name": "芝加哥大学（Talapin）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Highly Luminescent Monodisperse CdSe and CdSe/ZnS Nanocrystals Synthesized in a Hexadecylamine−Trioctylphosphine Oxide−Trioctylphospine Mixture",
+    "authors": "Dmitri V. Talapin, Andrey L. Rogach, Andreas Kornowski, Markus Haase, Horst Weller",
+    "abstract": "Highly monodisperse CdSe nanocrystals were prepared in a three-component hexadecylamine-trioctylphosphine oxide-trioctylphosphine (HDA-TOPO-TOP) mixture. This modification of the conventional organometallic synthesis of CdSe nanocrystals in TOPO-TOP provides much better control over growth dynamics, resulting in the absence of defocusing of the particle size distribution during growth. The room-temperature quantum efficiency of the band edge luminescence of CdSe nanocrystals can be improved to 40-60% by surface passivation with inorganic (ZnS) or organic (alkylamines) shells.",
+    "tags": [
+      "Passivation"
+    ],
+    "doi": "10.1021/nl0155126",
+    "url": "https://doi.org/10.1021/nl0155126",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "7ae91532c064",
+    "category": "其他前沿",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Chemical Approaches to Three-Dimensional Semiconductor Photonic Crystals",
+    "authors": "David J. Norris, Yu. A. Vlasov",
+    "abstract": "We review recent efforts to make three-dimensional semiconductor photonic crystals using self-assembly techniques. These approaches, which utilize a synthetic opal as a template to shape the semiconductor material (see Figure), provide a simple and inexpensive alternative to lithographic methods. Since the resulting structures can, in principle, have a complete photonic bandgap – a property that would allow ultimate control over the flow of light – these materials may have serious implications for modern photonics.",
+    "tags": [],
+    "doi": "10.1002/1521-4095(200103)13:6<371::aid-adma371>3.0.co;2-k",
+    "url": "https://doi.org/10.1002/1521-4095(200103)13:6<371::aid-adma371>3.0.co;2-k",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "4e71c8ce567e",
+    "category": "OLED",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Enhanced quantum efficiency in polymer/layered silicate nanocomposite light-emitting devices",
+    "authors": "Tae‐Woo Lee, O Ok Park, Jihyun Yoon, Jang‐Joo Kim",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0379-6779(00)01493-4",
+    "url": "https://doi.org/10.1016/s0379-6779(00)01493-4",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ffd2d6a7e476",
+    "category": "太阳能电池",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Russian Journal of Electrochemistry",
+    "issn": "0424-8570",
+    "impactFactor": 0.7,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "uchicago",
+        "name": "芝加哥大学（Talapin）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Harmonic Analysis of Pulsed Photovoltaic Response of Titanium Dioxide Films under Local Illumination",
+    "authors": "Dmitri V. Talapin, Dmitri Sviridov, Anatoly I. Kulak",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1023/a:1009077330654",
+    "url": "https://doi.org/10.1023/a:1009077330654",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "da492c431f96",
+    "category": "其他前沿",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS March Meeting Abstracts",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Evolution of the higher order band structure in self-assembled photonic crystals",
+    "authors": "Yurii A. Vlasov, David J. Norris",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2001APS..MARZ22010V/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "53a3767c7dfe",
+    "category": "其他前沿",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS March Meeting Abstracts",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Magnetically-doped semiconductor quantum dots (nanocrystals)",
+    "authors": "David J. Norris",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2001APS..MARN11001N/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a56487a7d247",
+    "category": "其他前沿",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS March Meeting Abstracts",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Photophysics of Charged CdSe Quantum Dots",
+    "authors": "Wing-Keung Woo, Kouichi Shimizu, Mirna Vitasovic, Moungi G. Bawendi, Michael F. Rubner, R. Neuhäuser et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2001APS..MARN11004W/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "851973aadc07",
+    "category": "其他前沿",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Selective Semiconductor Nanocluster Deposition on Eptaxially Patterned Semicrystalline Block Copolymer Film",
+    "authors": "Cheolmin Park, Jin‐Wook Lee, Klavs F. Jensen, Moungi G. Bawendi, Edwin L. Thomas",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2001APS..MARV18003P/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "b7030e37cbba",
+    "category": "其他前沿",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Room Temperature 3-D Orientation Measurements of Single Quantum Dots using Polarization Microscopy",
+    "authors": "Inhee Chung, Kouichi Shimizu, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2001APS..MARC14003C/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "449fc7b68203",
+    "category": "其他前沿",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS March Meeting Abstracts",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Magneto-Optical Spectroscopy of Single CdSe Nanocrystal Quantum Dots",
+    "authors": "Kouichi Shimizu, Wing-Keung Woo, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2001APS..MARN11003S/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3f3038ab49a2",
+    "category": "太阳能电池",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS March Meeting Abstracts",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Charge transport through thin films of colloidal semiconductor nanocrystals",
+    "authors": "Mirna Vitasovic, Moungi G. Bawendi, Catherine A. Leatherdale, Nicole Y. Morgan, M. A. Kastner",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/2001APS..MARN11002V/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "cf1c3a3590b9",
+    "category": "其他前沿",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS March Meeting Abstracts",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Cantilever Magnetometry of Monodisperse Cobalt Nanocrystals",
+    "authors": "Eric W. J. Straver, John Chiaverini, Kevin Y. Yasumura, A. Kapitulnik, Thomas William Kenny, Kathryn A. Moler et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/2001APS..MARQ11002S/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "42e277b16cc6",
+    "category": "其他前沿",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry B",
+    "issn": "1520-5207",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "uchicago",
+        "name": "芝加哥大学（Talapin）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A Novel Organometallic Synthesis of Highly Luminescent CdTe Nanocrystals",
+    "authors": "Dmitri V. Talapin, Stephan Haubold, Andrey L. Rogach, Andreas Kornowski, Markus Haase, Horst Weller",
+    "abstract": "Highly luminescent CdTe nanocrystals were synthesized by reacting dimethylcadmium with different tellurium sources in mixtures of dodecylamine and trioctylphosphine as the coordinating and size-regulating solvent. Colloids of crystalline CdTe nanoparticles with zinc blende lattice displaying mean particle sizes between 2.5 and 7 nm were prepared at temperatures from 150 to 220 °C and were characterized by powder XRD, HRTEM, absorption, and luminescence spectroscopy. The particles show strong band-edge photoluminescence shifting from green to red with increasing particle size. The photoluminescence quantum yield was found to strongly depend on the tellurium source employed in the synthesis. The highest quantum yields were observed by using a suspension of tellurium powder in a mixture of dodecylamine and trioctylphosphine. These CdTe sampl …",
+    "tags": [],
+    "doi": "10.1021/jp003177o",
+    "url": "https://doi.org/10.1021/jp003177o",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3e4aba90942f",
+    "category": "其他前沿",
+    "date": "2001-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "physica status solidi (b)",
+    "issn": "0370-1972",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Bioconjugation of Highly Luminescent Colloidal CdSe-ZnS Quantum Dots with an Engineered Two-Domain Recombinant Protein",
+    "authors": "Hedi M. Mattoussi, J. Matthew Mauro, Ellen R. Goldman, T.M. Green, George P. Anderson, Vikram C. Sundar et al.",
+    "abstract": "We present a novel approach, based on molecular self-assembly driven by electrostatic attractions, for conjugating inorganic colloidal semiconductor nanocrystals (quantum dots: QDs) having negatively charged surfaces with a two-domain recombinant protein bearing a positively charged C-terminal leucine zipper domain. Aggregation-free QD/protein conjugate dispersions were prepared. Conjugates retain both properties of the starting materials, i.e., biological activity of the protein and spectroscopic characteristics of the QDs. Such hybrid bio-inorganic conjugates represent a powerful fluorescent tracking tool, because they combine advantages of CdSe–ZnS quantum dots, such as chemical stability and a wide range of size-dependent luminescence emission properties, with a straightforward electrostatic conjugation approach. We describe the desig …",
+    "tags": [],
+    "doi": "10.1002/1521-3951(200103)224:1<277::aid-pssb277>3.0.co;2-c",
+    "url": "https://doi.org/10.1002/1521-3951(200103)224:1<277::aid-pssb277>3.0.co;2-c",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "363b195ded84",
+    "category": "LED",
+    "date": "2001-02-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Applied Physics",
+    "issn": "0021-8979",
+    "impactFactor": 2.6,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Hole-injection enhancement by copper phthalocyanine (CuPc) in blue polymer light-emitting diodes",
+    "authors": "Wang‐Lin Yu, Jian Pei, Yong Cao, Wei Huang",
+    "abstract": "This article reports the study on enhancement of copper phthalocyanine (CuPc) for hole injection in blue polymer light-emitting diodes based on three blue emissive polymeric materials with different electronic structures under the circumstances of including or excluding an additional poly(N-vinylcarbazole) (PVK) layer. A thin CuPc layer may effectively enhance the hole injection from the anode to the emissive polymer layer and results in a dramatic decrease of operating voltage of the device. The thickness of the CuPc layer is optimized. The addition of a PVK layer between CuPc and emissive polymer may prevent the potential problem of the undesired electron flow from the emissive layer to the CuPc layer. The efficiency of CuPc for enhancing hole injection is almost independent of the energy levels of the highest occupied molecular orbital …",
+    "tags": [],
+    "doi": "10.1063/1.1315626",
+    "url": "https://doi.org/10.1063/1.1315626",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "210949c63599",
+    "category": "太阳能电池",
+    "date": "2001-02-05",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+    "issn": "0277-786X",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "High-performance polymer photovoltaic cells and photodetectors",
+    "authors": "Gang Yu, Gordana Srdanov, Hailiang Wang, Yong Cao, Alan J. Heeger",
+    "abstract": "Polymer photovoltaic cells and photodetectors have passed their infancy and become mature technologies. The energy conversion efficiency of polymer photovoltaic cells have been improved to over 4.1% (500 nm, 10 mW/cm2). Such high efficiency polymer photovoltaic cells are promising for many applications including e-papers, e-books and smart- windows. The development of polymer photodetectors is even faster. The performance parameters have been improved to the level meeting all specifications for practical applications. The polymer photodetectors are of high photosensitivity (approximately 0.2 - 0.3 A/Watt in visible and UV), low dark current (0.1 - 1 nA/cm2), large dynamic range (> 8 orders of magnitude), linear intensity dependence, low noise level and fast response time (to nanosecond time domain). These devices show long shelf and opera …",
+    "tags": [],
+    "doi": "10.1117/12.416931",
+    "url": "https://doi.org/10.1117/12.416931",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a6f056fc11b0",
+    "category": "LED",
+    "date": "2001-02-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Improvement of EL efficiency in polymer light-emitting diodes by heat treatments",
+    "authors": "Tae‐Woo Lee, O.Ok Park, Lee‐Mi Do, Taehyoung Zyung",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0379-6779(00)00376-3",
+    "url": "https://doi.org/10.1016/s0379-6779(00)00376-3",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "d0d592b65b49",
+    "category": "其他前沿",
+    "date": "2001-02-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Materials Science Materials in Electronics",
+    "issn": "0957-4522",
+    "impactFactor": 3.3,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A multilayer inplane bending piezoelectric actuator for dual-stage head-positioning control system",
+    "authors": "Weiguang Zhu, Zhihong Wang, Xiao Wei Sun, Zhe Zhang",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1023/a:1011206305005",
+    "url": "https://doi.org/10.1023/a:1011206305005",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "f690824afd3b",
+    "category": "其他前沿",
+    "date": "2001-01-30",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of the American Chemical Society",
+    "issn": "0002-7863",
+    "impactFactor": 14.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Mechanisms of the Shape Evolution of CdSe Nanocrystals",
+    "authors": "Z. Adam Peng, Xiaogang Peng",
+    "abstract": "The temporal shape evolution of CdSe quantum confined nanorods (quantum rods) in nonaqueous solvents with organometallic precursors was studied quantitatively and systematically. The experimental results revealed three distinguishable stages in the shape evolution. At high monomer concentrations, nanocrystals grow exclusively along the c -axis of the wurtzite structure, making this axis the long axis of the rods. At intermediate concentrations, nanocrystals grow simultaneously in three dimensions. At low monomer concentrations, the aspect ratio decreases in a process controlled by intraparticle diffusion on the surface of the nanocrystals. This intraparticle ripening stage is different from normal Ostwald ripening, which occurs at lower monomer concentrations and is by monomer migration from small to larger ones. Addition of hexylphosphon …",
+    "tags": [],
+    "doi": "10.1021/ja0027766",
+    "url": "https://doi.org/10.1021/ja0027766",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3a760c3a4d6c",
+    "category": "其他前沿",
+    "date": "2001-01-22",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Semiconductor Science and Technology",
+    "issn": "0268-1242",
+    "impactFactor": 2.3,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Comparison of frequency responses of spiral inductors with different figures",
+    "authors": "Jong‐Min Lee, Tae‐Woo Lee, Sung Ho Park, Byoung‐Gue Min, Moon-Pyung Park, Kyungho Lee et al.",
+    "abstract": "The results of a comprehensive investigation into the characteristics of inductors fabricated by the GaAs monolithic microwave integrated circuit (MMIC) process are presented. Various spiral inductors with different figures were fabricated and measured, and their frequency responses were investigated. The S -parameter optimization was used to estimate the lumped elements of the pi-equivalent circuit model of inductors. The simulated results indicate that the quality factor ( Q ) of the inductor is dominated by loss in the metal strip at lower frequency, and loss introduced by the substrate dissipation tends to dominate the performance at higher frequency. In addition, the inductance affects the Q value over the whole frequency range. The series resistance of a circular inductor is about 10% smaller than that of a square inductor with the …",
+    "tags": [],
+    "doi": "10.1088/0268-1242/16/2/302",
+    "url": "https://doi.org/10.1088/0268-1242/16/2/302",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "b8a9082cd9a7",
+    "category": "其他前沿",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Materials Science and Engineering B",
+    "issn": "0921-5107",
+    "impactFactor": 6.4,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "The base contact recombination current and its effect on the current gain of surface-passivated InGaP/GaAs HBTs",
+    "authors": "Jongmin Lee, Tae‐Woo Lee, Sung Ho Park, Byoung‐Gue Min, Moon-Pyung Park, Kyung-Ho Lee et al.",
+    "abstract": "",
+    "tags": [
+      "Passivation"
+    ],
+    "doi": "10.1016/s0921-5107(00)00557-2",
+    "url": "https://doi.org/10.1016/s0921-5107(00)00557-2",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "c34ea36e9cc2",
+    "category": "其他前沿",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Lightwave Technology",
+    "issn": "0733-8724",
+    "impactFactor": 5.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "All-optical analog-to-digital converters, hardlimiters, and logic gates",
+    "authors": "Lukasz Brzozowski, Edward Hartley Sargent",
+    "abstract": "The authors propose and analyze the optical signal processing functionality of periodic structures consisting of alternating layers of materials possessing different Kerr nonlinearities. They explore structure-materials-performance relationships in all-optical analog-to-digital converters, hardlimiters, and AND and OR gates. They show that their proposed analog-to-digital converters can extract a binary word from multilevel optical signals in a single bit interval. They also propose a family of optical limiters whose output signal clamps to a set upper logic level for any input value exceeding a chosen threshold. They explore the performance of an all-optical logic gate whose forward-directed output implements a binary AND and whose backward-directed output implements an OR function.",
+    "tags": [],
+    "doi": "10.1109/50.914492",
+    "url": "https://doi.org/10.1109/50.914492",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "2c0b95c738b6",
+    "category": "太阳能电池",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Materials Science Materials in Electronics",
+    "issn": "0957-4522",
+    "impactFactor": 3.3,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Electronic properties of semiconducting poly(ferrocenylsilane) thin films with vapor-phase iodine diffusion doping",
+    "authors": "L. Bakueva, Edward Hartley Sargent, Rui Resendes, Alexandra Bartole-Scott, Ian Manners",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1023/a:1011212411056",
+    "url": "https://doi.org/10.1023/a:1011212411056",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ad4360a67021",
+    "category": "太阳能电池",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "대한환경공학회지",
+    "issn": "1225-5025",
+    "impactFactor": 1.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "TiO₂ 광촉매를 이용한 6가크롬의 흡착과 광환원",
+    "authors": "이태우, 최봉종, 이승목, 양재규",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://www.papersearch.net/google_link/fulltext.asp?file_name=04705618.pdf",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3a4b4d9bce49",
+    "category": "OLED",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Springer series in materials science",
+    "issn": "0933-033X",
+    "impactFactor": 1.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Excitons and Energy Transfer in Doped Luminescent Molecular Organic Materials",
+    "authors": "Vladimir Bulović, Marc A. Baldo, Stephen R. Forrest",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1007/978-3-642-56425-3_11",
+    "url": "https://doi.org/10.1007/978-3-642-56425-3_11",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "93c22492da29",
+    "category": "其他前沿",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Springer eBooks",
+    "issn": "",
+    "impactFactor": 0.6,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "The Complete Photonic Band Gap in Inverted Opals: How Can We Prove it Experimentally?",
+    "authors": "David J. Norris, Yu. A. Vlasov",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1007/978-94-010-0738-2_17",
+    "url": "https://doi.org/10.1007/978-94-010-0738-2_17",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "2f0417dffa3c",
+    "category": "其他前沿",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "한국물류학회지",
+    "issn": "1229-3539",
+    "impactFactor": 0.1,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "전략적 제휴 관점에서 본 제 3 자물류 ( 3PL ) 활용에 관한 실증분석",
+    "authors": "허문구, 이태우, 신승관",
+    "abstract": "The objectives of this study are to find out what is the most significant factor for a company in each decision-making process of utilizing...",
+    "tags": [],
+    "doi": "",
+    "url": "http://www.papersearch.net/google_link/fulltext.asp?file_name=08300142.pdf",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "e2b444a77570",
+    "category": "太阳能电池",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "대한환경공학회 춘계학술연구발표회 논문집",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "UV / TiO2 광촉매를 이용한 Cr (6) 과 Phenol 의 동시제거",
+    "authors": "이태우, 최봉종, 이승목, 양재규",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://www.auric.or.kr/User/Rdoc/DocRdoc.aspx?returnVal=RD_R&dn=140990",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "962e3d7ddaa9",
+    "category": "OLED",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "MRS Proceedings",
+    "issn": "0272-9172",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Multi-layer contacts for organic light-emitting diodes with enhanced injection efficiency",
+    "authors": "L. Bakueva, S. F. Musikhin, Edward Hartley Sargent, Alexander Shik",
+    "abstract": "",
+    "tags": [
+      "OLED"
+    ],
+    "doi": "10.1557/proc-708-bb3.29",
+    "url": "https://doi.org/10.1557/proc-708-bb3.29",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "b73c0f08a543",
+    "category": "其他前沿",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Integrated Photonics Research",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "The Envelope Approximation Method Applied to Photonic Crystal Waveguides",
+    "authors": "Mathieu Charbonneau-Lefort, Emanuel Istrate, Mathieu Allard, Edward Hartley Sargent",
+    "abstract": "We develop the theoretical frame of an envelope approximation method to study photonic crystal waveguides. It provides a way of computing the dispersion relation and the shape of the modes existing in photonic crystal heterostructures.",
+    "tags": [],
+    "doi": "10.1364/ipr.2001.imd3",
+    "url": "https://doi.org/10.1364/ipr.2001.imd3",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "5c7c940abc77",
+    "category": "其他前沿",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "MRS Proceedings",
+    "issn": "0272-9172",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Nanocrystal Quantum Dots: Building Blocks for Tunable Optical Amplifiers and Lasers",
+    "authors": "Jennifer Ann Hollingsworth, Alexander A. Mikhailovsky, Anton V. Malko, Victor I. Klimov, Catherine A. Leatherdale, Hans‐Jürgen Eisler et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1557/proc-667-g6.1",
+    "url": "https://doi.org/10.1557/proc-667-g6.1",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ffd1d0321393",
+    "category": "其他前沿",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Unknown Journal",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "중국 경제체제의 변화에 따른 COSCO 의 발전전략",
+    "authors": "신명남, 이태우",
+    "abstract": "본 연구의 목적은 먼저 중국 경제체제 개혁을 단계별로 그의 특징을 살펴보고 중국 경제체제 개혁에 따라 해운의 역할 변화과정을 고찰하며 그 변화 가운데 COSCO의 발전전략의 변화를 연구하는데 있다. 중국의 개방정책과 사회주의 시장경제 도입에 따라 중국의 외항해운 정책구조도 크게 변화되어 왔다. 이러한 환경변화 속에서 중국의 외항해운도 순수한 운송서비스를 제공하는 산업으로 변화해왔으며 해운기업도 정부의 하나의 기구로서 역할하기 보다는 독립적으로 책임을 부담하고 이익창출을 기업목표로 설정하는 독립기업으로 전환되었다. COSCO는 1984년 독립적 기업으로 전환하였고 1993년 기업집단으로 발전하였다. 특히 1993년 이후 COSCO는 선대경영체제의 개혁, 육상산업의 확장, 해외업무의 확대 등 개혁조치를 채택이후 기업은 계획경제체제의 管理方式에서 탈출하여 市場經濟의 관리경영체제로 전환하였다. COSCO는 중국 경제체제 변화에 따라 적절히 발전전략을 조정하여 기업의 경쟁력을 향상하고 있다.",
+    "tags": [],
+    "doi": "",
+    "url": "http://kiss.kstudy.com/thesis/thesis-view.asp?key=1718959",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "5b43a063590d",
+    "category": "其他前沿",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Rare & Special e-Zone (The Hong Kong University of Science and Technology)",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Bistable twist nematic liquid crystal display modes",
+    "authors": "Jianxin Guo, Xiao Wei Sun, Hoi Sing Kwok",
+    "abstract": "New generalized transmittive bistable twist nematic (BTN) liquid crystal display modes are developed by Jones matrix analysis. They do not require cross or parallel polarizers. Both simulation and experiments have shown these modes have high contrast ratio and high transmittance. The dispersion analysis on these generalized BTN modes shows they can achieve true black/white operations similar to the common TN mode.",
+    "tags": [],
+    "doi": "",
+    "url": "http://www.scopus.com/record/display.url?eid=2-s2.0-0035782520&origin=inward",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "c9eeeb31120c",
+    "category": "其他前沿",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Conference on Lasers and Electro-Optics",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Evolution of the higher order band structure in FCC photonic crystals",
+    "authors": "Yu. A. Vlasov, David J. Norris",
+    "abstract": "Summary form only given. Recently, several groups have reported inverted opals that may satisfy the requirements for a complete photonic band gap (PBG). These photonic crystals, which represent a face-centered cubic (FCC) lattice of spherical voids in a high refractive index material, were made from materials with sufficiently high refractive index to open the PBG. However, a fundamental question remains about how the intrinsic disorder present in opal photonic crystals will affect the PBG. Deviations in the lattice constant, point defects in the lattice, and the tendency to form stacking faults during the self-assembly of inverted opals, results in significant inhomogeneous broadening of the stop-bands and eventually can eliminate the PBG. We report quantitative measurements of the higher frequency photonic band structure in opal photoni …",
+    "tags": [],
+    "doi": "10.1109/cleo.2001.948197",
+    "url": "https://doi.org/10.1109/cleo.2001.948197",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "de1d76693167",
+    "category": "其他前沿",
+    "date": "2001-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Conference on Lasers and Electro-Optics",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Direct photoinscription of planar integrable polymer waveguide gratings",
+    "authors": "Emanuel Istrate, P. Sindile, Edward Hartley Sargent, Raymond J. Stockermans, P. Rochon, Almeria Natansohn",
+    "abstract": "Summary form only given. Prospective applications of azopolymers in planar integrated photonic signal processing have attracted a great deal of recent attention. One particularly desirable enabling feature of this class of materials is the controlled formation of periodic surface relief gratings upon exposure to an optical interference pattern. Azopolymers deposited on a low-index transparent substrate and processed in this fashion simultaneously provide waveguiding and wavelength-selective optical feedback. We have explored grating-assisted coupling of light into a waveguide formed using an optical interferometric technique deployed in an integrable, low-cost materials platform. Realization of both waveguide and the grating in polymers is conductive to photonic integrated circuit realization. Furthermore, since these gratings couple ligh …",
+    "tags": [],
+    "doi": "10.1109/cleo.2001.947511",
+    "url": "https://doi.org/10.1109/cleo.2001.947511",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

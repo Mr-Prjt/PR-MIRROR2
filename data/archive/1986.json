@@ -1,0 +1,180 @@
+[
+  {
+    "id": "cb2bf0725be6",
+    "category": "其他前沿",
+    "date": "1986-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Spectroscopic and electrical characterization of some aniline oligomers and polyaniline",
+    "authors": "Yong Cao, Suzhen Li, Zhijiann Xue, Ding Guo",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(86)90167-0",
+    "url": "https://doi.org/10.1016/0379-6779(86)90167-0",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "f8d4b015f3e5",
+    "category": "其他前沿",
+    "date": "1986-11-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Macromolecules",
+    "issn": "0024-9297",
+    "impactFactor": 5.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Osmotic pressure of star and ring polymers in semidilute solution",
+    "authors": "Binny J. Cherayil, Moungi G. Bawendi, Akira Miyake, Karl F. Freed",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/ma00165a019",
+    "url": "https://doi.org/10.1021/ma00165a019",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "7f82de23fb45",
+    "category": "其他前沿",
+    "date": "1986-09-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Statistical mechanics of the packing of rods on a lattice: Cluster expansion for systematic corrections to mean field",
+    "authors": "Moungi G. Bawendi, Karl F. Freed",
+    "abstract": "We introduce a lattice spin field theory which formally provides an exact description of the statistics of nonoverlapping, nonintersecting rods on regular lattices. The theory is applicable to arbitrary rod length distributions and arbitrary volume fractions. The mean field approximation reproduces Flory–Huggins theory for rods on a strict lattice, but our theory permits the rigorous and systematic evaluation of corrections to the mean field entropies. We present those corrections as a cluster expansion for the entropy density which involves a double expansion in powers of the volume fraction ψ and the inverse of the lattice coordination number z−1. Our results are compared for specific cases with those of DiMarzio’s theory which is more accurate than mean field. For dimers which are equally distributed among the possible lattice directio …",
+    "tags": [],
+    "doi": "10.1063/1.451830",
+    "url": "https://doi.org/10.1063/1.451830",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "29e79e2a5d0a",
+    "category": "其他前沿",
+    "date": "1986-06-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A lattice model for self-avoiding polymers with controlled length distributions. II. Corrections to Flory–Huggins mean field",
+    "authors": "Moungi G. Bawendi, Karl F. Freed, Udayan Mohanty",
+    "abstract": "We continue the analysis of the lattice spin-field theory which is introduced in paper I and which formally gives the exact entropy for a set of completely flexible self-avoiding polymers on a lattice. The model allows for arbitrary chain length distributions and arbitrary polymer volume fractions. Use of random fields produces a field theory from which Flory–Huggins results are recovered in the mean field limit. Here we recast the mean field formulation to allow for the rigorous and systematic evaluation of corrections by means of a cluster expansion. We then calculate corrections to the mean field directly up to fourth order and provide a systematic diagrammatic method for evaluating general order corrections. Our results illustrate the polymer concentration dependence of the corrections to the Flory–Huggins mean field results as well a …",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "10.1063/1.450625",
+    "url": "https://doi.org/10.1063/1.450625",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "2dea91d3d106",
+    "category": "其他前沿",
+    "date": "1986-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Acta Physico-Chimica Sinica",
+    "issn": "1000-6818",
+    "impactFactor": 11.4,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "EXAFS STUDY ON ELECTRICALLY CONDUCTIVE POLYMERS (Ⅱ) FeCl3-DOPED POLYTHIOPHENE",
+    "authors": "Zhao Yaqin, Lu Kun-Quan, Chang Longchun, Chunli Bai, Yong Cao, Fu Heng et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.3866/pku.whxb19860109",
+    "url": "https://doi.org/10.3866/pku.whxb19860109",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "86ac90f6d9d5",
+    "category": "其他前沿",
+    "date": "1986-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Renormalization group treatment of excluded volume effects in a polyelectrolyte chain in the weak electrostatic coupling limit. II. Decomposition of interactions and calculation of properties",
+    "authors": "Moungi G. Bawendi, Karl F. Freed",
+    "abstract": "A theoretical description of excluded volume in polyelectrolytes is considered in the flexible chain limit. The approach generalizes the work of Kholodenko and Freed and removes some deficiencies, present in their work, which become apparent in further extensions of the theory. Renormalization group calculations are pursued to order ε=4−d for the mean square end-to-end distance 〈R2〉, the radius of gyration 〈S2〉, and the second virial coefficient A2. The importance of including both a short range excluded volume interaction as well as a long range electrostatic one is stressed. The electrostatic interaction is effectively treated as a perturbation, so that the results are valid only in the weak electrostatic coupling region. The theory shows that polyelectrolyte excluded volume effects cannot generally be described in a scaling limit, and …",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "10.1063/1.450160",
+    "url": "https://doi.org/10.1063/1.450160",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

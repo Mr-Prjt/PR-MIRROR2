@@ -1,0 +1,350 @@
+[
+  {
+    "id": "83678619ee26",
+    "category": "其他前沿",
+    "date": "1992-11-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Molecular Structure",
+    "issn": "0022-2860",
+    "impactFactor": 5.4,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Raman spectroscopy of phenylacetylene adsorbed on silver surfaces",
+    "authors": "Tae‐Woo Lee, Kwan Kim, Myung Soo Kim",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0022-2860(92)80146-9",
+    "url": "https://doi.org/10.1016/0022-2860(92)80146-9",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "bb799264d7dd",
+    "category": "其他前沿",
+    "date": "1992-07-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nanostructured Materials",
+    "issn": "0965-9773",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "EXAFS studies of Cd chalcogenide nanocrystals",
+    "authors": "Matthew A. Marcus, Louis E. Brus, Christopher B. Murray, Moungi G. Bawendi, A. Arun Prasad, A. Paul Alivisatos",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0965-9773(92)90039-z",
+    "url": "https://doi.org/10.1016/0965-9773(92)90039-z",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "4948b0f462d2",
+    "category": "其他前沿",
+    "date": "1992-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Counter-ion induced processibility of conducting polyaniline and of conducting polyblends of polyaniline in bulk polymers",
+    "authors": "Yong Cao, Paul Smith, Alan J. Heeger",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(92)90053-l",
+    "url": "https://doi.org/10.1016/0379-6779(92)90053-l",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "eebbbfca3431",
+    "category": "太阳能电池",
+    "date": "1992-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Applied Physics Letters",
+    "issn": "0003-6951",
+    "impactFactor": 3.5,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Solution-cast films of polyaniline: Optical-quality transparent electrodes",
+    "authors": "Yong Cao, George M. Treacy, Paul Smith, Alan J. Heeger",
+    "abstract": "Optical-quality transparent conducting films of polyaniline (PANI) and of conducting polyblends of polyaniline with amorphous bulk polymers are described. Using functionalized protonic acids to induce solubility in common organic solvents, PANI and PANI polyblends can be cast from solution, in the conducting form, onto a variety of substrates. The resulting films are clear, and they combine low surface resistance with excellent transparency. By varying the thickness of the film and/or the volume fraction of PANI in the polyblend, the surface resistance can be controlled over an extraordinary broad range.",
+    "tags": [],
+    "doi": "10.1063/1.106852",
+    "url": "https://doi.org/10.1063/1.106852",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a72ce44b7151",
+    "category": "其他前沿",
+    "date": "1992-05-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Disorder and staging in iodine-doped polyacetylene",
+    "authors": "M. J. Winokur, J. Maron, Yong Cao, Alan J. Heeger",
+    "abstract": "Iodine doping of highly oriented trans-polyacetylene films has been studied using in situ x-ray diffraction of vapor- and solution-doped samples. In either case the initial doping transition is marked by coexistence of undoped polymer and that of an intermediate doped phase. At higher dopant concentrations the samples undergo additional structural evolution. Structure-factor calculations of suggestive models, in comparison to the equatorial profiles, indicate that the stepwise formation of well-ordered structural phases (i.e., staging) does not occur. An alternative model of the doping process is proposed whereby dopant uptake occurs in two distinguishable steps. Initially, a systematic ``disordered'' packing of quasi-one-dimensional iodine columns forms within the polymer host matrix, and, thereafter, the doping process is dominated by i …",
+    "tags": [],
+    "doi": "10.1103/physrevb.45.9656",
+    "url": "https://doi.org/10.1103/physrevb.45.9656",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "6fe34f887c78",
+    "category": "其他前沿",
+    "date": "1992-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "X-ray photoelectron spectroscopy of non-stoichiometric lead sulfide monolayers in stearic acid Langmuir-Blodgett films",
+    "authors": "Xiaogang Peng, Quan Wei, Yueshun Jiang, X.D. Chai, Tiejin Li, Jiaching Shen",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0040-6090(92)90269-h",
+    "url": "https://doi.org/10.1016/0040-6090(92)90269-h",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "f3c03ff7a12d",
+    "category": "太阳能电池",
+    "date": "1992-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "The preparation and properties of CdS colloid Langmuir-Blodgett film",
+    "authors": "Zuliang Du, Zhijun Zhang, Weili Zhao, Z. Q. Zhu, Jun Zhang, Zhensheng Jin et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0040-6090(92)90270-l",
+    "url": "https://doi.org/10.1016/0040-6090(92)90270-l",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "e3b6c19f1b1b",
+    "category": "OLED",
+    "date": "1992-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Studies on electroluminescence of multilayer Langmuir-Blodgett films",
+    "authors": "Yulin Hua, Junbiao Peng, D.F. Cui, Lan Li, Zheng Xu, Xurong Xu et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0040-6090(92)90216-x",
+    "url": "https://doi.org/10.1016/0040-6090(92)90216-x",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "e19e2ca8b3ee",
+    "category": "其他前沿",
+    "date": "1992-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry",
+    "issn": "0022-3654",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Formation of nanoparticulate iron(III) oxide-stearate multilayer through Langmuir-Blodgett method",
+    "authors": "Xiaogang Peng, Yan Zhang, Bingsuo Zou, Liangzhi Xiao, Tiejin Li, Jun Hong Yang",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/j100187a043",
+    "url": "https://doi.org/10.1021/j100187a043",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a3425dc47fbe",
+    "category": "其他前沿",
+    "date": "1992-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry",
+    "issn": "0022-3654",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Preparation and structure of Q-state lead sulfide monolayers in metastable stearic acid Langmuir-Blodgett films",
+    "authors": "Xiaogang Peng, Shiquan Guan, Xiangdong Chai, Yueshun Jiang, Tiejin Li",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/j100186a072",
+    "url": "https://doi.org/10.1021/j100186a072",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "595283e84316",
+    "category": "太阳能电池",
+    "date": "1992-02-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Stage-1 phases of alkali-metal-doped conducting polymers",
+    "authors": "Dong Chen, M. J. Winokur, Yong Cao, Alan J. Heeger, Frank E. Karasz",
+    "abstract": "The stage-1 phases of both Rb-doped trans-polyacetylene (PA) and Cs-doped poly(p-phenylene vinylene) (PPV) have been investigated by in situ x-ray diffraction, using highly oriented vapor-doped samples. While the relative guest-host sizes are nearly equivalent, the resulting equatorial structures, as determined by structure-factor calculations, exhibit pronounced differences in the location and orientation of the polymer chains. PPV samples are dominated by uniform chain-axis rotations within a base-centered orthorhombic lattice of the ${\\mathrm{Cs}}^{+}$ ions while PA undergoes displacive translations within a centered tetragonal lattice of the ${\\mathrm{Rb}}^{+}$ ions. Significant differences in the dopant-ion organization within the quasi-one-dimensional alkali-metal ion channels are also found. These temperature insensitive and polyme …",
+    "tags": [],
+    "doi": "10.1103/physrevb.45.2035",
+    "url": "https://doi.org/10.1103/physrevb.45.2035",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "9bd447978fc6",
+    "category": "其他前沿",
+    "date": "1992-01-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Luminescence properties of CdSe quantum crystallites: Resonance between interior and surface localized states",
+    "authors": "Moungi G. Bawendi, Patrick J. Carroll, William L. Wilson, Louis E. Brus",
+    "abstract": "We use time-, wavelength-, temperature-, polarization-resolved luminescence to elucidate the nature of the absorbing and ‘‘band edge’’ luminescing states in 32 Å diameter wurtzite CdSe quantum crystallites. Time-resolved emission following picosecond size-selective resonant excitation of the lowest excited state shows two components—a temperature insensitive 100 ps component and a microsecond, temperature sensitive component. The emission spectrum, showing optic phonon vibrational structure, develops a ∼70 wave number red shift as the fast component decays. Photoselection shows the slow component to be reverse polarized at 10 K, indicating this component to be the result of a hole radiationless transition. The 100 ps emitting state is repopulated thermally as temperature increases from 10 to 50 K. All available data are interpreted by pos …",
+    "tags": [],
+    "doi": "10.1063/1.462114",
+    "url": "https://doi.org/10.1063/1.462114",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

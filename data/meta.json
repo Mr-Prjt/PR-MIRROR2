@@ -1,0 +1,35 @@
+{
+  "lastFetchDate": "2026-12-11",
+  "lastUpdated": "2026-12-11 13:17 (UTC+8)",
+  "totalPapers": 372,
+  "lastAddedCount": 0,
+  "journalCount": 132,
+  "categoryCounts": {
+    "太阳能电池": 103,
+    "OLED": 27,
+    "LED": 29,
+    "其他前沿": 189,
+    "QLED": 24
+  },
+  "groupCounts": {
+    "northwestern": 34,
+    "uchicago": 16,
+    "eth": 48,
+    "henu": 12,
+    "ustc": 5,
+    "fzu": 25,
+    "zju": 9,
+    "ntu": 10,
+    "shu": 6,
+    "scut": 19,
+    "bjtu": 19,
+    "gxu": 2,
+    "snu": 23,
+    "mit": 8,
+    "skku": 5,
+    "sustech": 23,
+    "hongik": 2,
+    "ugent": 9,
+    "jlu": 2
+  }
+}

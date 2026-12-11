@@ -1,0 +1,147 @@
+[
+  {
+    "id": "ae725ae442e1",
+    "category": "其他前沿",
+    "date": "1991-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Electrochemical adsorption of hydrogen and various ions on polyaniline film. Reactions concerning the first pair of cyclic voltammetric peaks",
+    "authors": "Baozhen Yan, Jing Yang, Yongfang Li, Yong Cao",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(91)91834-w",
+    "url": "https://doi.org/10.1016/0379-6779(91)91834-w",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "03eb3d38c170",
+    "category": "其他前沿",
+    "date": "1991-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Mechanical and electrical properties of highly oriented polyacetylene films",
+    "authors": "Yong Cao, Paul Smith, Alan J. Heeger",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(91)91033-7",
+    "url": "https://doi.org/10.1016/0379-6779(91)91033-7",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "5f1961200148",
+    "category": "其他前沿",
+    "date": "1991-02-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry",
+    "issn": "0022-3654",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Structure of capped cadmium selenide clusters by EXAFS",
+    "authors": "Matthew A. Marcus, W. Flood, Michael Stiegerwald, Louis E. Brus, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/j100157a012",
+    "url": "https://doi.org/10.1021/j100157a012",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "620af792ef0a",
+    "category": "其他前沿",
+    "date": "1991-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Polymer",
+    "issn": "0032-3861",
+    "impactFactor": 5.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Mechanical and electrical properties of polyacetylene films oriented by tensile drawing",
+    "authors": "Yong Cao, Paul Smith, Alan J. Heeger",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0032-3861(91)90223-6",
+    "url": "https://doi.org/10.1016/0032-3861(91)90223-6",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "4d74dc9c9cc8",
+    "category": "其他前沿",
+    "date": "1991-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chinese Science Bulletin",
+    "issn": "1001-6538",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "BAND STRUCTURE OF ORGANIC SUPERCONDUCTOR β-(BEDT-TTF)_2I_3",
+    "authors": "Yong Cao, Wenbin Xue",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=JXTW199104005",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

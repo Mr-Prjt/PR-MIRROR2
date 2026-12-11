@@ -1,0 +1,285 @@
+[
+  {
+    "groupId": "zju",
+    "name": "浙江大学（金一政/彭笑刚）",
+    "piName": "Yizheng Jin / Xiaogang Peng",
+    "region": "国内顶尖",
+    "openalexIds": [
+      "A5086861120",
+      "A5013868523",
+      "A5093355798"
+    ],
+    "affiliationKeywords": [
+      "zhejiang university",
+      "浙江大学"
+    ]
+  },
+  {
+    "groupId": "henu",
+    "name": "河南大学（杜祖亮/申怀彬）",
+    "piName": "Zuliang Du / Huaibin Shen",
+    "region": "国内顶尖",
+    "openalexIds": [
+      "A5050960521",
+      "A5101746598",
+      "A5037153874",
+      "A5081743544",
+      "A5129361949"
+    ],
+    "affiliationKeywords": [
+      "henan university",
+      "河南大学"
+    ]
+  },
+  {
+    "groupId": "sustech",
+    "name": "南方科技大学（孙小卫/陈树明）",
+    "piName": "Xiaowei Sun / Shuming Chen",
+    "region": "国内顶尖",
+    "openalexIds": [
+      "A5033342186",
+      "A5100644311"
+    ],
+    "affiliationKeywords": [
+      "southern university of science and technology",
+      "南方科技大学",
+      "henan academy of sciences",
+      "河南省科学院"
+    ]
+  },
+  {
+    "groupId": "ustc",
+    "name": "中国科学技术大学（樊逢佳）",
+    "piName": "Fengjia Fan",
+    "region": "国内顶尖",
+    "openalexIds": [
+      "A5016016300",
+      "A5137710927"
+    ],
+    "affiliationKeywords": [
+      "university of science and technology of china",
+      "中国科学技术大学"
+    ]
+  },
+  {
+    "groupId": "jlu",
+    "name": "吉林大学（纪文宇）",
+    "piName": "Wenyu Ji",
+    "region": "国内顶尖",
+    "openalexIds": [
+      "A5086260181",
+      "A5102899355",
+      "A5152414101"
+    ],
+    "affiliationKeywords": [
+      "jilin university",
+      "吉林大学",
+      "yanbian university",
+      "延边大学"
+    ]
+  },
+  {
+    "groupId": "shu",
+    "name": "上海大学（杨绪勇）",
+    "piName": "Xuyong Yang",
+    "region": "国内顶尖",
+    "openalexIds": [
+      "A5082044139",
+      "A5152408906",
+      "A5152038465"
+    ],
+    "affiliationKeywords": [
+      "shanghai university",
+      "上海大学"
+    ]
+  },
+  {
+    "groupId": "fzu",
+    "name": "福州大学（李福山）",
+    "piName": "Fushan Li",
+    "region": "国内顶尖",
+    "openalexIds": [
+      "A5075566571",
+      "A5101916065",
+      "A5055115943"
+    ],
+    "affiliationKeywords": [
+      "fuzhou university",
+      "福州大学",
+      "fujian science and technology innovation laboratory"
+    ]
+  },
+  {
+    "groupId": "bjtu",
+    "name": "北京交通大学（唐爱伟/滕枫）",
+    "piName": "Aiwei Tang / Feng Teng",
+    "region": "国内顶尖",
+    "openalexIds": [
+      "A5080291795",
+      "A5127410812",
+      "A5100678142",
+      "A5152634614",
+      "A5159750135"
+    ],
+    "affiliationKeywords": [
+      "beijing jiaotong university",
+      "北京交通大学"
+    ]
+  },
+  {
+    "groupId": "scut",
+    "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+    "piName": "Junbiao Peng / Yong Cao / Jian Wang",
+    "region": "国内顶尖",
+    "openalexIds": [
+      "A5004928994",
+      "A5112113480",
+      "A5111837172",
+      "A5100726813",
+      "A5100370337"
+    ],
+    "affiliationKeywords": [
+      "south china university of technology",
+      "华南理工大学",
+      "state key laboratory of luminescent materials and devices"
+    ]
+  },
+  {
+    "groupId": "gxu",
+    "name": "广西大学（张恒）",
+    "piName": "Heng Zhang",
+    "region": "国内顶尖",
+    "openalexIds": [
+      "A5016786201"
+    ],
+    "affiliationKeywords": [
+      "guangxi university",
+      "广西大学"
+    ]
+  },
+  {
+    "groupId": "mit",
+    "name": "MIT（Bawendi/Bulović）",
+    "piName": "Moungi Bawendi / Vladimir Bulovic",
+    "region": "国际顶尖",
+    "openalexIds": [
+      "A5108389294",
+      "A5068974466"
+    ],
+    "affiliationKeywords": [
+      "massachusetts institute of technology"
+    ]
+  },
+  {
+    "groupId": "uchicago",
+    "name": "芝加哥大学（Talapin）",
+    "piName": "Dmitri Talapin",
+    "region": "国际顶尖",
+    "openalexIds": [
+      "A5047366815"
+    ],
+    "affiliationKeywords": [
+      "university of chicago"
+    ]
+  },
+  {
+    "groupId": "skku",
+    "name": "成均馆大学（Bae）",
+    "piName": "Wan Ki Bae",
+    "region": "国际顶尖",
+    "openalexIds": [
+      "A5066002845"
+    ],
+    "affiliationKeywords": [
+      "sungkyunkwan university",
+      "skku"
+    ]
+  },
+  {
+    "groupId": "snu",
+    "name": "首尔大学（李泰宇/Kwak）",
+    "piName": "Tae-Woo Lee / Jeonghun Kwak",
+    "region": "国际顶尖",
+    "openalexIds": [
+      "A5018416042",
+      "A5021597738",
+      "A5000117486",
+      "A5074225050"
+    ],
+    "affiliationKeywords": [
+      "seoul national university"
+    ]
+  },
+  {
+    "groupId": "hongik",
+    "name": "弘益大学（Heesun Yang）",
+    "piName": "Heesun Yang",
+    "region": "国际顶尖",
+    "openalexIds": [
+      "A5044482421",
+      "A5110252610",
+      "A5157480416",
+      "A5158583201"
+    ],
+    "affiliationKeywords": [
+      "hongik university"
+    ]
+  },
+  {
+    "groupId": "northwestern",
+    "name": "西北大学（Sargent）",
+    "piName": "Edward Sargent",
+    "region": "国际顶尖",
+    "openalexIds": [
+      "A5054680242"
+    ],
+    "affiliationKeywords": [
+      "northwestern university",
+      "university of toronto"
+    ]
+  },
+  {
+    "groupId": "eth",
+    "name": "ETH Zurich（Norris/Kovalenko）",
+    "piName": "David Norris / Maksym Kovalenko",
+    "region": "国际顶尖",
+    "openalexIds": [
+      "A5036187606",
+      "A5165813279",
+      "A5034871143",
+      "A5139905054"
+    ],
+    "affiliationKeywords": [
+      "eth zurich",
+      "university of zurich",
+      "paul scherrer",
+      "empa"
+    ]
+  },
+  {
+    "groupId": "ugent",
+    "name": "根特大学（Hens）",
+    "piName": "Zeger Hens",
+    "region": "国际顶尖",
+    "openalexIds": [
+      "A5039441491"
+    ],
+    "affiliationKeywords": [
+      "ghent university"
+    ]
+  },
+  {
+    "groupId": "ntu",
+    "name": "南洋理工大学（Demir）",
+    "piName": "Hilmi Volkan Demir",
+    "region": "国际顶尖",
+    "openalexIds": [
+      "A5050457875",
+      "A5138506204"
+    ],
+    "affiliationKeywords": [
+      "nanyang technological university",
+      "bilkent university"
+    ]
+  }
+]

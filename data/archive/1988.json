@@ -1,0 +1,234 @@
+[
+  {
+    "id": "0c8e3a919a99",
+    "category": "其他前沿",
+    "date": "1988-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Solid State Communications",
+    "issn": "0038-1098",
+    "impactFactor": 3.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Magnetic characterizations of organic ferromagnet—Poly-bipo and its analogue",
+    "authors": "Yong Cao, Ping Wang, Zhongying Hu, Suzhen Li, Liaoyun Zhang, Jiangao Zhao",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0038-1098(88)91024-1",
+    "url": "https://doi.org/10.1016/0038-1098(88)91024-1",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "2c83f5c59ed6",
+    "category": "其他前沿",
+    "date": "1988-11-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Electrically-conductive fibers of polyaniline spun from solutions in concentrated sulfuric acid",
+    "authors": "Alejandro Andreatta, Yong Cao, Jin-Chih Chiang, Alan J. Heeger, Paul Smith",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(88)90233-0",
+    "url": "https://doi.org/10.1016/0379-6779(88)90233-0",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "895425d426d9",
+    "category": "其他前沿",
+    "date": "1988-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Electrochemical behaviour of polypyridazine and o-, m-, p-diazines",
+    "authors": "Baozhen Yan, Jing Yang, Yong Cao",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(88)90330-x",
+    "url": "https://doi.org/10.1016/0379-6779(88)90330-x",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "8d3604956aa8",
+    "category": "其他前沿",
+    "date": "1988-07-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Spectroelectrochemical studies of polyaniline",
+    "authors": "Yongfang Li, Baozhen Yan, Jing Yang, Yong Cao, Renyuan Qian",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(88)90325-6",
+    "url": "https://doi.org/10.1016/0379-6779(88)90325-6",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "9016fce313d9",
+    "category": "其他前沿",
+    "date": "1988-02-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Systematic corrections to Flory–Huggins theory: Polymer–solvent–void systems and binary blend–void systems",
+    "authors": "Moungi G. Bawendi, Karl F. Freed",
+    "abstract": "A field theory, presented earlier by us, which is formally an exact mathematical solution of the Flory–Huggins lattice model, is used to evaluate corrections to Flory–Huggins mean field theory in a systematic series expansion in the inverse of the lattice coordination number and in the nearest-neighbor interaction energies. We explicitly determine the first few corrections to the free energy of mixing for polymer–solvent–void systems and for systems containing two kinds of polymers and voids (binary blend–void systems). Applications of the theory to the calculation of equations of state and effective Flory χ parameters are discussed. We compare the result of our theory with the lattice Monte Carlo data of Dickman and Hall for the chain insertion probability and for the pressure in a system of athermal chains and voids. Good quantitative a …",
+    "tags": [],
+    "doi": "10.1063/1.454005",
+    "url": "https://doi.org/10.1063/1.454005",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "c313f6cc80be",
+    "category": "其他前沿",
+    "date": "1988-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Knowledge Bank (The Ohio State University)",
+    "issn": "",
+    "impactFactor": 0.1,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "OBSERVATION OF HOT BANDS OF $H^{+}_{3}$ USING AN EXTENDED DIFFERENCE FREQUENCY SPECTROMETER",
+    "authors": "Moungi G. Bawendi, Brent D. Rehfuss, T. Oka",
+    "abstract": "We have extended the range of our difference frequency spectrometer from the previous range of $4200-2300 cm^{-1}$ to $5400. 1850 cm^{-1}$ by using an angle-tuned $LilO_{3}{^{1}}$ rather than the temperature-tuned $LiNbO_{3}$ as the non-linear optical mixing element. Although the infrared conversion efficiency is much lower for $LilO_{3}$ than for $LiNbO_{3}$ we have found this extended coverage to be useful in our search for the hot bands of $H_{3}^{+}$. We have observed many transitions of $H_{3}^{+}$ not assignable to the $\\nu_{2} \\leftarrow O$ fundamental band using a liquid nitrogen cooled AC discharge with 600 in torr $H_{2}$ and 7 Torr He. Many of the lines have been assigned to the $2\\nu_{2} \\ell=2\\leftarrow \\nu_{2}, \\ell=1$. band based on the recent calculation of Miller and $Tennison^{2}$. We expect most of the remaining lines t …",
+    "tags": [],
+    "doi": "",
+    "url": "http://hdl.handle.net/1811/17532",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "eea7105a81dd",
+    "category": "太阳能电池",
+    "date": "1988-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of the Chemical Society Chemical Communications",
+    "issn": "0022-4936",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A new dopable soluble electrically conducting polyazine polymer",
+    "authors": "Yong Cao, Suzhen Li",
+    "abstract": "The synthesis and initial characterization of a new soluble and dopable electrically conducting polyazine polymer [(CHNNCH)n] are reported.",
+    "tags": [],
+    "doi": "10.1039/c39880000937",
+    "url": "https://doi.org/10.1039/c39880000937",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "cc886890fdfd",
+    "category": "太阳能电池",
+    "date": "1988-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chinese Polymer Bulletin",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "PREGRESS IN CONDUCTING POLYMERS",
+    "authors": "Yong Cao",
+    "abstract": "A review with 87 references on synthesis, relationship between structure and electronic properties, conducting mechanism and application of conducting polymers isgiven.",
+    "tags": [],
+    "doi": "",
+    "url": "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=GFZT198801006",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

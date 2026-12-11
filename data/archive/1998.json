@@ -1,0 +1,1873 @@
+[
+  {
+    "id": "6c2ad74cbb50",
+    "category": "其他前沿",
+    "date": "1998-12-16",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+    "issn": "0277-786X",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Electroluminescence and cathodoluminescence from inorganic CdSe nanocrystals embedded in thin films",
+    "authors": "Hedi M. Mattoussi, Javier Rodríguez-Viejo, Klavs F. Jensen, Moungi G. Bawendi, Michael F. Rubner",
+    "abstract": "Electroluminescence (EL) from heterostructure devices made of organic poly (phenylene vinylene), PPV, and inorganic semiconductor CdSe nanocrystals have been investigated, along with cathodoluminescence (CL) from thin films of ZnS doped with CdSe-ZnS core-shell nanocrystals. In the EL devices, the organic PPV structure, built next to the anode using the technique of molecular layer-by-layer sequential adsorption, serves as the hole transport layer. The inorganic layer, adjacent to the electrode and made of spin cast CdSe nanocrystals passivated with either organic groups or with a thin layer of ZnS, is the emitting layer. The ZnS host film in the CL devices, built using chemical vapor deposition, serves as the support medium for the dispersed nanocrystals, but also provides additional passivation to the surface of those nanocrystals. We f …",
+    "tags": [
+      "Passivation"
+    ],
+    "doi": "10.1117/12.332627",
+    "url": "https://doi.org/10.1117/12.332627",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "5ca6f1fadaa3",
+    "category": "其他前沿",
+    "date": "1998-12-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Raman modes of metallic carbon nanotubes",
+    "authors": "Marcos Assunção Pimenta, A. Marucci, S. A. Empedocles, Moungi G. Bawendi, Eugene B. Hanlon, Apparao M. Rao et al.",
+    "abstract": "The anomalous resonant behavior of the tangential Raman modes of carbon nanotubes has been studied in the critical region of laser energies 1.7--2.2 eV. The special enhancement of the Raman modes is explained by a model that takes into account the transition between the singularities in the one-dimensional density of electronic states for the metallic nanotubes and the distribution of diameters in the sample. The results agree with direct measurements of the electronic density of states for the metallic nanotubes and establish their association with the specially enhanced high frequency, first-order Raman modes.",
+    "tags": [],
+    "doi": "10.1103/physrevb.58.r16016",
+    "url": "https://doi.org/10.1103/physrevb.58.r16016",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "791296e990a7",
+    "category": "太阳能电池",
+    "date": "1998-12-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry B",
+    "issn": "1520-5207",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "ugent",
+        "name": "根特大学（Hens）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "The Electrochemical Impedance of One-Equivalent Electrode Processes at Dark Semiconductor|Redox Electrodes Involving Charge Transfer through Surface States. 1. Theory",
+    "authors": "Zeger Hens",
+    "abstract": "Electrode processes at redox electrodes consist of mass transport to and from the electrode|electrolyte interface and of charge transfer across this interface. At n-type semiconductor electrodes, charge transfer may involve either direct exchange of conduction band electrons or direct exchange of valence band holes, accompanied by an electron-hole recombination step, or surface-state mediated transfer of conduction band electrons. In this paper, the electrochemical impedance of the dark n-type semiconductor|redox electrode is derived, taking into account both mass transport and charge transfer through surface states. The impedance expression obtained leads to a novel equivalent circuit. More limited calculations, previously published in the literature, are comprised in the treatment as special cases. Finally, it is shown how the impedance …",
+    "tags": [],
+    "doi": "10.1021/jp982766f",
+    "url": "https://doi.org/10.1021/jp982766f",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3f81b6e4a22e",
+    "category": "其他前沿",
+    "date": "1998-12-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry B",
+    "issn": "1520-5207",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "ugent",
+        "name": "根特大学（Hens）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "The Electrochemical Impedance of One-Equivalent Electrode Processes at Dark Semiconductor/Redox Electrodes Involving Charge Transfer through Surface States. 2. The n-GaAs/Fe3+ System as an Experimental Example",
+    "authors": "Zeger Hens, Walter P. Gomes",
+    "abstract": "In this paper, an electrochemical study of the n-GaAs/Fe 3+ system is presented. Combining the results of current density vs potential, Mott−Schottky, and electrochemical impedance measurements, it is shown that charge transfer through surface states is the most plausible reaction mechanism for the Fe 3+ to Fe 2+ reduction at the n-GaAs electrode. On the basis of the experimental impedance spectra and of the theoretical equivalent circuit derived in part 1 (Hens, Z. J. Phys. Chem. 1998, 103, 122), the charge-transfer mechanism is analyzed in detail. The Fe 3+ reduction rate shows a marked evolution as a function of time which, basing upon the electrochemical impedance results, is attributed to an increase in the number of surface states.",
+    "tags": [],
+    "doi": "10.1021/jp9827678",
+    "url": "https://doi.org/10.1021/jp9827678",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "7dba5ca6399b",
+    "category": "其他前沿",
+    "date": "1998-12-14",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical Review Letters",
+    "issn": "0031-9007",
+    "impactFactor": 8.1,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Simultaneous Imaging of Individual Molecules Aligned Both Parallel and Perpendicular to the Optic Axis",
+    "authors": "Robert M. Dickson, David J. Norris, W. E. Moerner",
+    "abstract": "We report the first room temperature observation of an emission pattern from a single fluorescent molecule signifying that the emission dipole is aligned along the optic $(z)$ axis of a microscopic imaging system. This technique takes advantage of the $x$, $y$, and $z$-polarized evanescent fields generated in total internal reflection and the usually nettlesome aberrations commonly encountered when imaging biological samples with high numerical aperture oil-immersion objectives. For both $z$-oriented and transverse-oriented individual molecules of the carbocyanine dye ${\\mathrm{DiIC}}_{18}$ embedded in polymethyl-methacrylate (PMMA), calculated images accurately model the main features of observed emission patterns.",
+    "tags": [],
+    "doi": "10.1103/physrevlett.81.5322",
+    "url": "https://doi.org/10.1103/physrevlett.81.5322",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "5082c816f5cc",
+    "category": "其他前沿",
+    "date": "1998-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Crystal Growth",
+    "issn": "0022-0248",
+    "impactFactor": 2.6,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Synthesis of CdSe quantum dot–ZnS matrix thin films via electrospray organometallic chemical vapor deposition",
+    "authors": "Jason Randall Heine, Javier Rodríguez-Viejo, Moungi G. Bawendi, Klavs F. Jensen",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0022-0248(98)00646-0",
+    "url": "https://doi.org/10.1016/s0022-0248(98)00646-0",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "6d8d5c6273e0",
+    "category": "OLED",
+    "date": "1998-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Japanese Journal of Applied Physics",
+    "issn": "0021-4922",
+    "impactFactor": 1.8,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Effect of Duty Ratio of Driving Voltage on the Forming Process in Aging of Organic Electroluminescent Device*",
+    "authors": "Xingyuan Liu, Wenlian Li, Jiaqi Yu, Junbiao Peng, Yu Zhao, Gang Sun et al.",
+    "abstract": "An interesting phenomenon “forming process”, namely, the rising process of luminance and efficiency at the initial aging of organic eletroluminescent devices, was studied under constant pulse voltage excitation with different duty ratios. The device has a conventional double-layer structure. Tris(8-quinolinolato) aluminum (Alq) was used as the emitter layer, and poly(N-vinylcarbazole) (PVK) was used as the hole transport layer (HTL). The increase of luminance is due to that of the current. It was assumed that the forming process results from the redistribution of the electric field in the organic layer due to the build up of space charge at the interfaces as well as other factors.",
+    "tags": [],
+    "doi": "10.1143/jjap.37.6633",
+    "url": "https://doi.org/10.1143/jjap.37.6633",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "156be891e9fb",
+    "category": "其他前沿",
+    "date": "1998-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "International Journal of High Speed Electronics and Systems",
+    "issn": "0129-1564",
+    "impactFactor": 1.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "LATERAL INJECTION LASERS",
+    "authors": "Edward Hartley Sargent, J.M. Xu",
+    "abstract": "Since its invention in the 60's, the semiconductor laser has relied on vertical injection of electrons and holes in order to pump the active region to inversion. While many aspects of semiconductor laser development have seen tremendous innovation and marked progress, this vertical injection scheme has remained unchanged. In contrast, the electronic transistor has evolved from the early dominance of vertical injection to today's largely lateral injection CMOS platform, which yielded new performance, functionality, and integrability and enabled the astonishingly successful integrated circuit revolution. The lateral current injection laser offers advantages which go far beyond optoelectronic integrability: it enables new functionalities, post-fabrication processing and engineering, and in some aspects of normal operation it can lead to grea …",
+    "tags": [],
+    "doi": "10.1142/s0129156498000397",
+    "url": "https://doi.org/10.1142/s0129156498000397",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "0282ec420ae6",
+    "category": "其他前沿",
+    "date": "1998-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "ntu",
+        "name": "南洋理工大学（Demir）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Andreev-level spectroscopy and Josephson-current switching in a three-terminal Josephson junction",
+    "authors": "H. Tolga Ilhan, Hilmi Volkan Demir, Philip F. Bagwell",
+    "abstract": "We calculate the electrical currents through a superconductor-insulator-superconductor junction which is also weakly coupled to a normal-metal side probe. The voltage $V$ applied to the normal-metal terminal controls the occupation of Andreev energy levels ${E}_{n},$ and therefore controls the Josephson current flowing through these levels. Whenever the probe voltage crosses an Andreev level, the Josephson current changes abruptly by an amount equal to the current flowing through the Andreev level. The differential conductance along the normal-metal terminal permits spectroscopy of the Andreev levels. In a short junction $(L\\ensuremath{\\ll}{\\ensuremath{\\xi}}_{0}),$ the critical current switches abruptly from the Ambegaokar-Baratoff value to zero when the probe voltage is approximately equal to the superconducting energy gap $(|\\mathrm{eV} …",
+    "tags": [],
+    "doi": "10.1103/physrevb.58.15120",
+    "url": "https://doi.org/10.1103/physrevb.58.15120",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "acf469d8dd26",
+    "category": "其他前沿",
+    "date": "1998-11-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Applied Physics",
+    "issn": "0021-8979",
+    "impactFactor": 2.6,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Epitaxial growth of GaN thin film on sapphire with a thin ZnO buffer layer by liquid target pulsed laser deposition",
+    "authors": "Xiao Wei Sun, Rong-Fu Xiao, Hoi Sing Kwok",
+    "abstract": "Epitaxially grown gallium nitride thin films were deposited on sapphire(0001) substrates with a thin zinc oxide buffer layer by a liquid target pulsed laser deposition technique. The GaN thin film optimized at a substrate temperature of 600 °C has an epitaxial relationship with ZnO buffered sapphire(0001) of (0001)GaN//(0001)ZnO//(0001)sapphire, and (101̄0)GaN//(101̄0)ZnO//(112̄0)sapphire. The surface morphology was also improved by applying a ZnO buffer layer shown by scanning electron microscopy. Although the as-grown GaN thin film showed no band edge or yellow band photoluminescence at room temperature, a weak band edge luminescence of 3.42 eV could be seen at 20 K.",
+    "tags": [],
+    "doi": "10.1063/1.368868",
+    "url": "https://doi.org/10.1063/1.368868",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "48e191f62e3c",
+    "category": "其他前沿",
+    "date": "1998-11-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Pulsed laser deposited crystalline ultrathin indium tin oxide films and their conduction mechanisms",
+    "authors": "Hoi Sing Kwok, Xiao Wei Sun, D.H Kim",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0040-6090(98)00959-6",
+    "url": "https://doi.org/10.1016/s0040-6090(98)00959-6",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "0b822ac827a3",
+    "category": "其他前沿",
+    "date": "1998-11-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "IEEE Photonics Technology Letters",
+    "issn": "1041-1135",
+    "impactFactor": 2.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Experimental study of LCI lasers fabricated by single MOCVD overgrowth followed by selective dopant diffusion",
+    "authors": "Edward Hartley Sargent, D.A. Suda, A. Margittai, Frank R. Shepherd, M. Cleroux, Gordon R. Knight et al.",
+    "abstract": "We report the design, fabrication, and characterization of lateral current injection (LCI) GaInAsP SQW lasers made using a single etch-and-regrowth followed by selective dopant diffusion. Devices are characterized electrically and optically from 10 to 300 K. Using the recently developed theory of the LCI laser, the threshold current, spontaneous efficiency, and stimulated efficiency are related to physical mechanisms that underlie the operation of this promising family of devices. We explore the prospects for LCI lasers to enable monolithic photonic integrated circuits and functional optoelectronic devices.",
+    "tags": [],
+    "doi": "10.1109/68.726741",
+    "url": "https://doi.org/10.1109/68.726741",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3dbb03e0b144",
+    "category": "OLED",
+    "date": "1998-10-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Applied Physics",
+    "issn": "0021-8979",
+    "impactFactor": 2.6,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Study of lasing action based on Förster energy transfer in optically pumped organic semiconductor thin films",
+    "authors": "Vladimir G. Kozlov, Vladimir Bulović, Paul E. Burrows, Marc A. Baldo, V. Khalfin, Gautam Parthasarathy et al.",
+    "abstract": "We present a study of optically pumped waveguide and microcavity lasers based on vacuum-deposited thin films of small molecular weight organic semiconductors. Lasing action in waveguide lasers is characterized by high output peak power (50 W), high differential quantum efficiency (70%), low lasing threshold (1 μJ/cm2), and long operational lifetime (>106 laser pulses at 100 times the threshold pump power). Microcavity laser characteristics include 3 W peak output power, 300 μJ/cm2 lasing threshold, and lifetimes of >106 pump laser pulses (operating at 6 times the threshold power). We demonstrate wavelength variability from 460 to 700 nm by changing the composition of the organic films. The confinement of excitations on the dopant molecules leads to quantum dot-like behavior such as high temperature stability of the lasing threshold, outpu …",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1063/1.368624",
+    "url": "https://doi.org/10.1063/1.368624",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "2403c0c219a1",
+    "category": "其他前沿",
+    "date": "1998-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chinese Physics Letters",
+    "issn": "0256-307X",
+    "impactFactor": 5.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Blue-Light Emission from Nanocrystalline La 0.5 Na 0.5 TiO 3",
+    "authors": "Weifeng Zhang, Xingtang Zhang, Zhen Yin, Mingsheng Zhang, Guohong Ma, Zuliang Du",
+    "abstract": "Nanocrystalline La 0.5 Na 0.5 TiO 3 powders were prepared by the stearic acid-gel method, and the grain sizes could be controlled by varying annealing temperatures. The sizes were determined to be from 14 to 50 nm using Scherrer's formula. A very strong blue-light emission band around 480 nm was clearly observed in the nano-sized La 0.5 Na 0.5 TiO 3 with a grain size of 14 nm at room temperature. Also, nano-size effects on the luminescence properties were investigated. These results could be explained with the aid of a self-trapped exciton model.",
+    "tags": [],
+    "doi": "10.1088/0256-307x/15/10/022",
+    "url": "https://doi.org/10.1088/0256-307x/15/10/022",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "f1b2cdd240d2",
+    "category": "其他前沿",
+    "date": "1998-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Applied Physics",
+    "issn": "0021-8979",
+    "impactFactor": 2.6,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Combinatorial approaches toward patterning nanocrystals",
+    "authors": "Tobias Voßmeyer, S. Jia, Erica DeIonno, Michael R. Diehl, S.-H. Kim, Xiaogang Peng et al.",
+    "abstract": "A scheme for generating complex, spatially separated patterns of multiple types of semiconducting and/or metallic nanocrystals is presented. The process is based on lithographic patterning of organic monolayers that contain a photolabile protection group and are covalently bound to SiO2 surfaces. The process results in spatially and chemically distinct interaction sites on a single substrate. Nanocrystal assembly occurs with a high selectivity on just one type of site. We report on the production of binary, tertiary, and quatemary patterns of nanocrystals. We highlight and discuss the differences between nanocrystal/substrate assembly and molecule/substrate assembly. Finally, we investigate the assembled structures using photoluminescence and absorption spectroscopy.",
+    "tags": [],
+    "doi": "10.1063/1.368542",
+    "url": "https://doi.org/10.1063/1.368542",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ead6537539e9",
+    "category": "OLED",
+    "date": "1998-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Light emitting devices using vacuum deposited organic thin films",
+    "authors": "Paul E. Burrows, Vladimir Bulović, G. Gu, Vladimir G. Kozlov, Stephen R. Forrest, Mark E. Thompson",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0040-6090(98)00905-5",
+    "url": "https://doi.org/10.1016/s0040-6090(98)00905-5",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "afc1599627ec",
+    "category": "其他前沿",
+    "date": "1998-10-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Supramolecular Science",
+    "issn": "0968-5677",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Medium confined effect of the composite semi-conductor nanocluster",
+    "authors": "Zuliang Du, Weifeng Zhang, Yabin Huang, Guohong Ma, Weill Zhao, Ziqiang Zhu et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0968-5677(98)00049-2",
+    "url": "https://doi.org/10.1016/s0968-5677(98)00049-2",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "e7cf28d555a9",
+    "category": "其他前沿",
+    "date": "1998-09-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Properties of CdSe nanocrystal dispersions in the dilute regime: Structure and interparticle interactions",
+    "authors": "Hedi M. Mattoussi, Andrew W. Cumming, Christopher B. Murray, Moungi G. Bawendi, R. Ober",
+    "abstract": "We report an investigation of the properties of CdSe nanocrystal dispersions using small-angle x-ray scattering. These nanocrystals are prepared from organometallic precursors using high-temperature solution chemistry. The study provides direct and accurate measures of the nanocrystal size and size distribution. The low polydispersity measured confirms the high quality of the nanocrystals prepared using a high-temperature solution chemistry route, as anticipated from optical data. The study also provides information on the interparticle interactions and their dependence on a few relevant parameters, such as nature of the capping molecules and solvent. Nanocrystal association, e.g., dimers, in dispersions characterized by weakly attractive interactions, and/or aggregation in solutions with strong attractions, can be observed. The study als …",
+    "tags": [],
+    "doi": "10.1103/physrevb.58.7850",
+    "url": "https://doi.org/10.1103/physrevb.58.7850",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "8b2fc61afe85",
+    "category": "OLED",
+    "date": "1998-09-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A.c. impedance of frozen junction polymer light-emitting electrochemical cells",
+    "authors": "Li Yongfang, Jun Gao, Deli Wang, Gang Yu, Yong Cao, Alan J. Heeger",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0379-6779(98)00124-6",
+    "url": "https://doi.org/10.1016/s0379-6779(98)00124-6",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "1ae443bbf458",
+    "category": "OLED",
+    "date": "1998-08-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Weak microcavity effects in organic light-emitting devices",
+    "authors": "Vladimir Bulović, V. Khalfin, G. Gu, Paul E. Burrows, Dmitri Z. Garbuzov, Stephen R. Forrest",
+    "abstract": "We present an integrated classical and quantum-mechanical theory of weak microcavity effects in layered media that treats both radiative and waveguided modes. The electromagnetic field of radiative modes is determined using classical field quantization, with the transition probability into each mode given by Fermi's ``golden rule.'' We apply this theory to model the dependence of the electroluminescence spectral intensity and polarization of organic light-emitting devices (OLED's) on emission angle, organic layer thickness, and applied voltage. Light propagation in the OLED layers and the substrate is described by both ray and wave optics. Theoretical predictions are compared to experimental observations on single heterostructure, and multiple layer stacked red-green-blue OLEDs. Analysis of the polarization, spectral shape, and intensity …",
+    "tags": [
+      "OLED",
+      "Blue Emission"
+    ],
+    "doi": "10.1103/physrevb.58.3730",
+    "url": "https://doi.org/10.1103/physrevb.58.3730",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "6fb272fb521b",
+    "category": "LED",
+    "date": "1998-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Efficient, Low Operating Voltage Polymer Light-Emitting Diodes with Aluminum as the Cathode Material",
+    "authors": "Yong Cao, Gang Yu, Alan J. Heeger",
+    "abstract": "The architecture of polymer light-emitting diodes (LEDs) consists of a thin film of luminescent conjugated polymer sandwiched between two contacts. The difficulty of working with low-workfunction, electron-injecting metals such as calcium, which are generally considered necessary for high luminescence efficiency, has led to relatively high-workfunction metals such as aluminum being examined for their potential as cathode materials. The performance enhancement produced by blending the electroluminescent polymer with a specific class of surfactant molecules is reported.",
+    "tags": [],
+    "doi": "10.1002/(sici)1521-4095(199808)10:12<917::aid-adma917>3.0.co;2-k",
+    "url": "https://doi.org/10.1002/(sici)1521-4095(199808)10:12<917::aid-adma917>3.0.co;2-k",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "9246e60863f6",
+    "category": "太阳能电池",
+    "date": "1998-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Solid State Chemistry",
+    "issn": "0022-4596",
+    "impactFactor": 3.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Electronic State Characterization of TiO2Ultrafine Particles by Luminescence Spectroscopy",
+    "authors": "Yingchun Zhu, Chuanxian Ding, Guohong Ma, Zuliang Du",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1006/jssc.1998.7816",
+    "url": "https://doi.org/10.1006/jssc.1998.7816",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "71b403d84329",
+    "category": "其他前沿",
+    "date": "1998-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Solid State Communications",
+    "issn": "0038-1098",
+    "impactFactor": 3.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Nanocrystalites: Building blocks for quantum dot heterostructures",
+    "authors": "Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0038-1098(98)00334-2",
+    "url": "https://doi.org/10.1016/s0038-1098(98)00334-2",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3a8a8ad3227c",
+    "category": "其他前沿",
+    "date": "1998-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Preparation and structure of quantum-sized cadmium sulfide grown in amphiphilic oligomer Langmuir–Blodgett films",
+    "authors": "Lin Song Li, Lianhua Qu, Ran Lu, Xiaogang Peng, Yingying Zhao, Tie Jin Li",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0040-6090(98)00673-7",
+    "url": "https://doi.org/10.1016/s0040-6090(98)00673-7",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3ed1e9da19d0",
+    "category": "其他前沿",
+    "date": "1998-07-20",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Applied Physics Letters",
+    "issn": "0003-6951",
+    "impactFactor": 3.5,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Experimental investigation of physical mechanisms underlying lateral current injection laser operation",
+    "authors": "Edward Hartley Sargent, J.M. Xu, Catherine G. Caneau, Chung-En Zah",
+    "abstract": "By comparing theoretical prediction with experimental performance, we gain insight into the physical operation of lateral current injection lasers. By studying the temperature dependence of lasing stimulated efficiency, we demonstrate the influence of lateral heterobarriers (achieved in this experiment by quantum well intermixing) on the confinement of carriers to the active region. By comparing the evolution of threshold current with temperature for devices of differing contact separations with a self-consistent model of lateral current injection laser operation, we reveal the importance of the interplay between the lateral material gain profile and the optical mode. Understanding these mechanisms, unique to the lateral injection family of lasers, is key to realizing the tremendous potential of this class of lasers to enable optoelectronic integration and novel functional devices.",
+    "tags": [],
+    "doi": "10.1063/1.121796",
+    "url": "https://doi.org/10.1063/1.121796",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "208b74daf324",
+    "category": "OLED",
+    "date": "1998-07-06",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Applied Physics Letters",
+    "issn": "0003-6951",
+    "impactFactor": 3.5,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Complex admittance measurements of polymer light-emitting electrochemical cells: Ionic and electronic contributions",
+    "authors": "Gang Yu, Yong Cao, Chi Zhang, Yongfang Li, Jun Gao, Alan J. Heeger",
+    "abstract": "Measurements of the frequency dependence of the complex admittance are used to separate the ionic and electronic contributions in polymer light-emitting electrochemical cells (LECs). At zero bias, a large polarizability, attributed to salt molecules in the electrolyte, is observed at low frequencies. Ions are generated when the LEC is biased at voltages above the threshold for electrochemical redox doping. Because of the slow ionic response, a novel pulsed drive scheme is proposed: the mean value stabilizes the induced p-i-n junction, while the peak value controls the carrier injection and the brightness of the electroluminescent emission. LECs operated in this way exhibit fast emissive response and improved operating life.",
+    "tags": [],
+    "doi": "10.1063/1.121784",
+    "url": "https://doi.org/10.1063/1.121784",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "88af85c66ab2",
+    "category": "其他前沿",
+    "date": "1998-07-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "IEEE Journal of Quantum Electronics",
+    "issn": "0018-9197",
+    "impactFactor": 1.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "OEIC-enabling LCI lasers with current guides: combined theoretical-experimental investigation of internal operating mechanisms",
+    "authors": "Edward Hartley Sargent, Kunishige Oe, Catherine G. Caneau, J.M. Xu",
+    "abstract": "Lateral current injection (LCI) lasers are promising candidates for optoelectronic integration and novel functional devices. We investigate experimentally the performance of a new class of LCI lasers with improved operating characteristics, focusing in particular on regions of agreement and disagreement with our physical model. We then employ fully self-consistent two-dimensional modeling in order to study the impact on performance of current guides-vertical structures intended to lower the series resistance of the active region-and find that these structures were central to achieving improved performance. We find that with additional refinements in the design of LCI lasers with current guides, further improvements in CW room-temperature performance may be achieved.",
+    "tags": [],
+    "doi": "10.1109/3.687873",
+    "url": "https://doi.org/10.1109/3.687873",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "98734771cb2b",
+    "category": "OLED",
+    "date": "1998-06-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Applied Physics",
+    "issn": "0021-8979",
+    "impactFactor": 2.6,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Electroluminescence from heterostructures of poly(phenylene vinylene) and inorganic CdSe nanocrystals",
+    "authors": "Hedi M. Mattoussi, Leonard H. Radzilowski, Bashir O. Dabbousi, Edwin L. Thomas, Moungi G. Bawendi, Michael F. Rubner",
+    "abstract": "Electroluminescence (EL) and photoluminescence (PL) from heterostructure thin films made of organic poly (phenylene vinylene), PPV, and inorganic semiconductor CdSe nanocrystals are investigated. In these devices, the organic PPV structure is built next to an indium tin oxide anode, using the technique of molecular layer-by-layer sequential adsorption, and serves primarily as the hole transport layer. The inorganic layer, adjacent to an Al electrode, is made of spin cast CdSe nanocrystals, passivated with either organic groups or with a wider band gap semiconductor, e.g., ZnS in the present case. We find that the electroluminescence signal is almost exclusively generated within the inorganic layer, with a very weak contribution from the PPV layer at higher applied voltage. The performance of these heterostructure devices is influenced by …",
+    "tags": [
+      "Passivation"
+    ],
+    "doi": "10.1063/1.367978",
+    "url": "https://doi.org/10.1063/1.367978",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "484dd8846fed",
+    "category": "其他前沿",
+    "date": "1998-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Electrochimica Acta",
+    "issn": "0013-4686",
+    "impactFactor": 5.7,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "ugent",
+        "name": "根特大学（Hens）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "The electrochemical impedance of reversible semiconductor electrodes: The n-InP/methylviologen electrode as an example",
+    "authors": "Zeger Hens, Walter P. Gomes",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0013-4686(97)10184-0",
+    "url": "https://doi.org/10.1016/s0013-4686(97)10184-0",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "597392549cc6",
+    "category": "其他前沿",
+    "date": "1998-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "대한전자공학회 학술대회",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "WNx 에미터 전극을 갖는 자기정렬 AlGaAs / GaAs HBT의 제작과 특성 ( Fabrication and Characteristics of Self-aligned AlGaAs / GaAs HBT using WNx , as emitter metal )",
+    "authors": "이종민, 이태우, 박문평, 최인훈, 박성호, 박철순",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE06305912",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "cb0ad84e668c",
+    "category": "其他前沿",
+    "date": "1998-05-14",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of the American Chemical Society",
+    "issn": "0002-7863",
+    "impactFactor": 14.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Kinetics of II-VI and III-V Colloidal Semiconductor Nanocrystal Growth: “Focusing” of Size Distributions",
+    "authors": "Xiaogang Peng, Juanita N. Wickham, A. Paul Alivisatos",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/ja9805425",
+    "url": "https://doi.org/10.1021/ja9805425",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "4819f1732a5f",
+    "category": "其他前沿",
+    "date": "1998-05-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Applied Surface Science",
+    "issn": "0169-4332",
+    "impactFactor": 6.8,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Liquid-target pulsed laser deposition of gallium nitride thin films",
+    "authors": "Rong-Fu Xiao, Xiao Wei Sun, Hoi Sing Kwok",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0169-4332(97)00667-3",
+    "url": "https://doi.org/10.1016/s0169-4332(97)00667-3",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "f43f21ce8da0",
+    "category": "OLED",
+    "date": "1998-05-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chemical Physics Letters",
+    "issn": "0009-2614",
+    "impactFactor": 2.7,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Bright, saturated, red-to-yellow organic light-emitting devices based on polarization-induced spectral shifts",
+    "authors": "Vladimir Bulović, Andrei Shoustikov, Marc A. Baldo, E Bose, Vladimir G. Kozlov, Mark E. Thompson et al.",
+    "abstract": "",
+    "tags": [
+      "OLED"
+    ],
+    "doi": "10.1016/s0009-2614(98)00168-7",
+    "url": "https://doi.org/10.1016/s0009-2614(98)00168-7",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "59577a9df82e",
+    "category": "其他前沿",
+    "date": "1998-05-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "SID Symposium Digest of Technical Papers",
+    "issn": "0097-966X",
+    "impactFactor": 0.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "P‐40: Red, Green, and Blue Silicate Phosphor Thin Films by Laser Deposition",
+    "authors": "Xiao Wei Sun, Hoi Sing Kwok",
+    "abstract": "Three kinds of silicate phosphor thin films, emitting in the red‐green‐blue (RGB) primary colors, were fabricated by pulsed laser deposition: manganese and lead doped calcium silicate (CaSiO 3:MnPb) for red color, manganese doped zinc silicate (Zn 2 SiO 4:Mn) for green color, and cerium doped yttrium silicate (Y 2 SiO 5:Ce) for blue color. A good correlation was found between photoluminescence intensity and film crystallinity and surface morphology.",
+    "tags": [],
+    "doi": "10.1889/1.1833831",
+    "url": "https://doi.org/10.1889/1.1833831",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "810789c20532",
+    "category": "其他前沿",
+    "date": "1998-05-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Semiconductor Nanocrystallites: Chemically Synthesized Artificial Atoms",
+    "authors": "Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/1998APS..DMP..G502B/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "320048d3ae7d",
+    "category": "其他前沿",
+    "date": "1998-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chinese Journal of Physics",
+    "issn": "0577-9073",
+    "impactFactor": 5.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "The Search for Novel High Temperature Superconductors: The Ba-Ca-Cu-0 System",
+    "authors": "C. W. Chu, Zuliang Du, Y. Y. Xue, Yue Cao, Nae‐Lih Wu, Y. Y. Sun et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/1998ChJPh..36..139C/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "1d83ecf47b4c",
+    "category": "LED",
+    "date": "1998-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chemical Physics Letters",
+    "issn": "0009-2614",
+    "impactFactor": 2.7,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "ac impedance of polymer light-emitting electrochemical cells and light-emitting diodes: a comparative study",
+    "authors": "Yongfang Li, Jun Gao, Gang Yu, Yong Cao, Alan J. Heeger",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0009-2614(98)00162-6",
+    "url": "https://doi.org/10.1016/s0009-2614(98)00162-6",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "9693d66dbc77",
+    "category": "其他前沿",
+    "date": "1998-03-08",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Magnetic circular dichroism study of CdSe quantum dots",
+    "authors": "Masaru K. Kuno, Manoj Nirmal, Moungi G. Bawendi, Alexander L. Efros, M. Rosen",
+    "abstract": "We study the magnetic circular dichroism (MCD) of exciton states near the band edge of CdSe nanocrystallites (quantum dots). The experiment probes the difference between left and right circularly polarized transitions in the presence of an external magnetic field. Analysis of the MCD signal determines the sign and magnitude of the exciton g-factor which is shown to be highly sensitive to the energy band parameters used in the effective mass approximation. The observation of theoretically predicted changes in the sign of the exciton g-factor between the first two transitions is in agreement with recent theory describing the presence of fine structure underlying the optical transitions of CdSe nanocrystallites.",
+    "tags": [],
+    "doi": "10.1063/1.475823",
+    "url": "https://doi.org/10.1063/1.475823",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "777c258cce8a",
+    "category": "LED",
+    "date": "1998-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Polymer Light-Emitting Electrochemical Cells with Frozen p-i-n Junction at Room Temperature",
+    "authors": "Gang Yu, Yong Cao, Mats R. Andersson, Jun Gao, Alan J. Heeger",
+    "abstract": "Light-emitting electrochemical cells (LECs) are a new approach to achieving light emission from semiconducting (luminescent) polymers. The fabrication and structure of bright polymer LECs are described that operate at room temperature in the frozen p-i-n mode. Their performance characteristics are shown to be similar to those of polymer light-emitting diodes. Frozen-junction LECs are demonstrated to fulfill all the criteria for electroluminescent devices suitable for high pixel density, column–row addressable flat-panel displays.",
+    "tags": [],
+    "doi": "10.1002/(sici)1521-4095(199803)10:5<385::aid-adma385>3.0.co;2-m",
+    "url": "https://doi.org/10.1002/(sici)1521-4095(199803)10:5<385::aid-adma385>3.0.co;2-m",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "71f247fa44df",
+    "category": "OLED",
+    "date": "1998-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Heterocycle-substituted poly(p-phenylene vinylene) for light-emitting devices",
+    "authors": "Shougen Yin, Junbiao Peng, Chenxi Li, Wengqiang Huang, Xingyuan Liu, Wenlian Li et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s0379-6779(97)04111-8",
+    "url": "https://doi.org/10.1016/s0379-6779(97)04111-8",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "e53eeb53c85e",
+    "category": "OLED",
+    "date": "1998-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Materials Letters",
+    "issn": "0167-577X",
+    "impactFactor": 2.8,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Thin film organic light emitting devices and lasers",
+    "authors": "Stephen R. Forrest, Paul E. Burrows, Vladimir Bulović, Vladimir G. Kozlov, Z. Shen, Mark E. Thompson",
+    "abstract": "",
+    "tags": [
+      "OLED"
+    ],
+    "doi": "10.1016/s0167-577x(97)00275-9",
+    "url": "https://doi.org/10.1016/s0167-577x(97)00275-9",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "8463c5b92eb9",
+    "category": "其他前沿",
+    "date": "1998-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Japanese Journal of Applied Physics",
+    "issn": "0021-4922",
+    "impactFactor": 1.8,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Electrical and Microstructural Analyses on the Au/Ni/Au/Ge/Pd Ohmic Contact to n-InGaAs and n-GaAs",
+    "authors": "Il‐Ho Kim, Sung Ho Park, Jwayeon Kim, Jong‐Min Lee, Tae‐Woo Lee, Moon-Pyung Park",
+    "abstract": "The Au/Ni/Au/Ge/Pd ohmic contact systems on n-InGaAs and n-GaAs were studied and compared. In the contact to n-InGaAs, relatively good ohmic behavior was found even without annealing due to lower barrier height, and a better ohmic contact was obtained by rapid thermal annealing up to 400°C. However, above 425°C it was deteriorated by intermixing and phase reaction of the ohmic metals and InGaAs substrate. The out-diffusion of In and As degraded the ohmic contact due to an increase in barrier height and charge compensation. As for the contact to n-GaAs, non-ohmic behavior was shown before annealing, but significant reduction of the specific contact resistance was made by annealing. In both contacts, non-spiking and planar interfaces were observed even when annealed at 425°C, and surface morphologies were nearly the same as the as-deposited …",
+    "tags": [],
+    "doi": "10.1143/jjap.37.1348",
+    "url": "https://doi.org/10.1143/jjap.37.1348",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "5cfd70c96533",
+    "category": "其他前沿",
+    "date": "1998-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chinese Science Bulletin",
+    "issn": "1001-6538",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "fzu",
+        "name": "福州大学（李福山）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Formation of ε-FexN/BN magnetic nanocomposite and its thermodynamic and kinetic analyses",
+    "authors": "Li Liu, Bin Yao, Hongyan Wang, Fushan Li, Bingzhe Ding, Wenhui Su",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1007/bf02883810",
+    "url": "https://doi.org/10.1007/bf02883810",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "de238cb3ba87",
+    "category": "LED",
+    "date": "1998-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS March Meeting Abstracts",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "AC Impedance Studies of Polymer Light-emitting Electrochemical Cells and Light-emitting Diodes",
+    "authors": "Yongfang Li, Jun Gao, Alan J. Heeger, Gang Yu, Yong Cao",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://ui.adsabs.harvard.edu/abs/1998APS..MAR.C1112L/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "c524e1f8cc51",
+    "category": "其他前沿",
+    "date": "1998-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS March Meeting Abstracts",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Synthesis and Characterization of Manganese Doped CdSe Quantum Dots",
+    "authors": "Frederic V. Mikulec, Masaru K. Kuno, Marina Bennati, Dennis A. Hall, Robert G. Griffin, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://adsabs.harvard.edu/abs/1998APS..MAR.G2010M",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "6506c8a9b092",
+    "category": "其他前沿",
+    "date": "1998-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS March Meeting Abstracts",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Magneto-optical Study of CdSe Quantum Dots",
+    "authors": "Masaru K. Kuno, Frederic V. Mikulec, Moungi G. Bawendi, Al. L. Éfros, Matthew S. Rosen",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://adsabs.harvard.edu/abs/1998APS..MAR.G2011K",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "892cb962e000",
+    "category": "其他前沿",
+    "date": "1998-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Quantum Confined Stark Effect in Single CdSe Nanocrystallite Quantum Dots",
+    "authors": "S. A. Empedocles, Moungi G. Bawendi",
+    "abstract": "The quantum-confined Stark effect in single cadmium selenide (CdSe) nanocrystallite quantum dots was studied. The electric field dependence of the single-dot spectrum is characterized by a highly polarizable excited state (∼10 5 cubic angstroms, compared to typical molecular values of order 10 to 100 cubic angstroms), in the presence of randomly oriented local electric fields that change over time. These local fields result in spontaneous spectral diffusion and contribute to ensemble inhomogeneous broadening. Stark shifts of the lowest excited state more than two orders of magnitude larger than the linewidth were observed, suggesting the potential use of these dots in electro-optic modulation devices.",
+    "tags": [],
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/1998APS..MAR.K2006E/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "e84789987768",
+    "category": "其他前沿",
+    "date": "1998-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "APS March Meeting Abstracts",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Photoconductivity of Close Packed CdSe Quantum Dot Solids",
+    "authors": "Catherine A. Leatherdale, Cherie R. Kagan, Moungi G. Bawendi, M. A. Kastner",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/1998APS..MAR.E2008L/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "838df81b7315",
+    "category": "其他前沿",
+    "date": "1998-02-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Applied Science and Convergence Technology",
+    "issn": "1225-8822",
+    "impactFactor": 1.4,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "n형 InGaAs에 형성된 Pd / Ge계 오믹 접촉 특성에 미치는 급속 열처리 온도의 영향",
+    "authors": "김일호, 박성호, 김좌연, 이종민, 이태우, 박문평",
+    "abstract": "n형 InGaAs에 대한 Pd/Ge계 오믹 특성을 조사하였다. 급속 열처리 방법에 의해 400℃까지 우수한 오믹 특성을 나타내어 low-10^(-6) Ω㎠의 접촉 비저항을 보였으나, 425℃ 이상에서는 오믹 금속과 InGaAs 간의 상호 확산 및 상반응에 의해 오믹 특성이 저하되었다. 350℃ 이하에서는 상변화가 발생하지 않았지만, 375℃ 부근에서 상변태가 시작되어 425℃ 이상에서는 현저한 상변화가 관찰되었다. 425℃에서 열처리한 후에도 오믹 금속과 InGaAs와의 계면이 매우 평탄하였고, 오믹 금속의 표면도 400℃까지 평탄하고 광택 있는 표면을 유지하였다.",
+    "tags": [],
+    "doi": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09230548",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "97fde003dfb7",
+    "category": "OLED",
+    "date": "1998-01-23",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Science",
+    "issn": "0036-8075",
+    "impactFactor": 44.8,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Transform-Limited, Narrow-Linewidth Lasing Action in Organic Semiconductor Microcavities",
+    "authors": "Vladimir Bulović, Vladimir G. Kozlov, V. Khalfin, Stephen R. Forrest",
+    "abstract": "Lasing action in organic vertical-cavity surface-emitting laser (OVCSEL) structures is demonstrated. Optically pumped OVCSELs with an active layer composed of a thin-film organic semiconductor tris-(8-hydroxyquinoline) aluminum (Alq3) doped with DCM laser dye produced very narrow linewidth (0.2 +/- 0.1 angstrom), high-power (3 watts) emission that could be varied in different devices from orange to red. The efficient energy transfer from Alq3 to DCM results in a threshold input energy of 300 microjoules per square centimeter. An operational lifetime >10(6) laser pulses was achieved for a device operated well above threshold in atmosphere. The linewidths above threshold are Fourier transform-limited and could potentially be narrowed further.",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1126/science.279.5350.553",
+    "url": "https://doi.org/10.1126/science.279.5350.553",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "c40b2c2a3fd9",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Lightwave Technology",
+    "issn": "0733-8724",
+    "impactFactor": 5.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Lateral current injection lasers: underlying mechanisms and design for improved high-power efficiency",
+    "authors": "Edward Hartley Sargent, G.L. Tan, J.M. Xu",
+    "abstract": "The lateral current injection (LCI) laser-a promising technology for enabling optoelectronic integrated circuits and photonic devices with novel functionalities-is studied by comparison with conventional vertical injection devices. Fully self-consistent two-dimensional (2-D) simulations of lateral and vertical lasers reveal physical effects unique to the lateral injection class of devices. We find that (1) strong lateral carrier confinement is critical to efficient LCI laser operation, even if the active region is wide, in view of ambipolar effects, (2) current paths in parallel with the active region, even if they consist of high-bandgap intrinsic material, may nevertheless admit significant parasitic leakage even at moderate injection levels, and (3) a straightforward, but powerful, solution to the problem of premature roll-off in lasin …",
+    "tags": [],
+    "doi": "10.1109/50.721073",
+    "url": "https://doi.org/10.1109/50.721073",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "7a7d400abdc1",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "IEEE Journal of Quantum Electronics",
+    "issn": "0018-9197",
+    "impactFactor": 1.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Tilted mirror for lateral mode discrimination and higher kink-free power in fiber pump lasers",
+    "authors": "G.L. Tan, Edward Hartley Sargent, J.M. Xu",
+    "abstract": "Beam steering arising from interference between the fundamental lateral mode and higher order lateral modes limits the performance of 980-nm power lasers. In this paper, we analyze the feasibility of using a tilted mirror to discriminate against higher order modes. We calculate the reflectivity seen by different modes as a function of the thickness and tilt angle of the coating. Our results suggest that careful engineering of tilted coated mirrors represents a viable technique for improving the performance of power lasers.",
+    "tags": [],
+    "doi": "10.1109/3.658733",
+    "url": "https://doi.org/10.1109/3.658733",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "66b255b0d061",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "TSpace (University of Toronto)",
+    "issn": "",
+    "impactFactor": 0.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "The lateral current injection laser, theory, design, fabrication",
+    "authors": "Edward Hartley Sargent",
+    "abstract": "The theory of the lateral current injection (LCI) laser is developed for the first time. LCI laser fabrication technologies are studied, improved, and deployed in experimental trials. The first LCI laser at 1.5 [mu]m formed by ion implantation is reported. The first LCI laser at 1.5 [mu]m formed by epitaxial regrowth and dopant diffusion is reported. Full characterization and analysis of these structures in the light of the new theory yield further insight into laser operation. The limitations and constraints imposed by vertical injection of carriers in semiconductor lasers motivate this work. The vertical injection paradigm is set aside, and a new degree of freedom--the lateral dimension--is explored. The release of the lateral direction is seen to enable monolithic optoelectronic integration and novel functional optoelectronic devices. …",
+    "tags": [],
+    "doi": "",
+    "url": "http://hdl.handle.net/1807/13224",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "e5ae61d2c953",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "한국통신학회 기타 간행물",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "10 Gps이상의 광통신용 AlGaAs / GaAs HBT 전자소자 ( AlGaAs / GaAs HBT lCs for Optical Communication System Exceeding 10 Gb/s )",
+    "authors": "박성호, 이태우, 이종민, 박문평",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE00217649",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "253352dca96e",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "전자공학회논문지-D",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "DC - 18 GHz의 광대역 레이저 구동회로 제작 및 특성 ( Fabrication and Performance of a Laser Driver IC with Broad Bandwidth of DC - 18 GHz )",
+    "authors": "박성호, 이태우, 기현철, 김충환, 김일호, 박문평",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE00400821",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "716415eceb04",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "한국통신학회 광전자공학 학술회의",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "AlGaAs / GaAs HBT를 이용한 20Gbps급 제한증폭기의 설계 및 제작 ( Design and Fabrication of 20Gbps Limiting Amplifier using AlGaAs/GaAs HBT`s )",
+    "authors": "이태우, 박성호, 송재호, 박문평",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://www.dbpia.co.kr/Journal/ArticleDetail/NODE00208254",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "6a171b94e4b1",
+    "category": "OLED",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "PhDT",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "The role of excitons and interfaces in molecular organic devices",
+    "authors": "Vladimir Bulović",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://ui.adsabs.harvard.edu/abs/1998PhDT.......297B/abstract",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "c09dbbef609f",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "MRS Proceedings",
+    "issn": "0272-9172",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Electron and Hole Relaxation Pathways in II-VI Semiconductor Nanocrystals",
+    "authors": "Victor I. Klimov, Ch. J. Schwarz, X. Yang, Duncan W. McBranch, Catherine A. Leatherdale, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1557/proc-536-211",
+    "url": "https://doi.org/10.1557/proc-536-211",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "7bcdfe9244c8",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Unknown Journal",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "GaAlAs / GaAs HBT를 이용한 10Gbps 판별회로 IC의 제작 및 동작 특성 ( Fabrication of a 10 Gb/s Decision IC Using GaAlAs / GaAs HBT and its Performance Characterization )",
+    "authors": "유태환, 김동현, 송재호, 박성호, 이태우",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE00208255",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "4d91e134232b",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Unknown Journal",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "CNG엔진용 메탄산화 촉매개발 ( A development of CH4 oxidation catalyst system for CNG engine )",
+    "authors": "유관식, 이태우, 최용택",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://www.dbpia.co.kr/Article/NODE00194445",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "d8f6b05d8df1",
+    "category": "OLED",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Unknown Journal",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Effect of Ionomers in Polymeric Lighting Emitting Diodes",
+    "authors": "이태우, 이향목, 도이미, Do‐Hoon Hwang, Hye Yong Chu, 정태형 et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://koasas.kaist.ac.kr/handle/10203/123075",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "c9a00f43c638",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Unknown Journal",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Photonic thin film fabrication and characterization for display applications",
+    "authors": "Xiao Wei Sun",
+    "abstract": "In this thesis, the fabrication and characterization of various kinds of thin films useful for display applications are discussed. The fabrication technique used was mainly pulsed laser deposition, sputtering was also used to fabricate ITO films on glass....[ Read more ]",
+    "tags": [],
+    "doi": "10.14711/thesis-b612486",
+    "url": "https://doi.org/10.14711/thesis-b612486",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a45c751c24b0",
+    "category": "其他前沿",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Advances in atomic, molecular, and optical physics",
+    "issn": "1049-250X",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Single-Molecule Spectroscopy and Quantum Optics in Solids",
+    "authors": "W. E. Moerner, Robert M. Dickson, David J. Norris",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/s1049-250x(08)60053-1",
+    "url": "https://doi.org/10.1016/s1049-250x(08)60053-1",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a1946de14fc9",
+    "category": "OLED",
+    "date": "1998-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Conference on Lasers and Electro-Optics",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Unique optical properties of organic semiconductor lasers",
+    "authors": "Vladimir G. Kozlov, Vladimir Bulović, Paul E. Burrows, V. Khalfin, Stephen R. Forrest",
+    "abstract": "Summary form only given. We have studied the optical properties of two different organic semiconductor laser (OSL) structures: a waveguide edge-emitting OSL and an organic vertical-cavity surface-emitting laser (OVCSEL). The optically pumped edge-emitting OSL consists of a 3000 /spl Aring/ thick organic film vacuum-deposited onto a [100] InP substrate precoated with a 2-/spl mu/m thick layer of SiO/sub 2/. The organic films were grown in high vacuum by thermal coevaporation of tris(8-hydroxyquinoline) aluminum (Alq/sub 3/) and DCM molecules at mass ratios from 10:1 to 200:1. The organic film forms a slab optical waveguide with the SiO/sub 2/ cladding layer on one side and air on the other. The laser optical cavity is formed by the 7% reflective facets of the as-deposited organic film, which conforms to the cleaved parallel edges of the su …",
+    "tags": [],
+    "doi": "10.1109/cleo.1998.675788",
+    "url": "https://doi.org/10.1109/cleo.1998.675788",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

@@ -1,0 +1,684 @@
+[
+  {
+    "id": "c8cd550331c3",
+    "category": "OLED",
+    "date": "1994-12-05",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Applied Physics Letters",
+    "issn": "0003-6951",
+    "impactFactor": 3.5,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Reliability and degradation of organic light emitting devices",
+    "authors": "Paul E. Burrows, Vladimir Bulović, Stephen R. Forrest, Linda S. Sapochak, D. M. McCarty, Mark E. Thompson",
+    "abstract": "We present a simple encapsulation technique for organic light emitting devices (OLEDs). By studying the degradation of a population of OLEDs, we show that the lifetime of encapsulated devices is increased by more than two orders of magnitude over that of unencapsulated devices. In both cases, degradation is primarily due to the formation of nonemissive regions, or dark spot defects. By studying the structure and evolution of the dark spots, we infer that the growth of electrode defects limits device lifetime. Hermetic packaging of OLEDs is essential if they are to be used in commercially viable flat panel displays.",
+    "tags": [
+      "OLED",
+      "Stability"
+    ],
+    "doi": "10.1063/1.112532",
+    "url": "https://doi.org/10.1063/1.112532",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "447be124d8b8",
+    "category": "其他前沿",
+    "date": "1994-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Crystal Growth",
+    "issn": "0022-0248",
+    "impactFactor": 2.6,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Preparation of II–VI quantum dot composites by electrospray organometallic chemical vapor deposition",
+    "authors": "M. Daněk, Klavs F. Jensen, Christopher B. Murray, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0022-0248(94)91132-0",
+    "url": "https://doi.org/10.1016/0022-0248(94)91132-0",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "4853fe7b1652",
+    "category": "其他前沿",
+    "date": "1994-11-28",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Applied Physics Letters",
+    "issn": "0003-6951",
+    "impactFactor": 3.5,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Electrospray organometallic chemical vapor deposition—A novel technique for preparation of II–VI quantum dot composites",
+    "authors": "M. Daněk, Klavs F. Jensen, Christopher B. Murray, Moungi G. Bawendi",
+    "abstract": "A novel technique combining electrospray and organometallic chemical vapor deposition (OMCVD) has been developed for the synthesis of new II–VI quantum dot composites. CdSe nanocrystals (quantum dots) of selected size are dispersed in a pyridine/acetonitrile mixture. The nanocrystals are transferred by electrospray into the growth zone of an OMCVD reactor and codeposited on a ZnSe matrix grown from hydrogen selenide and diethyl zinc. Composites consisting of CdSe nanocrystals and an amorphous or polycrystalline ZnSe matrix have been deposited on glass substrates at temperatures of 150–250 °C. Room-temperature absorption and photoluminescence spectra show optical transitions characteristic of the initial nanocrystal dispersions. The emission wavelength may be tuned in a broad spectral region by incorporating nanocrystals of varying sizes. …",
+    "tags": [],
+    "doi": "10.1063/1.112568",
+    "url": "https://doi.org/10.1063/1.112568",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a1729381e159",
+    "category": "其他前沿",
+    "date": "1994-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Solid State Communications",
+    "issn": "0038-1098",
+    "impactFactor": 3.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Raman spectra and pressure-induced phase transition in nanocrystalline PbZrO3",
+    "authors": "Jinfang Meng, Guangtian Zou, Qiliang Cui, Ziqiang Zhu, Zuliang Du",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0038-1098(94)90366-2",
+    "url": "https://doi.org/10.1016/0038-1098(94)90366-2",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "b96d009ee2a0",
+    "category": "其他前沿",
+    "date": "1994-08-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Polymer Langmuir-Blodgett film of organic-inorganic (Fe2O3) composite microgel",
+    "authors": "Mingyuan Gao, Xiaogang Peng, Jiacong Shen",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0040-6090(94)90221-6",
+    "url": "https://doi.org/10.1016/0040-6090(94)90221-6",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "387ddae06a7f",
+    "category": "其他前沿",
+    "date": "1994-07-21",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+    "issn": "0277-786X",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Nonlinear photoemission of image states: a new 'high-resolution' surface spectroscopy",
+    "authors": "B. Quiniou, Vladimir Bulović, Z. Wu, X. Wang, Richard M. Osgood",
+    "abstract": "Image states on the surface of bare and adsorbate covered metals form simple, near-surface, bound electron systems. These systems provide useful model systems for understanding the electron- transfer dynamics between an adsorbate molecule and its underlying substrate. These states may be readily detected by two-photon photoemission, a technique ideally suited for high- resolution studies of excited surface states. Because of its relatively narrow linewidths, spectroscopy of the image states provides a useful method of detecting changes in surface and composition.",
+    "tags": [],
+    "doi": "10.1117/12.180870",
+    "url": "https://doi.org/10.1117/12.180870",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "66b2fd7482e4",
+    "category": "其他前沿",
+    "date": "1994-07-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Fluorescence-line narrowing in CdSe quantum dots: Surface localization of the photogenerated exciton",
+    "authors": "Manoj Nirmal, Christopher B. Murray, Moungi G. Bawendi",
+    "abstract": "The electronic properties of shallow band-edge surface traps in nanometer-size CdSe quantum dots are probed using fluorescence-line-narrowing spectroscopy. We find large changes in electron-hole-pair radiative lifetimes and couplings to LO phonons as the temperature is changed from 1.75 to 10 K. We attribute these changes to the localization of the photogenerated hole at the surface of the dots, accompanied by thermally activated motion between these surface localized states. A simple model based on the observed exciton--LO-phonon couplings is constructed to estimate the extent of hole localization in the luminescing state. A size-dependent study (20--80 \\AA{} diameter) indicates that surface effects diminish rapidly with increasing size.",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1103/physrevb.50.2293",
+    "url": "https://doi.org/10.1103/physrevb.50.2293",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "0d0f954260ef",
+    "category": "其他前沿",
+    "date": "1994-07-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Vacuum Science & Technology A Vacuum Surfaces and Films",
+    "issn": "0734-2101",
+    "impactFactor": 2.6,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Image-potential-induced resonance on Al(111) observed by two-photon photoemission spectroscopy",
+    "authors": "Vladimir Bulović, B. Quiniou, Richard M. Osgood",
+    "abstract": "Using the technique of two-photon photoemission we have observed the peak in the density of states of an image-potential resonance on Al(111). Image-potential resonances have a short, bulklike lifetime, resulting in a very weak, but observable, two-photon photoemission signal. We find the peak of the density of states for Al(111) n=1 resonance at 0.46±0.1 eV below the vacuum level. Our measurement is in agreement with previous inverse photoemission measurements as well as with several theoretical treatments of image resonances on metal surfaces. This investigation provides further confirmation of the existence of such a resonance level on Al(111).",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1116/1.579114",
+    "url": "https://doi.org/10.1116/1.579114",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a9fc326cba79",
+    "category": "其他前沿",
+    "date": "1994-07-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry",
+    "issn": "0022-3654",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Control of Distance and Size of Inorganic Nanoparticles by Organic Matrixes in Ordered LB Monolayers",
+    "authors": "Xiaogang Peng, Ran Lu, Yingying Zhao, Lianhua Qu, Haiyan Chen, Tiejin Li",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/j100079a026",
+    "url": "https://doi.org/10.1021/j100079a026",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "89c20586b67c",
+    "category": "其他前沿",
+    "date": "1994-05-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Size-dependent FTIR spectroscopy of nanoparticulate α-Fe2O3-stearate alternating Langmuir-Blodgett films",
+    "authors": "J. Yang, Xiaogang Peng, Tingyu Li, Shoufu Pan",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0040-6090(93)04139-j",
+    "url": "https://doi.org/10.1016/0040-6090(93)04139-j",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ee203b22d671",
+    "category": "其他前沿",
+    "date": "1994-04-18",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical Review Letters",
+    "issn": "0031-9007",
+    "impactFactor": 8.1,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      },
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Measurement of the size dependent hole spectrum in CdSe quantum dots",
+    "authors": "David J. Norris, Ann Sacra, Christopher B. Murray, Moungi G. Bawendi",
+    "abstract": "We combine a new synthesis with transient optical hole burning to observe and assign the size evolution (19 to 115 \\AA{} diameter, \\ensuremath{\\sigma}5%) of a series of excited states in CdSe quantum dots. We observe an avoided crossing around the spin orbit energy in the hole spectra for \\ensuremath{\\sim}65 \\AA{} dots, indicating the importance of valence band complexities in the description of the excited states. Comparsion with dc Stark data shows that bleach spectra are consistent with localized carrier induced electric fields.",
+    "tags": [],
+    "doi": "10.1103/physrevlett.72.2612",
+    "url": "https://doi.org/10.1103/physrevlett.72.2612",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "095b4310f1aa",
+    "category": "其他前沿",
+    "date": "1994-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Preparation of pure Y-type Langmuir-Blodgett films of lead stearate and their reaction with hydrogen sulphide",
+    "authors": "Xiaogang Peng, Haiyan Chen, Shihai Kan, Yubai Bai, Tiejin Li",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0040-6090(94)90513-4",
+    "url": "https://doi.org/10.1016/0040-6090(94)90513-4",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "478465b3e1bf",
+    "category": "其他前沿",
+    "date": "1994-02-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Investigation of the surface morphology of capped CdSe nanocrystallites by 31P nuclear magnetic resonance",
+    "authors": "Lino R. Becerra, Christopher B. Murray, Robert G. Griffin, Moungi G. Bawendi",
+    "abstract": "Room temperature 31P magic angle sample spinning (MAS) nuclear magnetic resonance (NMR) is used to study the phosphine chalconide species coordinating the surface of CdSe nanocrystallites. Two surface species are identified: trioctylphosphine oxide (TOPO) and trioctylphosphine selenide (TOPSe). The TOPO coordinates Cd surface sites while trioctylphosphine (TOP) coordinates Se to produce surface TOPSe species. Chemical removal of TOPSe linkages produces CdSe nanocrystallites passivated exclusively with TOPO. A double resonance experiment (31P and 77Se) characterizes the TOPSe species. Quantitative studies indicate coordination to nearly all surface Cd atoms and allows the development of a model for the morphology of an average crystallite surface.",
+    "tags": [
+      "Passivation"
+    ],
+    "doi": "10.1063/1.466420",
+    "url": "https://doi.org/10.1063/1.466420",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "de36e33f3dc6",
+    "category": "其他前沿",
+    "date": "1994-02-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chemistry of Materials",
+    "issn": "0897-4756",
+    "impactFactor": 8.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Langmuir-Blodgett Manipulation of Size-Selected CdSe Nanocrystallites",
+    "authors": "Bashir O. Dabbousi, Christopher B. Murray, Michael F. Rubner, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/cm00038a020",
+    "url": "https://doi.org/10.1021/cm00038a020",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ac199d648def",
+    "category": "OLED",
+    "date": "1994-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "International Conference on Science and Technology of Synthetic Metals",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Electroluminescent of plasma polymerized naphthalene",
+    "authors": "Junbiao Peng, Runguang Son, Yuguang Ma, Haifeng Zhang, Shiyong Liu",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1109/stsm.1994.835421",
+    "url": "https://doi.org/10.1109/stsm.1994.835421",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "1e6deb2f4b9a",
+    "category": "OLED",
+    "date": "1994-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "International Conference on Science and Technology of Synthetic Metals",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Studies on the organic electroluminescence of 8-hydroxyquinoline rera earth chelate",
+    "authors": "Junbiao Peng, Runguang San, Yuguang Ha, Shiyong Lit",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1109/stsm.1994.835787",
+    "url": "https://doi.org/10.1109/stsm.1994.835787",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "cd278dc8f0e7",
+    "category": "其他前沿",
+    "date": "1994-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Synthetic Lubrication",
+    "issn": "0265-6582",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "The lubrication property of LB films of cadmium salt of long chain fatty acids",
+    "authors": "Zuliang Du, Ziqiang Zhu, Jun Zhang, Qunji Xue",
+    "abstract": "In this paper, the authors have systematically studied the friction characteristics of various Langmuir‐Blodett (LB) films of cadmium salts of long alkyl chain fatty acids. The parameters chosen were the number of layers of LB film, the load, and the sliding velocity. The results showed that there exists a range of numbers of layers for which a kinetic friction coefficient value (uk)as low as 0.02 is obtained. On the other hand, the friction coefficient in‐creased gradually as the sliding velocity increased.",
+    "tags": [],
+    "doi": "10.1002/jsl.3000100405",
+    "url": "https://doi.org/10.1002/jsl.3000100405",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "6c602da872f9",
+    "category": "太阳能电池",
+    "date": "1994-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "International Conference on Science and Technology of Synthetic Metals",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Effect of solvents or co-solvents an processibility of polyanillne from solution and on the properties of resulting PANI materials",
+    "authors": "Yong Cao, Jinjin Qui, Paul Smith",
+    "abstract": "Summary form only given. From our previous studies it is well known that to render polyaniline-dodecylbenzonesulfonic acid (DBSA) complexes soluble in non-polar solvents such as toluene or xylene, DBSA must be present in an amount more than 0.5 molar ratio of protons to one polyaniline repeat unit(PhN). This excess acid acts as a co-solvent and can be removed after casting a PANI film from solution. The excess DBSA can be replaced by neutral organic substances that provide strong hydrogen banding with the polyanillne chain or the attached couter-ions. Such additives can be solvents like is the case PANI-CSA in m-cresol, DIVISO and NMP. The processibility and properties of the resulting conduding polyaniline are not only dependent on the protonic acid but are effected also by the nature of the solvent or co-solvents. By careful choice of t …",
+    "tags": [],
+    "doi": "10.1109/stsm.1994.835047",
+    "url": "https://doi.org/10.1109/stsm.1994.835047",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "8b0c33f283a8",
+    "category": "其他前沿",
+    "date": "1994-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "International Conference on Science and Technology of Synthetic Metals",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "The preparation of the uniformly ditributed C/sub 60/ mixed mutilayers",
+    "authors": "Zuliang Du, Jinfang Meng, Z. Q. Zhu, Ande Lü, Jiazheng Zhao",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1109/stsm.1994.835571",
+    "url": "https://doi.org/10.1109/stsm.1994.835571",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "153dc6b3af66",
+    "category": "其他前沿",
+    "date": "1994-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "MRS Proceedings",
+    "issn": "0272-9172",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Synthesis, Structural Characterization, and Optical Spectroscopy of Close Packed CdSE Nanocrystallites",
+    "authors": "Cherie R. Kagan, Christopher B. Murray, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1557/proc-358-219",
+    "url": "https://doi.org/10.1557/proc-358-219",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "5e4c0eee1eed",
+    "category": "OLED",
+    "date": "1994-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "MRS Proceedings",
+    "issn": "0272-9172",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Size Dependent Electroluminescence from CdSe Nanocrystallites (Quantum Dots)",
+    "authors": "Bashir O. Dabbousi, Osamu Onitsuka, Michael F. Rubner, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1557/proc-358-707",
+    "url": "https://doi.org/10.1557/proc-358-707",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ba2942a8e229",
+    "category": "其他前沿",
+    "date": "1994-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Spectral Hole-Burning and Related Spectroscopies: Science and Applications",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Size Dependent Spectroscopy of CdSe Nanocrystallites",
+    "authors": "Moungi G. Bawendi",
+    "abstract": "Semiconductor crystallites which are 10's of Angstroms show a striking evolution of electronic properties with size.1 These particles (quantum dots) are large enough to exhibit a crystalline core, but small enough that solid state electronic and vibrational band structure is not yet developed. We use a recently developed synthetic method for the synthesis of high quality nanometer size (1-10 nm) II-VI semiconductor crystallites with narrow size distributions (σ <5%), emphasizing CdSe.2 Optical characterization of their electronic structure using pump-probe techniques, luminescence, and DC Stark techniques reveals both molecular and bulk-like characteristics as well as properties which are unique to nanometer size crystallites. We observe a number of discrete electronic transitions, assign them as coming from the creation of delocalized \"p …",
+    "tags": [],
+    "doi": "10.1364/shbs.1994.fb1",
+    "url": "https://doi.org/10.1364/shbs.1994.fb1",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "46c6bd724346",
+    "category": "其他前沿",
+    "date": "1994-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Unknown Journal",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "The development of design technology on the safety parameter display system for the operability improvement of the nuclear power plant",
+    "authors": "Young Joon Ha, Hae Yoon Choi, Jang Sun Ahn, Tae‐Woo Lee, Ki Won Lee, Kil Kon Kim et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "http://inis.iaea.org/Search/search.aspx?orig_q=RN:27063018",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

@@ -1,0 +1,556 @@
+[
+  {
+    "id": "c3d3f7a8915c",
+    "category": "其他前沿",
+    "date": "1993-09-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of the American Chemical Society",
+    "issn": "0002-7863",
+    "impactFactor": 14.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      },
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Synthesis and characterization of nearly monodisperse CdE (E = sulfur, selenium, tellurium) semiconductor nanocrystallites",
+    "authors": "Christopher B. Murray, David J. Norris, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/ja00072a025",
+    "url": "https://doi.org/10.1021/ja00072a025",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "0c59aec3d39b",
+    "category": "太阳能电池",
+    "date": "1993-07-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Chemical Physics Letters",
+    "issn": "0009-2614",
+    "impactFactor": 2.7,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Preparation of nanoparticulate Fe2O3—polymaleic monoester alternating Langmuir—Blodgett films with functional organic hydrophobic part",
+    "authors": "Xiaogang Peng, Man-Lai Gao, Yingying Zhao, Shi-Hai Kang, Yun-Hang Zhang, Yan Zhang et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0009-2614(93)80099-b",
+    "url": "https://doi.org/10.1016/0009-2614(93)80099-b",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "bd1afae33623",
+    "category": "其他前沿",
+    "date": "1993-07-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Thin Solid Films",
+    "issn": "0040-6090",
+    "impactFactor": 2.5,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A study of the friction characteristics of a Langmuir-Blodgett film of a MoS2/behenic acid mixture",
+    "authors": "Jun Zhang, Qunji Xue, Zuliang Du, Z. Q. Zhu",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0040-6090(93)90337-o",
+    "url": "https://doi.org/10.1016/0040-6090(93)90337-o",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "8ab21bca4fb8",
+    "category": "其他前沿",
+    "date": "1993-06-17",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+    "issn": "0277-786X",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      },
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Size-dependent spectroscopy and photodynamics of some II-VI semiconductor nanocrystallites (quantum dots)",
+    "authors": "Manoj Nirmal, Christopher B. Murray, David J. Norris, Moungi G. Bawendi",
+    "abstract": "The relaxation dynamics of photoexcited CdSe nanocrystallites (quantum dots) are dominated by the surface. Surface electronic properties of CdSe nanocrystallites have been probed using low temperature fluorescence line narrowing and time resolved luminescence. We find that the surface structure creates a random potential for the hole with a size dependent barrier for site to site hopping.",
+    "tags": [],
+    "doi": "10.1117/12.147061",
+    "url": "https://doi.org/10.1117/12.147061",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a1bc0fff283f",
+    "category": "其他前沿",
+    "date": "1993-06-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B, Condensed matter",
+    "issn": "0163-1829",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Observation of image-potential-induced resonances on Cu(110) using the two-photon photoemission technique",
+    "authors": "B. Quiniou, Vladimir Bulović, Richard M. Osgood",
+    "abstract": "Using the technique of two-photon photoemission, we have observed image-potential resonances on Cu(110). The image-potential resonances have a short, bulklike lifetime, resulting in a weak, but observable, photoemission signal that is broad in energy; the peak of the density of states for the n=1 resonance is 0.68\\ifmmode\\pm\\else\\textpm\\fi{}0.1 eV below the vacuum level, with a width of 0.66\\ifmmode\\pm\\else\\textpm\\fi{}0.06 eV. This investigation demonstrates the versatility of using relatively long-pulse, two-photon photoemission for observing short-lived surface resonances, which are excited from bulk initial states.",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1103/physrevb.47.15890",
+    "url": "https://doi.org/10.1103/physrevb.47.15890",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "c337a35d685a",
+    "category": "其他前沿",
+    "date": "1993-05-02",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Quantum Electronics and Laser Science Conference",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Observation of image-potential-induced resonances on Cu(110) using the two-photon photoemission technique",
+    "authors": "Vladimir Bulović, B. Quiniou, Richard M. Osgood",
+    "abstract": "",
+    "tags": [],
+    "doi": "",
+    "url": "https://www.osapublishing.org/viewmedia.cfm?uri=QELS-1993-QWE4&seq=0",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "0fb1c007cd8a",
+    "category": "其他前沿",
+    "date": "1993-05-02",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Quantum Electronics and Laser Science Conference",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Spectroscopy and photodynamics of nanometer size II-VI semiconductor crystallites",
+    "authors": "Moungi G. Bawendi",
+    "abstract": "Semiconductor crystallites which are 10s to 100s of Angstroms in diameter occupy a special niche in between bulk solids and isolatedmolecules. These cluster compounds are large enough to exhibit a crystalline core, but small enough that solid state electronic and vibrational band structures is not yet developed. We use solution based methods for the synthesis of high quality nanometer sice (1-10 nm) II-VI semiconductor crystallites with narrow size distributions, emphasizing CdSe, CdS, and CdTe crystallites. The crystallites are characterized using x-ray and electron diffraction techniques. Optical characterization of their electronic structure using hole-burning techniques luminescence, DC Stark and Zeeman techniques reveals both molecular and bulk-like characteristics as well as properties which are unique to nanometer size crystallites …",
+    "tags": [],
+    "doi": "",
+    "url": "https://www.osapublishing.org/abstract.cfm?uri=CLEO-1993-JTuA5",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ce5932c4bf11",
+    "category": "太阳能电池",
+    "date": "1993-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Counter-ion induced processibility of conducting polyaniline",
+    "authors": "Yong Cao, Paul Smith, Alan J. Heeger",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(93)90468-c",
+    "url": "https://doi.org/10.1016/0379-6779(93)90468-c",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "aa0262d8b8a1",
+    "category": "太阳能电池",
+    "date": "1993-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Optical-quality transparent conductive polyaniline films",
+    "authors": "Yong Cao, George M. Treacy, Paul Smith, Alan J. Heeger",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(93)90470-h",
+    "url": "https://doi.org/10.1016/0379-6779(93)90470-h",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a1a1186eba86",
+    "category": "其他前沿",
+    "date": "1993-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry",
+    "issn": "0022-3654",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Structure characterization of the two kinds of nanometer size .alpha.-ferric oxide-stearate alternating Langmuir-Blodgett films by Fourier transform infrared spectroscopy",
+    "authors": "Jun Lei Yang, Xiaogang Peng, Yan Zhang, Hui Wang, Tiejin Li",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/j100119a037",
+    "url": "https://doi.org/10.1021/j100119a037",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "4ae203cceb10",
+    "category": "其他前沿",
+    "date": "1993-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Homogeneous route to polyaniline",
+    "authors": "Floyd L. Klavetter, Yong Cao",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(93)90187-2",
+    "url": "https://doi.org/10.1016/0379-6779(93)90187-2",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "8a6889987437",
+    "category": "其他前沿",
+    "date": "1993-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Zeitschrift für Physik D Atoms Molecules and Clusters",
+    "issn": "0178-7683",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      },
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Size dependent optical spectroscopy of II–VI semiconductor nanocrystallites (quantum dots)",
+    "authors": "David J. Norris, Manoj Nirmal, Christopher B. Murray, Ann Sacra, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1007/bf01429193",
+    "url": "https://doi.org/10.1007/bf01429193",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "a7196fa2c5bb",
+    "category": "其他前沿",
+    "date": "1993-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Zeitschrift für Physik D Atoms Molecules and Clusters",
+    "issn": "0178-7683",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      },
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Surface electronic properties of CdSe nanocrystallites",
+    "authors": "Manoj Nirmal, Christopher B. Murray, David J. Norris, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1007/bf01429195",
+    "url": "https://doi.org/10.1007/bf01429195",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "ba9aae5dea69",
+    "category": "其他前沿",
+    "date": "1993-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Zeitschrift für Physik D Atoms Molecules and Clusters",
+    "issn": "0178-7683",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      },
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Synthesis and structural characterization of II–VI semiconductor nanocrystallites (quantum dots)",
+    "authors": "Christopher B. Murray, Manoj Nirmal, David J. Norris, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1007/bf01425674",
+    "url": "https://doi.org/10.1007/bf01425674",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "490bd655b9eb",
+    "category": "其他前沿",
+    "date": "1993-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Acta Physico-Chimica Sinica",
+    "issn": "1000-6818",
+    "impactFactor": 11.4,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Structure Study on Nanoparticulate α-Fe2O3 Stearate Alternating Langmuir-Blodgett Films Using Ftir Spectra",
+    "authors": "Jun Yang, Xiaogang Peng, Zhang Yan, Tiejin Li",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.3866/pku.whxb19930424",
+    "url": "https://doi.org/10.3866/pku.whxb19930424",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "df1502cb5d37",
+    "category": "其他前沿",
+    "date": "1993-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Polymer",
+    "issn": "0032-3861",
+    "impactFactor": 5.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Liquid-crystalline solutions of electrically conducting polyaniline",
+    "authors": "Yong Cao, Paul Smith",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0032-3861(93)90381-j",
+    "url": "https://doi.org/10.1016/0032-3861(93)90381-j",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "5bd5bcd0cd18",
+    "category": "其他前沿",
+    "date": "1993-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Springer eBooks",
+    "issn": "",
+    "impactFactor": 0.6,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Some Reflections on the Causes of Growth of Korean Shipping",
+    "authors": "Tae‐Woo Lee",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1007/978-94-015-8153-0_2",
+    "url": "https://doi.org/10.1007/978-94-015-8153-0_2",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "05a5d8fdfb88",
+    "category": "其他前沿",
+    "date": "1993-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "MRS Proceedings",
+    "issn": "0272-9172",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Preparation of Ii-Vi Quantum Dot Composites by Electrospray OMCVD",
+    "authors": "M. Daněk, Klavs F. Jensen, Christopher B. Murray, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1557/proc-326-275",
+    "url": "https://doi.org/10.1557/proc-326-275",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]

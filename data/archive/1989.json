@@ -1,0 +1,234 @@
+[
+  {
+    "id": "e100feb67aea",
+    "category": "其他前沿",
+    "date": "1989-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Polymer",
+    "issn": "0032-3861",
+    "impactFactor": 5.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Influence of chemical polymerization conditions on the properties of polyaniline",
+    "authors": "Yong Cao, Alejandro Andreatta, Alan J. Heeger, Paul Smith",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0032-3861(89)90266-8",
+    "url": "https://doi.org/10.1016/0032-3861(89)90266-8",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3235b0834f23",
+    "category": "其他前沿",
+    "date": "1989-12-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "X-ray structural characterization of larger CdSe semiconductor clusters",
+    "authors": "Moungi G. Bawendi, A. Refik Kortan, Michael L. Steigerwald, Louis E. Brus",
+    "abstract": "X-ray powder patterns obtained from three different types of 35–40 Å CdSe nanoclusters are analyzed. We simulate the effects of thermal fluctuations, stacking faults, surface reconstructions, and bond compressions on powder patterns of CdSe clusters using the Debye formula. We find that the spectra of capped and annealed CdSe particles grown in inverse micelles are best fit by a mixture of crystalline structures intermediate between zinc-blende and wurtzite. We describe a new preparation for CdSe clusters, the structure of which appears to be well-defined wurtzite with, on average, less than one stacking fault per cluster. Thermal effects are found to be important and to mask the subtle effects of likely surface and core reconstructions.",
+    "tags": [],
+    "doi": "10.1063/1.457295",
+    "url": "https://doi.org/10.1063/1.457295",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "66caaedc75a9",
+    "category": "其他前沿",
+    "date": "1989-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Observation and analysis of the ν3 band of NH+3",
+    "authors": "Moungi G. Bawendi, Brent D. Rehfuss, Bianca Maria Dinelli, Mitchio Okumura, Takeshi Oka",
+    "abstract": "The ν3 degenerate vibration–rotation band of the ammonia cation NH+3 was observed and analyzed. The spectrum was detected in direct absorption using a tunable difference frequency spectrometer combined with velocity modulation. The ion was produced in a 6 kHz ac discharge with a gas mixture of He:H2:NH3 (∼250:8:1) and with a total pressure of ∼6 Torr. Spin–rotation splittings for most Q-branch transitions were well resolved and spin–rotation interaction constants were determined. A symmetric rotor Hamiltonian with A1–A2 splittings and l resonance was used to analyze the spectrum. The spectral pattern indicates that NH+3 is a planar molecular with D3h symmetry, consistent with a 2A″2 ground electronic state.",
+    "tags": [],
+    "doi": "10.1063/1.456356",
+    "url": "https://doi.org/10.1063/1.456356",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "214e140b4097",
+    "category": "其他前沿",
+    "date": "1989-06-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Chemical Physics",
+    "issn": "0021-9606",
+    "impactFactor": 4.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Difference frequency laser spectroscopy of the ν3 fundamental band of NH+2",
+    "authors": "Mitchio Okumura, Brent D. Rehfuss, Bianca Maria Dinelli, Moungi G. Bawendi, Takeshi Oka",
+    "abstract": "The ν3 band of NH+2 in the X̃ 3B1 ground electronic state was observed in direct absorption with a tunable difference frequency laser spectrometer in the 3 μ region, using velocity modulation detection. NH+2 and NH+3 ions were generated in an ac discharge of He and NH3, or of He, N2, and H2. Fifty-three rovibrational transitions were measured and fit to a triplet A-reduced Hamiltonian to determine rotational, centrifugal distortion, and spin–rotation constants. The band origin was found to be ν0=3359.932 cm−1, in excellent agreement with a recent calculation of Jensen, Bunker, and McLean. Indirect evidence from the spectrum suggested that NH+2 is quasilinear, but selection rules prevented a determination of the A rotational constant.",
+    "tags": [],
+    "doi": "10.1063/1.456357",
+    "url": "https://doi.org/10.1063/1.456357",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "b2ca21b59e53",
+    "category": "其他前沿",
+    "date": "1989-04-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Molecular mechanics calculation for helical polyacetylene",
+    "authors": "Minxie Qian, Yong Cao, Fu Heng, Tang Youqi, Chang Fugui, Zhu Min-Hui",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(89)90635-8",
+    "url": "https://doi.org/10.1016/0379-6779(89)90635-8",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "9b38701a7e5e",
+    "category": "太阳能电池",
+    "date": "1989-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Synthetic Metals",
+    "issn": "0379-6779",
+    "impactFactor": 4.9,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Synthesis and characterization of soluble polyaniline",
+    "authors": "Suzhen Li, Haiou Dong, Yong Cao",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/0379-6779(89)90314-7",
+    "url": "https://doi.org/10.1016/0379-6779(89)90314-7",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "9afc2c593888",
+    "category": "其他前沿",
+    "date": "1989-03-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry",
+    "issn": "0022-3654",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Lattice theories of polymeric fluids",
+    "authors": "Karl F. Freed, Moungi G. Bawendi",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/j100343a006",
+    "url": "https://doi.org/10.1021/j100343a006",
+    "sources": [
+      "openalex_backfill"
+    ]
+  },
+  {
+    "id": "3c85649b0805",
+    "category": "其他前沿",
+    "date": "1989-01-01",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Knowledge Bank (The Ohio State University)",
+    "issn": "",
+    "impactFactor": 0.1,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "INFRARED STUDIES ON VIBRATIONALLY EXCITED $H_{3}^{+}$",
+    "authors": "Lezhi Xu, Moungi G. Bawendi, Brent D. Rehfuss, Charles M. Gabrys, T. Oka",
+    "abstract": "$^{1}$ J.K.G. Watson, private communication $^{2}$ J.P. Maillard and Drossart, CFHT Bulletin 20, 13 (1989) $^{3}$ M.G. Bawendi, B.D. Rehfuss, and T. Oka, this Symposium, 1988 $^{4}$ S. Miller and J. Tennyson, private communication",
+    "tags": [],
+    "doi": "",
+    "url": "http://hdl.handle.net/1811/17843",
+    "sources": [
+      "openalex_backfill"
+    ]
+  }
+]
