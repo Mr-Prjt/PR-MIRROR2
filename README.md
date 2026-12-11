@@ -1,4 +1,4 @@
-# OptoDaily · 每日光电文献速递
+# OptoDaily
 
 零 AI 成本的光电领域（QLED / OLED / LED / 太阳能电池）每日文献聚合与追踪系统。
 每天自动从 OpenAlex、Crossref、arXiv、期刊官网 RSS 四路并发抓取，纯规则分类打标，
