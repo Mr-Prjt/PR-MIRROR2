@@ -873,6 +873,63 @@
     "titleZh": "均匀应变稳定的纯相FAPbI3钙钛矿光伏器件"
   },
   {
+    "id": "c9b3b9efb068",
+    "category": "太阳能电池",
+    "date": "2026-12-11",
+    "fetchedAt": "2026-12-12T19:36:17+08:00",
+    "journal": "Advanced Energy Materials",
+    "issn": "1614-6832",
+    "impactFactor": 22.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Deciphering the Site‐Specific Roles of Dual Additives in Hydrogen‐Bonding Assembly and Aggregation Retardation for 20.19% Organic Solar Cells",
+    "authors": "Zhiyan Hu, Bigui Zhou, Jianwen Zeng, Xunbang Wu, Jiahui Xiang, Jiangbin Zhang et al.",
+    "abstract": "ABSTRACT The interactions between processing additives and active‐layer components are critical to the film‐formation kinetics, morphology, and photovoltaic performance of organic solar cells (OSCs). Here, we use a dual‐additive system comprising 1,4‐diiodobenzene (DIB) and 2‐(thiophen‐3‐yl)ethanol (3‐TE) to regulate intermolecular interactions and molecular packing in D18:L8‐BO active layers. The hydroxyl group of 3‐TE forms hydrogen bonds with polar terminal groups of L8‐BO, promoting ordered molecular assembly, while DIB retards excessive aggregation by modulating molecular diffusion during film formation. The combined use of two additives delivers well‐defined nanoscale phase separation and a favorable vertical composition profile with acceptor enrichment near the film surface. Consequently, D18:L8‐BO‐based devices achieve a power conversion efficiency (PCE) of 20.19%. These results deepen the understanding of how coordinated regulation of intermolecular interactions and film‐formation kinetics via a dual‐additive strategy optimizes active‐layer morphology in high‐performance OSCs.",
+    "tags": [
+      "OPV"
+    ],
+    "doi": "10.1002/aenm.71945",
+    "url": "https://doi.org/10.1002/aenm.71945",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "解析双添加剂在氢键组装与聚集延缓中的位点特异性作用以实现20.19%有机太阳能电池",
+    "abstractZh": "摘要：加工添加剂与活性层组分之间的相互作用对有机太阳能电池（OSCs）的成膜动力学、形貌和光伏性能至关重要。本文采用由1,4-二碘苯（DIB）和2-(噻吩-3-基)乙醇（3-TE）组成的双添加剂体系，调控D18:L8-BO活性层中的分子间相互作用和分子堆积。3-TE的羟基与L8-BO的极性端基形成氢键，促进有序分子组装；而DIB通过调节成膜过程中的分子扩散来延缓过度聚集。两种添加剂的联用实现了明确的纳米尺度相分离以及有利于受体在薄膜表面富集的垂直组分分布。因此，基于D18:L8-BO的器件实现了20.19%的功率转换效率（PCE）。这些结果加深了对通过双添加剂策略协同调控分子间相互作用和成膜动力学如何优化高性能OSCs活性层形貌的理解。"
+  },
+  {
+    "id": "2d360d803f91",
+    "category": "其他前沿",
+    "date": "2026-12-11",
+    "fetchedAt": "2026-12-12T19:36:17+08:00",
+    "journal": "Nature Chemical Engineering",
+    "issn": "2948-1198",
+    "impactFactor": 12.6,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Accelerating CO2 electrocatalysis research through a human–AI–automation framework",
+    "authors": "Roham Dorakhan, Amin Morteza Najarian, Hyeon Seok Lee, Jiheon Kim, Yang Bai, Xiaodong Li et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1038/s44286-026-00484-y",
+    "url": "https://doi.org/10.1038/s44286-026-00484-y",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "通过人类–AI–自动化框架加速CO2电催化研究",
+    "abstractZh": ""
+  },
+  {
     "id": "01b0b384b15f",
     "category": "太阳能电池",
     "date": "2026-12-10",
@@ -883,7 +940,14 @@
     "ifEstimated": false,
     "quartile": "Q1",
     "isPreprint": false,
-    "groups": [],
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
     "title": "Uniformly strained stable phase-pure FAPbI\n                    <sub>3</sub>\n                    perovskite photovoltaics",
     "authors": "Mostafa Othman, Austin G. Kuba, Madhubanti Mukherjee, Victor Boureau, Deniz Türkay, Chiara Ongaro et al.",
     "abstract": "Empirical alloying of formamidinium (FA) with other cations, such as cesium or methylammonium (MA), as a conventional strategy for stabilizing the photoactive cubic α–formamidinium lead triiodide (α-FAPbI 3 ) phase at room temperature encounters stability limitation arising from inevitable nanoscale A-site cation heterogeneity. Octafluoronaphthalene regulated perovskite crystallization through anion-π interactions during growth and segregated to form a well-ordered, π-π stacked system with the hole-transporting self-assembled molecules at the buried interface. Phase-pure α-FAPbI 3 films free of A-site cations and chloride-containing additives grew with homogeneous lattice parameter throughout the film volume. Unpassivated inverted single-junction perovskite solar cells achieved a power conversion efficiency (PCE) of >23% for a device area of 0.1 square centimeters (with champion passivated devices surpassing 25%) and retained 97% of their average peak performance for >2400 hours at 85°C at the maximum power point in ambient conditions without encapsulation. Encapsulated laser-scribed minimodules (five subcells, 4 square centimeters) exhibited on average <4% relative PCE loss after 1500 hours of continuous operation at 75°C, whereas unencapsulated 1–square centimeter devices maintained an average of 93% of their initial efficiency after 1000 hours at 85°C under open-circuit conditions. Encapsulated 1–square centimeter devices also demonstrated stable power output with an average performance ratio of 0.98 during 8 months of outdoor operation on a rooftop test field in Berlin, Germany.",
@@ -894,7 +958,8 @@
     "doi": "10.1126/science.aee1827",
     "url": "https://doi.org/10.1126/science.aee1827",
     "sources": [
-      "crossref"
+      "crossref",
+      "openalex_group"
     ],
     "titleZh": "均匀应变稳定的纯相FAPbI3钙钛矿光伏",
     "abstractZh": "将甲脒（FA）与铯或甲铵（MA）等其他阳离子进行经验性合金化，是在室温下稳定光活性立方α-甲脒三碘化铅（α-FAPbI3）相的常规策略，但其面临由不可避免的纳米尺度A位阳离子异质性引起的稳定性限制。八氟萘在生长过程中通过阴离子-π相互作用调控钙钛矿结晶，并偏析至埋底界面，与空穴传输自组装分子形成高度有序的π-π堆叠体系。不含A位阳离子和含氯添加剂的纯相α-FAPbI3薄膜在整个膜体积内以均匀晶格参数生长。未钝化的倒置单结钙钛矿太阳能电池在0.1平方厘米器件面积下实现了>23%的功率转换效率（PCE）（冠军钝化器件超过25%），并在无封装、环境条件下、85°C、最大功率点处运行超过2400小时后仍保持其平均峰值性能的97%。封装的激光划线迷你组件（五个子电池，4平方厘米）在75°C连续运行1500小时后平均相对PCE损失<4%，而未封装的1平方厘米器件在85°C、开路条件下经过1000小时后平均保持其初始效率的93%。封装的1平方厘米器件还在德国柏林屋顶测试场进行8个月户外运行期间表现出稳定的功率输出，平均性能比为0.98。"
@@ -924,6 +989,37 @@
     ],
     "titleZh": "有机半导体中的两亲性相互作用驱动溶液中的聚集",
     "abstractZh": "高性能有机光伏通过溶液加工制备。尽管溶液加工条件至关重要，但在本体异质结制备过程中，溶液内聚集的驱动因素仍存在争议。本文研究了影响推拉型有机半导体在溶液中相行为和团簇动力学的局部相互作用。我们采用虚拟位点粗粒化力场，通过分子动力学研究聚合物给体 PM6 和小分子受体 Y6 的半稀溶液。3–5 μs 的模拟表明，有机半导体-溶剂相互作用使自组装结构更加复杂，超越了“烷基链可增溶难溶共轭核”这一简单原则。Y6 核内部分避溶剂，但端基易与溶剂分子相互作用。PM6 寡聚物不像 Y6 那样形成紧密团簇；其稠环片段仅发生短暂相互作用，且短链对溶剂质量敏感。我们考察了溶剂极性对团簇化的影响，发现吸电子基团在极性逐渐增强的溶液中稳定分子方面发挥重要作用。这些结果有助于理解本体异质结形成早期阶段，并为设计给体−受体−溶剂体系提供启示。"
+  },
+  {
+    "id": "9843dc5bd6cb",
+    "category": "太阳能电池",
+    "date": "2026-12-10",
+    "fetchedAt": "2026-12-12T19:36:17+08:00",
+    "journal": "Advanced Electronic Materials",
+    "issn": "2199-160X",
+    "impactFactor": 6.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "High‐Current, Quasi‐Source‐Gate Transistors With a Fowler–Nordheim Tunneling Semi‐Schottky Contact",
+    "authors": "Jintao Xu, Linfeng Lan, Yutian Liu, Kangxin Shen, Bo Huang, Ruibin Liang et al.",
+    "abstract": "Conventional thin‐film transistors (TFTs) that are based on high‐carrier‐concentration semiconductors may deliver high on‐currents, yet their poorly controllable threshold voltages severely hinder practical applications. Here, we demonstrate a high‐current quasi‐source‐gate transistor (QSGT) with a well‐controlled threshold voltage by coregulating the semi‐Schottky contact and channel conduction. In this QSGT, indium gallium oxide (IGO) was employed as the channel material, and nickel (Ni) was employed as the source/drain electrodes, forming a special Ni‐NiO‐In‐IGO semi‐Schottky contact with both Schottky rectification and the Fowler–Nordheim (F‐N) tunneling effect. The device exhibited a driving current of as high as 1.92 mA (with an equivalent mobility of 110.5 cm 2 ·V −1 ·s −1) and a turn‐on voltage of −4.6 V. Systematic analysis reveals that the Ni/IGO Schottky contact enables effective threshold voltage modulation in a manner analogous to source‐gated operation, while a self‐limited redox interaction between Ni and oxygen vacancies reduces the interfacial In 3+ to metallic In 0 that triggers F‐N tunneling under high fields, creating a high‐current pathway in parallel with the Schottky barrier. This “source‐controlled tunneling” mechanism of the semi‐Schottky contact overcomes the intrinsic low‐current limitation of conventional source‐gate transistors (SGTs) while preserving good threshold voltage control, offering a new design strategy for high‐performance SGTs.",
+    "tags": [],
+    "doi": "10.1002/aelm.70681",
+    "url": "https://doi.org/10.1002/aelm.70681",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "具有Fowler–Nordheim隧穿半肖特基接触的高电流准源栅晶体管",
+    "abstractZh": "基于高载流子浓度半导体的传统薄膜晶体管（TFTs）虽可提供高开态电流，但其阈值电压难以控制，严重阻碍实际应用。在此，我们通过协同调控半肖特基接触与沟道导电，展示了一种阈值电压控制良好的高电流准源栅晶体管（QSGT）。该QSGT采用铟镓氧化物（IGO）作为沟道材料，镍（Ni）作为源/漏电极，形成特殊的Ni-NiO-In-IGO半肖特基接触，兼具肖特基整流与Fowler–Nordheim（F-N）隧穿效应。器件驱动电流高达1.92 mA（等效迁移率为110.5 cm²·V⁻¹·s⁻¹），开启电压为−4.6 V。系统分析表明，Ni/IGO肖特基接触能够以类似于源栅操作的机制有效调制阈值电压；同时，Ni与氧空位之间的自限制氧化还原相互作用将界面In³⁺还原为金属In⁰，从而在高场下触发F-N隧穿，形成与肖特基势垒并联的高电流通路。这种半肖特基接触的“源控隧穿”机制克服了传统源栅晶体管（SGTs）固有的低电流限制，同时保持了良好的阈值电压控制，为高性能SGTs提供了新的设计策略。"
   },
   {
     "id": "8fdb46ef62fe",
