@@ -1,5 +1,67 @@
 [
   {
+    "id": "ce83b0dbbb3e",
+    "category": "太阳能电池",
+    "date": "2026-06-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nature",
+    "issn": "0028-0836",
+    "impactFactor": 50.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "ustc",
+        "name": "中国科学技术大学（樊逢佳）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Nanocrystal-tailored recombination for all-perovskite tandem solar modules",
+    "authors": "Ke Xiao, Hongfei Sun, Xinke Kong, Han Gao, Jing Lou, Xingze Chen et al.",
+    "abstract": "",
+    "tags": [
+      "Tandem"
+    ],
+    "doi": "10.1038/s41586-026-10768-1",
+    "url": "https://doi.org/10.1038/s41586-026-10768-1",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "纳米晶调控复合用于全钙钛矿叠层太阳能组件"
+  },
+  {
+    "id": "759efcdeddc9",
+    "category": "其他前沿",
+    "date": "2026-06-15",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Physics and Chemistry of Solids",
+    "issn": "0022-3697",
+    "impactFactor": 6.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "bjtu",
+        "name": "北京交通大学（唐爱伟/滕枫）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A hierarchical core-shell Co0.85Se@Co(OH)2 heterostructure for high-performance supercapacitors",
+    "authors": "Hao Wang, Songyan Zhao, Wanping Su, Zhigang Liu, Feng Teng, Peng Hu et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/j.jpcs.2026.113942",
+    "url": "https://doi.org/10.1016/j.jpcs.2026.113942",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "用于高性能超级电容器的分级核壳结构 Co0.85Se@Co(OH)2 异质结构"
+  },
+  {
     "id": "21c4498864ae",
     "category": "其他前沿",
     "date": "2026-06-12",

@@ -311,7 +311,8 @@
     "doi": "10.1039/d6ee07128g",
     "url": "https://doi.org/10.1039/d6ee07128g",
     "sources": [
-      "crossref"
+      "crossref",
+      "openalex_domain"
     ],
     "titleZh": "柔性氢键网络实现非晶态介导结晶，用于高效稳定的钙钛矿太阳能电池",
     "abstractZh": "采用FASCN的氢键调控策略调节钙钛矿前驱体成核，以促进有利的非晶中间体形成。冠军p–i–n器件实现了26.91%的PCE，11.4 cm²微型组件实现了23.53%的PCE。"
@@ -337,7 +338,8 @@
     "doi": "10.1039/d6ee07053a",
     "url": "https://doi.org/10.1039/d6ee07053a",
     "sources": [
-      "crossref"
+      "crossref",
+      "openalex_domain"
     ],
     "titleZh": "晶格限域驱动超低电压损失宽带隙钙钛矿的相稳定化及其耐久钙钛矿–有机叠层光伏",
     "abstractZh": "卤化物均一化结晶与离子迁移抑制共同稳定了混合卤化物宽带隙钙钛矿。"
@@ -415,6 +417,240 @@
     ],
     "titleZh": "反应性 CsI 界面锚定实现 PbI2 高速气相传输沉积以制备高效钙钛矿太阳能电池",
     "abstractZh": "SnO2 上的反应性 CsI 岛可将高速（约 10 nm s−1）气相传输沉积的 PbI2 化学锚定成底部致密/顶部开放的形貌，从而将钙钛矿太阳能电池效率从 16.21% 提升至 21.22%。"
+  },
+  {
+    "id": "645711dec8de",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Journal of Materials Chemistry A",
+    "issn": "2050-7496",
+    "impactFactor": 10.7,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Self-assembled carbazole oligomers as anode interlayers for efficient organic photovoltaics",
+    "authors": "Yanzhi Tu, Ling Hong, Houji Cai, Zixin Huang, Yingying Meng, Xuanang Luo et al.",
+    "abstract": "Linkage topology and anchoring-spacer length regulate the interfacial properties of self-assembly interlayers. 33-2PACz combines strong adsorption, defect passivation and enhanced charge transport, achieving a PCE of 19.8% in organic solar cells.",
+    "tags": [
+      "OPV",
+      "Passivation"
+    ],
+    "doi": "10.1039/d6ta07296h",
+    "url": "https://doi.org/10.1039/d6ta07296h",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "自组装咔唑低聚物作为高效有机光伏的阳极界面层",
+    "abstractZh": "连接拓扑与锚定间隔基长度调控自组装界面层的界面性质。33-2PACz 兼具强吸附、缺陷钝化和增强的电荷传输，在有机太阳能电池中实现了 19.8% 的 PCE。"
+  },
+  {
+    "id": "9a1a7c3bd0f7",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Journal of Materials Chemistry A",
+    "issn": "2050-7496",
+    "impactFactor": 10.7,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Widening the bandgap of CdTe for Si-based tandem solar cells: a semi-empirical simulation investigation",
+    "authors": "Zichen Ruan, Xiaoqi Peng, Yawu He, Junjie Yang, Shuwei Sheng, Haolin Wang et al.",
+    "abstract": "We establish a semi-empirical framework linking the optical and electronic properties of wide-bandgap (Cd,Zn)Te to optimal material characteristics, providing guidance for efficient and stable (Cd,Zn)Te/Si tandem solar cell devices.",
+    "tags": [
+      "Tandem"
+    ],
+    "doi": "10.1039/d6ta08243b",
+    "url": "https://doi.org/10.1039/d6ta08243b",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "拓宽CdTe带隙用于硅基叠层太阳能电池：半经验模拟研究",
+    "abstractZh": "我们建立了一个半经验框架，将宽带隙(Cd,Zn)Te的光学与电子特性同最佳材料特性相关联，为高效且稳定的(Cd,Zn)Te/Si叠层太阳能电池器件提供指导。"
+  },
+  {
+    "id": "b3c12f491629",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Journal of Materials Chemistry A",
+    "issn": "2050-7496",
+    "impactFactor": 10.7,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Pyrene-based Self-Assembled Monolayer for Co-evaporated FA 1-X MA X PbI 3 Solar Cells",
+    "authors": "Javier Sebastian Alonso, Stijn Lenaers, Vladimír Held, Carsen Cartledge, Alejandro Cortés‐Villena, Maximiliano Senno et al.",
+    "abstract": "Over the past decade, the performance of co-evaporated PiN perovskite solar cells (PSCs) has been significantly enhanced through the implementation of self-assembled monolayers (SAMs) as alternatives to conventional hole transport...",
+    "tags": [
+      "Perovskite Solar",
+      "SAM"
+    ],
+    "doi": "10.1039/d6ta07757a",
+    "url": "https://doi.org/10.1039/d6ta07757a",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "用于共蒸发FA1-xMAxPbI3太阳能电池的芘基自组装单分子层",
+    "abstractZh": "在过去的十年中，通过采用自组装单分子层（SAMs）替代传统空穴传输……，共蒸发p-i-n钙钛矿太阳能电池（PSCs）的性能得到了显著提升。"
+  },
+  {
+    "id": "5af3d5dc0850",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Chemical Science",
+    "issn": "2041-6520",
+    "impactFactor": 7.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Harnessing bridge resonance to optimise multiexciton evolution through intramolecular singlet fission",
+    "authors": "Kanad Majumder, Soham Mukherjee, Jieun Lee, Jeoungin Yi, Jayashree Nagesh, Namana Venkatareddy et al.",
+    "abstract": "The central question in the study of singlet fission remains how to control the interchromophore couplings that govern the formation, spin evolution and decay of triplet pairs through molecular design. In intramolecular singlet fission materials, this control is achieved by tethering chromophores with a range of bridging units. These small bridges typically serve as structural scaffolds, many providing pathways for conjugation between chromophores but usually are not directly involved in the fission pathway due to large orbital offsets. Here, we explore control of iSF rates by using a resonant bridge, in which the linker's frontier orbitals are more closely aligned with those of the chromophore subunits. Through careful spectroscopic and computational comparison between analogous pentacene dimers bridged by strongly electron-withdrawing benzothiadiazole or passive phenyl bridges, we decouple the electronic contributions of bridge resonance from standard geometric and conjugative effects. Our investigations reveal that the benzothiadiazole moiety reconfigures the singlet potential energy surface of the covalently linked dimer, introducing significant orbital hybridisation between pentacenes and the bridge. This hybridisation may lead to new parasitic decay channels, but when the coupling is optimised, it results in more rapid triplet-pair formation and suppressed triplet-pair decay in a manner that is remarkably robust against changes in the dielectric environment. Our findings thus demonstrate that using resonant bridges rather than passive linkers is a powerful strategy for optimising multiexciton generation and utilisation in pi-conjugated chromophores.",
+    "tags": [],
+    "doi": "10.1039/d6sc05308d",
+    "url": "https://doi.org/10.1039/d6sc05308d",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "利用桥联共振优化分子内单线态裂分中的多激子演化",
+    "abstractZh": "单线态裂分研究的核心问题仍然是如何通过分子设计调控决定三重态对形成、自旋演化和衰减的发色团间耦合。在分子内单线态裂分材料中，这种调控可通过用一系列桥联单元系连发色团来实现。这些小桥通常作为结构支架，许多可为发色团之间提供共轭通道，但由于较大的轨道偏移，通常并不直接参与裂分路径。本文中，我们通过使用共振桥来探索对iSF速率的调控，其中连接体的前线轨道与发色团亚单元的前线轨道更加接近。通过对由强吸电子苯并噻二唑桥或惰性苯基桥连接的类似并五苯二聚体进行细致的光谱与计算比较，我们将桥联共振的电子贡献与常规几何效应和共轭效应解耦。我们的研究表明，苯并噻二唑部分重构了共价连接二聚体的单线态势能面，在并五苯与桥之间引入了显著的轨道杂化。这种杂化可能引入新的寄生衰减通道，但当耦合得到优化时，它可以导致更快的三重态对形成和受抑制的三重态对衰减，并且对介电环境变化表现出显著鲁棒性。因此，我们的发现表明，使用共振桥而非惰性连接体是优化π共轭发色团中多激子产生与利用的有力策略。"
+  },
+  {
+    "id": "4b4138a5c668",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Chemical Science",
+    "issn": "2041-6520",
+    "impactFactor": 7.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "How absorber chemistry shapes sustainability, stability and end-of-life options in silicon, CdTe and perovskite photovoltaics",
+    "authors": "Karen Valadez‐Villalobos, Rodrigo García‐Rodríguez, Rhys Gareth Charles, Matthew L Davies",
+    "abstract": "The sustainability of photovoltaic technologies cannot be assessed independently of their absorber chemistry. In this perspective, we compare crystalline silicon (c-Si), cadmium telluride (CdTe) and halide perovskites, tracing how their fundamental optoelectronic and chemical properties shape material demand, manufacturing, operational stability and end-of-life pathways. Silicon has an indirect bandgap and limited defect tolerance, which necessitate thick wafers, ultra-high-purity feedstocks and energy- and capital-intensive processing. Its chemically robust and insoluble structure supports long operational lifetimes but complicates material recovery. By contrast, the strong absorption and greater defect tolerance of CdTe and halide perovskites enable thin-film architectures, lower absorber-material requirements and potentially less intensive manufacturing and recovery processes. These advantages are accompanied by distinct challenges, including tellurium criticality and cadmium toxicity for CdTe, and limited stability and lead management for perovskites. No absorber choice is intrinsically sustainable: progress requires the coordinated optimisation of performance, durability, resource availability, manufacturing and circularity across the complete photovoltaic lifecycle.",
+    "tags": [
+      "Perovskite Solar",
+      "Stability"
+    ],
+    "doi": "10.1039/d6sc03126a",
+    "url": "https://doi.org/10.1039/d6sc03126a",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "吸收层化学如何影响硅、CdTe和钙钛矿光伏的可持续性、稳定性与报废处理路径",
+    "abstractZh": "光伏技术的可持续性不能脱离其吸收层化学来评估。在本视角文章中，我们比较了晶体硅（c-Si）、碲化镉（CdTe）和卤化物钙钛矿，追溯其基本光电与化学性质如何影响材料需求、制造、运行稳定性及报废处理路径。硅具有间接带隙和有限的缺陷容忍度，这要求使用厚硅片、超高纯度原料以及能源与资本密集型加工。其化学稳定且不溶的结构支持较长运行寿命，但使材料回收变得复杂。相比之下，CdTe和卤化物钙钛矿的强吸收和更高缺陷容忍度可实现薄膜架构、降低吸收层材料需求，并可能降低制造与回收过程的强度。这些优势也伴随特有挑战，包括CdTe中碲的资源关键性和镉的毒性，以及钙钛矿稳定性有限和铅管理问题。没有任何一种吸收层选择在本质上就是可持续的：进展需要在完整光伏生命周期内协调优化性能、耐久性、资源可用性、制造和循环性。"
+  },
+  {
+    "id": "8f6b366d44af",
+    "category": "OLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Chemical Science",
+    "issn": "2041-6520",
+    "impactFactor": 7.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Thermally driven face-on-to-edge-on reorganization in selenium-engineered A–D–A-type organic semiconductors enables solution-processed single-crystal-like thin films for high-mobility n-type transistors",
+    "authors": "Yung-Jing Xue, Kuo‐Hsiu Huang, Yu-Chi Huang, Chi‐Chun Tseng, Jun-Cheng Hong, Chia‐Lin Tsai et al.",
+    "abstract": "We report a molecular design strategy that enables thermodynamically driven packing reorganization in C-shaped ortho-benzodipyrrole-based A-D-A semiconductors through selenium-mediated heteroatom engineering. By systematically incorporating selenium into the molecular core and chlorine at the terminal groups, we construct a series of non-fullerene acceptors (NFAs) that allow direct investigation of the roles of heteroatom chemistry and molecular symmetry in governing thin-film assembly. Temperature-dependent in situ grazing-incidence wide-angle X-ray scattering (GIWAXS) reveals that selenium incorporation triggers a pronounced transition from a kinetically trapped face-on orientation to a thermodynamically favored edge-on packing upon thermal annealing, accompanied by the emergence of spot-like diffraction features and reduced π-π stacking distances indicative of enhanced crystalline coherence. In contrast, chlorination alone is insufficient to induce such reorganization, while double selenium incorporation enhances thermal activation energy that hinders domain growth. Notably, the asymmetric CB-Se-Cl achieves an optimal balance between intermolecular coupling and packing frustration, forming quasi-single-crystal thin films with extended crystalline domains. As a result, solution-processed organic field-effect transistors exhibit an outstanding electron mobility of 2.40 cm2 V-1 s-1, approaching single-crystal performance. This work establishes a structure-symmetry-interaction paradigm for directing thermally driven packing transitions and provides a general strategy for bridging the gap between solution-processed films and single-crystal charge transport.",
+    "tags": [],
+    "doi": "10.1039/d6sc07072h",
+    "url": "https://doi.org/10.1039/d6sc07072h",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "硒工程化A–D–A型有机半导体中热驱动的face-on向edge-on重组实现用于高迁移率n型晶体管的溶液加工类单晶薄膜",
+    "abstractZh": "我们报道了一种分子设计策略，通过硒介导的杂原子工程，在C形邻苯并二吡咯基A-D-A半导体中实现热力学驱动的堆积重组。通过系统地将硒引入分子核并将氯引入端基，我们构建了一系列非富勒烯受体（NFAs），从而可直接研究杂原子化学和分子对称性在调控薄膜组装中的作用。温度依赖的原位掠入射广角X射线散射（GIWAXS）表明，硒的引入在热退火时触发从动力学俘获的face-on取向向热力学有利的edge-on堆积的显著转变，并伴随斑点状衍射特征的出现和π-π堆积距离的减小，表明结晶相干性增强。相比之下，仅氯化不足以诱导这种重组，而双硒引入会提高热活化能，从而阻碍畴生长。值得注意的是，不对称CB-Se-Cl在分子间耦合与堆积挫折之间实现了最佳平衡，形成了具有扩展晶畴的准单晶薄膜。结果，溶液加工有机场效应晶体管表现出优异的电子迁移率2.40 cm² V⁻¹ s⁻¹，接近单晶性能。这项工作建立了一种结构-对称性-相互作用范式，用于指导热驱动堆积转变，并为弥合溶液加工薄膜与单晶电荷传输之间的差距提供了通用策略。"
+  },
+  {
+    "id": "3216d378be0a",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Chemical Science",
+    "issn": "2041-6520",
+    "impactFactor": 7.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Composite molecular hole-selective contacts for perovskite photovoltaics",
+    "authors": "Jingjing Zhou, Rui Wang, Jingjing Xue",
+    "abstract": "Molecular hole-selective contacts are central to high-performance inverted perovskite solar cells, where ultrathin molecular layers combine efficient hole extraction, tunable interfacial properties and minimal parasitic absorption. As perovskite photovoltaics advance towards higher efficiencies, larger-area fabrication and longer operational lifetimes, the demands placed on molecular contacts are becoming increasingly stringent. Although molecular design provides substantial control over the buried interface, the range of regulation available through a single type of molecule remains limited by its chemical functionality and assembly behaviour. In recent years, composite molecular contacts have emerged as a complementary strategy that expands interfacial tunability by providing additional chemical interactions and physical modes of regulation. In this Perspective, composite molecular contacts refer to interfaces constructed by combining a primary self-assembling hole-selective molecule with one or more chemically distinct additional components that become part of the resulting contact. These components may include organic small molecules, organic salts, polymers and inorganic nanomaterials. We discuss recent advances in composite hole-selective contacts for perovskite photovoltaics, with the reported strategies classified by the key interfacial properties they regulate, including molecular coverage and uniformity, energy-level alignment, structural stability and perovskite formation. We further discuss the proposed mechanisms underlying these interfacial effects and the challenges of linking the composition and structure of the resulting contacts to their interfacial properties and device performance. Finally, we highlight current challenges and future research directions of composite molecular contacts for efficient, stable and large-area perovskite photovoltaics.",
+    "tags": [
+      "Perovskite Solar",
+      "Stability"
+    ],
+    "doi": "10.1039/d6sc07255k",
+    "url": "https://doi.org/10.1039/d6sc07255k",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "用于钙钛矿光伏的复合分子空穴选择性接触",
+    "abstractZh": "分子空穴选择性接触是高性能倒置钙钛矿太阳能电池的核心，其中超薄分子层结合了高效空穴提取、可调界面性质和最小寄生吸收。随着钙钛矿光伏向更高效率、更大面积制备和更长运行寿命发展，对分子接触的要求日益严格。尽管分子设计可对埋底界面提供显著调控，但单一类型分子可实现的调控范围仍受其化学官能团和组装行为限制。近年来，复合分子接触作为一种互补策略出现，通过提供额外化学相互作用和物理调控模式来扩展界面可调性。在本展望文章中，复合分子接触是指通过将一种主要自组装空穴选择性分子与一种或多种化学上不同的额外组分结合而构建的界面，这些额外组分成为所得接触的一部分。这些组分可包括有机小分子、有机盐、聚合物和无机纳米材料。我们讨论钙钛矿光伏中复合空穴选择性接触的最新进展，并按其所调控的关键界面性质对已报道策略进行分类，包括分子覆盖度和均匀性、能级排列、结构稳定性以及钙钛矿形成。我们进一步讨论这些界面效应背后的推测机制，以及将所得接触的组成和结构与其界面性质和器件性能相关联所面临的挑战。最后，我们强调复合分子接触在实现高效、稳定和大面积钙钛矿光伏方面当前的挑战和未来研究方向。"
+  },
+  {
+    "id": "9b9cb3a9c1a4",
+    "category": "OLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Chemical Science",
+    "issn": "2041-6520",
+    "impactFactor": 7.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Fluorinated NBN diazaboroles: host-dependent fluorescence, room-temperature phosphorescence and electroluminescence",
+    "authors": "Aleksandra J. Wierzba, Prasannamani Govindharaj, Leonardo Evaristo de Sousa, Karolina Kęska, Laure de Thieulloy, Krzysztof Karoń et al.",
+    "abstract": "We report a modular series of fluorine- and donor-functionalized benzo[d][1,3,2]diazaborole (NBN) derivatives that combine near-ultraviolet-to-blue prompt fluorescence with spectrally distinct, lower-energy room-temperature phosphorescence (RTP). The design merges twisted donor substituents with an electronically tunable NBN core to limit conjugation and retain predominantly locally excited character. Solution spectroscopy reveals modest solvatochromism for carbazole derivatives and increased excited-state polarization for phenoxazine and phenothiazine analogues, while cyclic voltammetry shows readily accessible, mostly irreversible oxidation. In rigid Zeonex films, 7a reaches a PLQY of 84.7%, whereas the remaining derivatives show lower efficiencies that do not correlate monotonically with ΔE ST. In the OLED host DPEPO, the dyes retain spectrally distinct delayed emission, although PLQYs decrease to ≤33.5%. Millisecond delayed components are observed throughout the series; 8b also displays a 4.8 µs delayed component in DPEPO. The time-resolved and oxygen-sensitivity measurements support a triplet contribution to the delayed emission, while the overall emission efficiency depends strongly on molecular structure and host environment. EPR measurements reveal organic paramagnetic species, with radical-cation-like species representing a possible assignment; their identity, concentration and spin distribution remain unresolved. DPEPO-based OLEDs emit at 385-458 nm, achieving EQEmax = 2.25% and L max = 9055 cd m-2.",
+    "tags": [
+      "OLED"
+    ],
+    "doi": "10.1039/d6sc06593g",
+    "url": "https://doi.org/10.1039/d6sc06593g",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "氟化 NBN 二氮杂硼杂环：宿主依赖的荧光、室温磷光与电致发光",
+    "abstractZh": "我们报道了一系列模块化的氟和给体官能化苯并[d][1,3,2]二氮杂硼杂环戊二烯（NBN）衍生物，它们兼具近紫外至蓝色瞬态荧光与光谱可区分、能量较低的室温磷光（RTP）。该设计将扭曲给体取代基与电子可调 NBN 核心相结合，以限制共轭并保留以局域激发为主的特征。溶液光谱显示，咔唑衍生物具有适度的溶剂化显色效应，而吩噁嗪和吩噻嗪类似物表现出增强的激发态极化；循环伏安法显示其氧化过程易于发生且大多不可逆。在刚性 Zeonex 薄膜中，7a 的 PLQY 达到 84.7%，而其余衍生物效率较低，且与 ΔE_ST 不呈单调相关。在 OLED 主体 DPEPO 中，这些染料仍保持光谱可区分的延迟发射，尽管 PLQY 降至 ≤33.5%。整个系列均观察到毫秒级延迟组分；8b 在 DPEPO 中还显示出 4.8 µs 的延迟组分。时间分辨和氧敏测量支持三重态对延迟发射的贡献，而整体发射效率强烈依赖于分子结构和主体环境。EPR 测量揭示了有机顺磁物种，类自由基阳离子物种是一种可能的归属；其身份、浓度和自旋分布仍未确定。基于 DPEPO 的 OLED 在 385–458 nm 发射，实现 EQEmax = 2.25% 和 L max = 9055 cd m−2。"
+  },
+  {
+    "id": "8777af145806",
+    "category": "OLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Chemical Science",
+    "issn": "2041-6520",
+    "impactFactor": 7.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "An intramolecular conjugation-breaking linker for high-performance narrowband emitters with sterically hindered architectures and superimposed absorption characteristics",
+    "authors": "Zhihai Yang, Hongwei Xie, Zhizhi Li, Zijian Chen, Kunkun Liu, Junji Kido et al.",
+    "abstract": "Multi-resonance thermally activated delayed fluorescence (MR-TADF) emitters face the challenges of aggregation-caused quenching and spectral broadening due to their planar molecular frameworks. Herein, we report a functional bipolar steric-hindrance unit, POZ (2,8-di-tert-butyl-5H-dibenophosphaphenazine-10-oxide), to address the above issues. By integrating POZ with a 1,3,5-triphenyltriazine (TRZ) acceptor or DtBuCzBN (BN) MR core, five emitters are developed, including one D-A type TADF molecule (Ph-POZ-TRZ) and four MR-TADF molecules (Ph-POZ-BN, BN-POZ-Ph, BN-POZ-TRZ, and BN-POZ-BN). The sp3-hybridized phosphorus center in POZ induces pronounced molecular twisting and a folded geometry, significantly increasing the intermolecular distance and suppressing aggregation. The resulting BN-based emitters exhibit exceptional spectral stability with emission broadening of less than 3 nm upon increasing the doping concentration from 1 to 30 wt%. Notably, BN-POZ-BN exhibits a superimposed dual absorption feature that facilitates an efficient Förster resonance energy transfer distance of 8.93 nm, enabling a high device EQEmax of 28.9% and small efficiency roll-off (23.4% at 1000 cd m-2). This work demonstrates POZ as a versatile building block for high-performance MR-TADF materials, with aggregation suppression and tailored energy transfer properties.",
+    "tags": [
+      "TADF"
+    ],
+    "doi": "10.1039/d6sc07387e",
+    "url": "https://doi.org/10.1039/d6sc07387e",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "一种用于具有位阻结构和叠加吸收特性的高性能窄带发射体的分子内共轭中断连接基",
+    "abstractZh": "多共振热活化延迟荧光（MR-TADF）发射体因其平面分子骨架而面临聚集诱导猝灭和光谱展宽的挑战。本文报道了一种功能性双极性位阻单元POZ（2,8-二叔丁基-5H-二苯并磷杂吩嗪-10-氧化物），以解决上述问题。通过将POZ与1,3,5-三苯基三嗪（TRZ）受体或DtBuCzBN（BN）MR核心整合，开发了五种发射体，包括一个D-A型TADF分子（Ph-POZ-TRZ）和四个MR-TADF分子（Ph-POZ-BN、BN-POZ-Ph、BN-POZ-TRZ和BN-POZ-BN）。POZ中的sp3杂化磷中心诱导显著的分子扭转和折叠几何构型，显著增加分子间距离并抑制聚集。所得BN基发射体表现出优异的光谱稳定性，当掺杂浓度从1 wt%增加到30 wt%时，发射展宽小于3 nm。值得注意的是，BN-POZ-BN表现出叠加的双吸收特征，有利于实现8.93 nm的高效Förster共振能量转移距离，使器件获得28.9%的高EQEmax和较小的效率滚降（1000 cd m-2下为23.4%）。该工作证明POZ可作为高性能MR-TADF材料的多功能构建单元，具有抑制聚集和可调控能量转移特性。"
   },
   {
     "id": "9c9faacf3919",
@@ -574,6 +810,57 @@
     "abstractZh": "借助“结构-性质-器件性能”关系的研究方法，我们讨论了单层OLED的演进，这类器件是新一代简化器件。"
   },
   {
+    "id": "f2fc5f440e98",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "RSC Advances",
+    "issn": "2046-2069",
+    "impactFactor": 7.1,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Balancing light harvesting and carrier extraction in 3D/2D perovskite solar cells",
+    "authors": "Haider G. Abdulzahraa, Basem Abu Zneid, Anjan Kumar, K. Gopalakrishna, Satish Choudhury, Ramneek Sidhu et al.",
+    "abstract": "Carbon-based perovskite solar cells are promising for commercial applications because of their low cost and operational stability. However, the interfacial defects and mismatched energy levels at the perovskite/carbon junction severely limit device performance. Herein, we numerically constructed a two-dimensional Ruddlesden-Popper perovskite layer atop a methylammonium lead iodide surface to form a mixed-dimensional perovskite solar cell. Cells with mixed-dimensional absorbers effectively influence photogenerated carrier collection and optimize the energy level alignment at the perovskite/carbon interface, resulting in enhancements in all photovoltaic parameters. The Ruddlesden-Popper perovskite improves device performance through enhanced photocurrent collection, accompanied by additional visible-light absorption and altered rear-interface energetics. Using a one-dimensional solar cell capacitance simulator, we achieved an organized energy level alignment, low energy barriers, and effective carrier transport, enabling carbon-based perovskite solar cells to achieve an efficiency of 23.75% with an interface defect density of 1011 cm-2 at both heterointerfaces. This dimensionality-engineering approach provides a promising way for further performance enhancements in scalable and high-efficiency perovskite devices.",
+    "tags": [
+      "Perovskite Solar",
+      "Stability"
+    ],
+    "doi": "10.1039/d6ra09961k",
+    "url": "https://doi.org/10.1039/d6ra09961k",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "平衡3D/2D钙钛矿太阳能电池中的光捕获与载流子提取",
+    "abstractZh": "碳基钙钛矿太阳能电池因其低成本和运行稳定性而在商业化应用中极具前景。然而，钙钛矿/碳界面处的界面缺陷和能级失配严重限制了器件性能。本文中，我们在甲基铵碘化铅表面数值构建了二维Ruddlesden-Popper钙钛矿层，以形成混合维度钙钛矿太阳能电池。采用混合维度吸收层的电池可有效影响光生载流子收集，并优化钙钛矿/碳界面的能级排列，从而使所有光伏参数均得到提升。Ruddlesden-Popper钙钛矿通过增强光电流收集来改善器件性能，同时伴随额外的可见光吸收和背界面能级结构的改变。利用一维太阳能电池电容模拟器，我们实现了有序的能级排列、低能垒和有效载流子传输，使碳基钙钛矿太阳能电池在两种异质界面处界面缺陷密度均为10^11 cm^-2时实现23.75%的效率。这种维度工程方法为进一步提升可规模化高效钙钛矿器件的性能提供了有前景的途径。"
+  },
+  {
+    "id": "9385537517a5",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-11T01:24:57+08:00",
+    "journal": "Nanoscale",
+    "issn": "2040-3364",
+    "impactFactor": 6.7,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Visualizing the interplay between etching and sulfidization of Cu 2 O nanocubes via in situ X-ray ptychography and X-ray absorption spectroscopy",
+    "authors": "Sarah-Alexandra Hussak, Sina Röper, Martin Seyrich, Felix Wittwer, Stefanie Haugg, Lars Klemeyer et al.",
+    "abstract": "From solar cells to hydrogen evolution catalysts, metal sulfides are at the heart of the clean energy transition, yet translating the simplicity of liquid-phase synthesis into nanostructures with controlled morphology, composition, and crystallinity remains far from trivial. Copper sulfide (CuS) nanostructures are a prime example, where hollow morphologies are particularly desirable, but their underlying formation involves a complex interplay of concurrent processes. Here, we employ a multimodal in situ X-ray approach to investigate the transformation of Cu2O nanocubes into CuS in the liquid phase. In situ X-ray ptychography and diffraction resolve the morphological and structural transformations during sulfidization, revealing the formation of hollow CuS structures. Complementary HERFD-XANES shows that at room temperature the transformation proceeds via etching accompanied by the formation of Cu2S, whereas at elevated temperatures sulfidization dominates. These findings uncover the temperature-dependent competition between dissolution and sulfidization and provide mechanistic insight into hollow CuS nanostructure formation. While such hollow morphologies are often attributed to the Kirkendall effect, our findings reveal a more complex mechanism involving the interplay of etching and sulfidization during the transformation process. More broadly, this work demonstrates the power of X-ray techniques to probe diffusion-driven chemical transformations in solution at the nanoscale.",
+    "tags": [],
+    "doi": "10.1039/d6nr03844a",
+    "url": "https://doi.org/10.1039/d6nr03844a",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "通过原位X射线叠层成像与X射线吸收谱可视化Cu2O纳米立方体刻蚀与硫化之间的相互作用",
+    "abstractZh": "从太阳能电池到析氢催化剂，金属硫化物处于清洁能源转型的核心，然而将液相合成的简便性转化为具有可控形貌、组成和结晶度的纳米结构仍远非易事。CuS纳米结构是一个典型例子，其中中空形貌尤为理想，但其形成过程涉及多个同时发生过程的复杂相互作用。本文采用多模态原位X射线方法研究液相中Cu2O纳米立方体向CuS的转化。原位X射线叠层成像和衍射解析了硫化过程中的形貌与结构转变，揭示了中空CuS结构的形成。互补的HERFD-XANES表明，室温下该转化通过刻蚀进行，并伴随Cu2S的形成，而在升高温度下硫化占主导。这些发现揭示了溶解与硫化之间随温度变化的竞争关系，并为中空CuS纳米结构的形成提供了机理认识。尽管此类中空形貌常被归因于柯肯达尔效应，我们的结果揭示了一个更复杂的机制，涉及转化过程中刻蚀与硫化的相互作用。更广泛地说，这项工作展示了X射线技术在纳米尺度探测溶液中扩散驱动化学转化的能力。"
+  },
+  {
     "id": "b2355456f2f0",
     "category": "OLED",
     "date": "2027-01-01",
@@ -702,6 +989,56 @@
     "abstractZh": "组分梯度 DIP:PTCDI-C3 薄膜表现出多个共结晶相，这些相具有不同的分子取向、形貌和光学性质，其中包括延迟共结晶形成具有强电荷转移吸收的相。"
   },
   {
+    "id": "11d0d645bd2e",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "RSC Applied Interfaces",
+    "issn": "2755-3701",
+    "impactFactor": 4.7,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Substituent-engineered azoquinoline additives for efficient PM6:Y6 ternary organic solar cells",
+    "authors": "Beata J. Derkowska-Zielinska, Kei Takahashi, Seyedeh Arasteh Jahani, A. Exlonk Gil, Anna Kaczmarek‐Kędziera, Robert Szczęsny et al.",
+    "abstract": "The photovoltaic performance of inverted ternary organic solar cells (OSCs) based on PM6:Y6 active layers containing azoquinoline derivatives as additives is demonstrated for the first time.",
+    "tags": [
+      "OPV"
+    ],
+    "doi": "10.1039/d6lf00192k",
+    "url": "https://doi.org/10.1039/d6lf00192k",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "取代基工程化偶氮喹啉添加剂用于高效PM6:Y6三元有机太阳能电池",
+    "abstractZh": "首次展示了以偶氮喹啉衍生物作为添加剂、基于PM6:Y6活性层的倒置三元有机太阳能电池（OSCs）的光伏性能。"
+  },
+  {
+    "id": "39b163da1213",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Chemical Communications",
+    "issn": "1359-7345",
+    "impactFactor": 4.1,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "B ← N-embedded molecules for cathode interlayers: a comparative study on two isomers",
+    "authors": "Weibin Chen, Zhengxi Ning, 蔡木易, Yan Lu, Jianhua Huang",
+    "abstract": "A comparative study is performed on two B ← N-embedded isomers by applying them as cathode interlayers (CILs). In contrast to the nonpolar isomer p-2BN, the polar m-2BN with strong dipole moments induces well-defined interface dipoles, leading to significantly enhanced device efficiencies (13.71% vs. 16.27%).",
+    "tags": [],
+    "doi": "10.1039/d6cc06074a",
+    "url": "https://doi.org/10.1039/d6cc06074a",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "用于阴极界面层的B←N嵌入分子：两种异构体的比较研究",
+    "abstractZh": "本工作将两种B←N嵌入的异构体用作阴极界面层（CILs），并对其进行了比较研究。与非极性异构体p-2BN相比，具有强偶极矩的极性m-2BN可诱导形成明确的界面偶极，从而显著提升器件效率（13.71% vs. 16.27%）。"
+  },
+  {
     "id": "789ac2112e5e",
     "category": "OLED",
     "date": "2027-01-01",
@@ -724,6 +1061,56 @@
     ],
     "titleZh": "分子取代调控芘基有机场效应晶体管中的薄膜连通性与电荷传输",
     "abstractZh": "分子取代同时改变有机半导体的本征能级特性和固态组织，但这些效应并不必然导致相同的晶体管性能趋势。本文在统一的顶栅/底接触有机场效应晶体管架构中比较了四种芘衍生物（Py-1–Py-4），以厘清分子能级特性、薄膜连通性和器件电阻如何共同影响空穴传输。密度泛函理论表明，Py-3具有最低的绝热电离势（6.447 eV），而Py-2具有最低的内部空穴重组能（0.178 eV），说明分子弛豫能排序并不能预测迁移率排序。X射线衍射和电子/原子力显微镜显示，结构组织依赖于取代基，包括Py-3中互连的纤维状畴以及Py-4中的非均匀聚集。Py-3表现出最高的平均场效应迁移率（7.84 ± 0.48）× 10⁻¹ cm² V⁻¹ s⁻¹、开关比（8.00 ± 0.65）× 10⁴、亚阈值摆幅1.7 ± 0.1 V dec⁻¹以及阈值电压回滞1.2 ± 0.1 V（n = 3）。沟道长度依赖分析进一步表明Py-3具有最低的接触电阻和薄层电阻，而每种衍生物三个器件的测量结果支持性能排序的可重复性。结果表明，有效的长程传输取决于连通的薄膜形貌、器件界面以及有利的分子能级特性。"
+  },
+  {
+    "id": "a9b566b12cf1",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Physical Chemistry Chemical Physics",
+    "issn": "1463-9076",
+    "impactFactor": 3.3,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Modulation of excited-state charge transfer and recombination in an A–π–D–π–A type organic molecule by π-bridge extension",
+    "authors": "Lingyu Zhang, Xiaoying Niu, Yue Zhao, Xinyu Mu, Kun Gao",
+    "abstract": "π-Bridge extension represents a structurally concise strategy for modulating excited-state properties in A-π-D-π-A type organic molecules. Here, by employing a tight-binding model combined with nonadiabatic quantum dynamics and electron population rate equations, we introduce the number of π-bridge units (m) as a structural parameter to investigate the effects of π-bridge extension on excited-state properties. Under a set of representative parameter values, increasing m from 0 to 2 progressively reduces electron-hole overlap, thus promoting charge transfer and maximizing the spontaneous charge separation efficiency. Further extension (m > 2) induces spontaneous symmetry breaking, localizing the transferred electron charges on one terminal-group and suppressing charge transfer. Recombination dynamics reveal that an optimal value of m = 2 also exists, which synergistically optimizes the competition between radiative and nonradiative recombinations by tuning vibrational wavefunction overlap integral and Franck-Condon weighted density of states. Furthermore, we examine the influences of molecular electron-phonon (e-p) coupling and electronic coupling on this optimal m value and clarify that it decreases with increasing e-p coupling strength or decreasing electronic coupling strength. These findings establish a theoretical foundation for achieving efficient charge separation and low nonradiative recombination energy loss in organic solar cells through rational π-bridge design in A-π-D-π-A type organic molecules.",
+    "tags": [
+      "OPV"
+    ],
+    "doi": "10.1039/d6cp04067e",
+    "url": "https://doi.org/10.1039/d6cp04067e",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "通过π桥延伸调控A–π–D–π–A型有机分子的激发态电荷转移与复合",
+    "abstractZh": "π桥延伸是一种结构简洁的调控A-π-D-π-A型有机分子激发态性质的策略。本文采用紧束缚模型，结合非绝热量子动力学与电子布居速率方程，引入π桥单元数（m）作为结构参数，研究π桥延伸对激发态性质的影响。在一组代表性参数取值下，将m从0增至2会逐步降低电子-空穴重叠，从而促进电荷转移并使自发电荷分离效率最大化。进一步延伸（m > 2）会诱导自发对称破缺，使转移的电子电荷局域在一个端基上并抑制电荷转移。复合动力学表明，同样存在最佳值m = 2，其通过调节振动波函数重叠积分和Franck-Condon加权态密度，协同优化辐射复合与非辐射复合之间的竞争。此外，我们考察了分子电子-声子（e-p）耦合与电子耦合对该最佳m值的影响，并阐明其随e-p耦合强度增大或电子耦合强度减小而降低。这些发现为通过在A-π-D-π-A型有机分子中进行合理的π桥设计，在有机太阳能电池中实现高效电荷分离和低非辐射复合能量损失奠定了理论基础。"
+  },
+  {
+    "id": "7689347e9cc7",
+    "category": "OLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "Dalton Transactions",
+    "issn": "1477-9226",
+    "impactFactor": 3.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "A Modular Terephthalonitrile-Based Donor-Acceptor Ligand Platform for Tuning the Photophysical Properties of Rhenium(I) Carbonyl Complexes",
+    "authors": "Sidharth Thulaseedharan Nair Sailaja, Benedikt Weihrauch, Alexander Huber, Lea Höfmann, Sandra Merin Sebastian, Christoph Wölper et al.",
+    "abstract": "We report a new donor-acceptor ligand based on a terephthalonitrile platform incorporating a fused pyrazine- or dithiine-annulated donor scaffold (L-N2 and L-S2), together with their corresponding fac-[Re(Br)(CO)3(N^N)] complexes (Re-N2 and...",
+    "tags": [],
+    "doi": "10.1039/d6dt02508k",
+    "url": "https://doi.org/10.1039/d6dt02508k",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "用于调控铼(I)羰基配合物光物理性质的模块化对苯二甲腈基供体-受体配体平台",
+    "abstractZh": "我们报道了一种基于对苯二甲腈平台的新型供体-受体配体，其引入了稠合的吡嗪或二噻英环化供体骨架（L-N2 和 L-S2），以及相应的 fac-[Re(Br)(CO)3(N^N)] 配合物（Re-N2 和……"
   },
   {
     "id": "be775b204908",
@@ -772,6 +1159,30 @@
     ],
     "titleZh": "非稠合对氮杂醌二甲烷分子的结构工程：实现可调近红外光电性能",
     "abstractZh": "本文采用无金属合成路线，设计并合成了一系列基于非稠合对氮杂醌二甲烷（p-AQM）的分子，实现了从可见光区到近红外区的可调光吸收。"
+  },
+  {
+    "id": "b60e04003f49",
+    "category": "OLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "New Journal of Chemistry",
+    "issn": "0398-9836",
+    "impactFactor": 2.6,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Bridge–acceptor cooperativity controls quantum efficiency in phenoxazine D–B–A emitters – revealed by a DFT/TD-DFT study",
+    "authors": "Xiaoyun Yuan, Xingman Liu, Ying‐Chen Duan, Jun Zhang, Weilong Che, Zhong-Min Su",
+    "abstract": "In six PXZ-based D–B–A systems, B 2 N–DOBNA yields the relatively higher PLQY via balanced charge separation, while B 2 N–BTD suppresses the radiative rate due to exciton confinement. This suggests a “bridge–acceptor functional pairing” strategy.",
+    "tags": [],
+    "doi": "10.1039/d6nj04217a",
+    "url": "https://doi.org/10.1039/d6nj04217a",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "桥–受体协同作用调控吩噁嗪 D–B–A 发光体的量子效率——DFT/TD-DFT 研究揭示",
+    "abstractZh": "在六个基于 PXZ 的 D–B–A 体系中，B 2 N–DOBNA 通过平衡的电荷分离实现相对更高的 PLQY，而 B 2 N–BTD 由于激子限域效应抑制了辐射速率。这表明了一种“桥–受体功能配对”策略。"
   },
   {
     "id": "5f24b79dffd3",
@@ -871,6 +1282,34 @@
       "openalex_domain"
     ],
     "titleZh": "均匀应变稳定的纯相FAPbI3钙钛矿光伏器件"
+  },
+  {
+    "id": "b8d42417c0db",
+    "category": "太阳能电池",
+    "date": "2026-12-12",
+    "fetchedAt": "2026-12-13T17:22:25+08:00",
+    "journal": "ACS Energy Letters",
+    "issn": "2380-8195",
+    "impactFactor": 19.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Time-Domain Control of Nucleation and Crystal Growth for Perovskite Photovoltaics",
+    "authors": "Xin Zhao, Tengfei Pan, Mengnan ZUO, Zhipeng Lü, Shijing Qian, Biyun Ren et al.",
+    "abstract": "Abstract Controlling nucleation and crystal growth is central to perovskite film formation, but the two stages remain difficult to regulate separately during solvent removal. Here, we develop a vacuum-assisted time-domain non-equilibrium crystallization (TDC) strategy that programs solvent extraction through a pressure−time profile. Rapid initial extraction induces burst nucleation under high supersaturation, followed by moderated extraction to enable controlled crystal growth. This asymmetric crystallization pathway improves film quality and extends the average photoluminescence lifetime to 8.05 μs. The resulting inverted perovskite solar cells achieve a champion PCE of 26.87%, with uniform film deposition over 5 × 5 cm2 substrates and a 23.48% efficient for mini-module (12.6 cm2 active area). The devices retain 91.6% of their initial efficiency after 1000 h of continuous one-sun MPP tracking. This work establishes pressure-time programming of solvent extraction as a scalable strategy for high performance and durable perovskite photovoltaics.",
+    "tags": [
+      "Perovskite Solar",
+      "Stability"
+    ],
+    "doi": "10.1021/acsenergylett.6c02980",
+    "url": "https://doi.org/10.1021/acsenergylett.6c02980",
+    "sources": [
+      "crossref",
+      "openalex_domain"
+    ],
+    "titleZh": "钙钛矿光伏中成核与晶体生长的时域调控",
+    "abstractZh": "摘要：控制成核与晶体生长是钙钛矿薄膜形成的核心，但在溶剂去除过程中，这两个阶段仍难以分别调控。本文提出一种真空辅助时域非平衡结晶（TDC）策略，通过压力-时间程序来调控溶剂萃取过程。快速的初始萃取在高过饱和度下诱导爆发式成核，随后采用缓和萃取以实现可控的晶体生长。这种非对称结晶路径改善了薄膜质量，并将平均光致发光寿命延长至8.05 μs。所制备的反式钙钛矿太阳能电池获得26.87%的最高PCE，在5 × 5 cm2衬底上实现均匀薄膜沉积，迷你组件（有效面积12.6 cm2）效率达23.48%。器件在连续一个太阳等效光强MPP跟踪1000 h后仍保持初始效率的91.6%。本工作确立了溶剂萃取的压力-时间程序化调控作为一种可规模化策略，用于实现高性能且耐久的钙钛矿光伏。"
   },
   {
     "id": "c9b3b9efb068",
@@ -1261,30 +1700,6 @@
     ],
     "titleZh": "茉莉花介导绿色合成Nd-TiO2纳米催化剂及其在抗真菌和光催化活性中的高效应用",
     "abstractZh": "采用茉莉花提取物，通过绿色水热法实验合成了Nd掺杂TiO2纳米颗粒，并在100–500 °C下退火处理。通过XRD、Raman、FE-SEM、EDX、TEM、HR-TEM、SAED、XPS、UV-Vis和PL分析证实了Nd掺入锐钛矿TiO2中。提高退火温度可改善结晶性、降低微应变，并产生更高浓度的氧空位，这些因素共同促进了带隙变窄、光捕获增强和更高效的电荷分离，从而提升了光催化性能。在500 °C时观察到最佳性能（降解率98%，k = 0.05412 min⁻¹）。自由基捕获实验表明，羟基自由基（•OH）是最主要的自由基，且矿化程度显著，达96.6%。Nd掺杂TiO2纳米颗粒对黑曲霉表现出强抗真菌活性，且呈退火温度依赖性；由于结晶性改善和ROS介导的真菌细胞破坏，在500 °C时抑菌圈最大达到14.45 mm。本研究提出了明确的结构–缺陷–活性关系，表明通过退火调控晶格可提高电荷分离和光催化效率，使Nd-TiO2成为废水处理中具有吸引力的材料。"
-  },
-  {
-    "id": "9385537517a5",
-    "category": "太阳能电池",
-    "date": "2026-12-09",
-    "fetchedAt": "2026-12-11T01:24:57+08:00",
-    "journal": "Nanoscale",
-    "issn": "2040-3364",
-    "impactFactor": 6.7,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [],
-    "title": "Visualizing the interplay between etching and sulfidization of Cu 2 O nanocubes via in situ X-ray ptychography and X-ray absorption spectroscopy",
-    "authors": "Sarah-Alexandra Hussak, Sina Röper, Martin Seyrich, Felix Wittwer, Stefanie Haugg, Lars Klemeyer et al.",
-    "abstract": "From solar cells to hydrogen evolution catalysts, metal sulfides are at the heart of the clean energy transition, yet translating the simplicity of liquid-phase synthesis into nanostructures with controlled morphology, composition, and crystallinity remains far from trivial. Copper sulfide (CuS) nanostructures are a prime example, where hollow morphologies are particularly desirable, but their underlying formation involves a complex interplay of concurrent processes. Here, we employ a multimodal in situ X-ray approach to investigate the transformation of Cu2O nanocubes into CuS in the liquid phase. In situ X-ray ptychography and diffraction resolve the morphological and structural transformations during sulfidization, revealing the formation of hollow CuS structures. Complementary HERFD-XANES shows that at room temperature the transformation proceeds via etching accompanied by the formation of Cu2S, whereas at elevated temperatures sulfidization dominates. These findings uncover the temperature-dependent competition between dissolution and sulfidization and provide mechanistic insight into hollow CuS nanostructure formation. While such hollow morphologies are often attributed to the Kirkendall effect, our findings reveal a more complex mechanism involving the interplay of etching and sulfidization during the transformation process. More broadly, this work demonstrates the power of X-ray techniques to probe diffusion-driven chemical transformations in solution at the nanoscale.",
-    "tags": [],
-    "doi": "10.1039/d6nr03844a",
-    "url": "https://doi.org/10.1039/d6nr03844a",
-    "sources": [
-      "openalex_domain"
-    ],
-    "titleZh": "通过原位X射线叠层成像与X射线吸收谱可视化Cu2O纳米立方体刻蚀与硫化之间的相互作用",
-    "abstractZh": "从太阳能电池到析氢催化剂，金属硫化物处于清洁能源转型的核心，然而将液相合成的简便性转化为具有可控形貌、组成和结晶度的纳米结构仍远非易事。CuS纳米结构是一个典型例子，其中中空形貌尤为理想，但其形成过程涉及多个同时发生过程的复杂相互作用。本文采用多模态原位X射线方法研究液相中Cu2O纳米立方体向CuS的转化。原位X射线叠层成像和衍射解析了硫化过程中的形貌与结构转变，揭示了中空CuS结构的形成。互补的HERFD-XANES表明，室温下该转化通过刻蚀进行，并伴随Cu2S的形成，而在升高温度下硫化占主导。这些发现揭示了溶解与硫化之间随温度变化的竞争关系，并为中空CuS纳米结构的形成提供了机理认识。尽管此类中空形貌常被归因于柯肯达尔效应，我们的结果揭示了一个更复杂的机制，涉及转化过程中刻蚀与硫化的相互作用。更广泛地说，这项工作展示了X射线技术在纳米尺度探测溶液中扩散驱动化学转化的能力。"
   },
   {
     "id": "06b8d5ab50c3",
@@ -11308,67 +11723,5 @@
     ],
     "titleZh": "压缩载荷下开孔铜泡沫的结构-性能关系：基于微CT的有限元研究",
     "abstractZh": "开孔铜泡沫在能量吸收方面具有前景，但孔密度（PPI）对其压缩变形和能量吸收的系统性影响尚未得到充分探究。本工作建立了20、40和60 PPI泡沫的真实CT重建有限元模型，并采用Ludwik硬化律描述退火铜基体。通过尺寸收敛和动能-内能比检查对准静态压缩模拟进行了验证。结果表明，屈服强度随PPI单调增加。20 PPI泡沫通过支柱的局部弯曲发生变形，形成坍塌带和较低的平台应力。40 PPI泡沫具有最高的能量吸收效率（0.349）和最大的致密化应变（0.577），适用于需要在近似恒定应力下发生大变形的应用。60 PPI泡沫在致密化应变处（2.181 MJ/m³）和ε = 0.7处（3.760 MJ/m³）均实现最高的能量吸收。这些发现量化了PPI如何控制开孔铜泡沫的压缩行为，并为在能量吸收应用中选择最佳孔密度提供了指导。"
-  },
-  {
-    "id": "ce83b0dbbb3e",
-    "category": "太阳能电池",
-    "date": "2026-06-15",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Nature",
-    "issn": "0028-0836",
-    "impactFactor": 50.5,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "ustc",
-        "name": "中国科学技术大学（樊逢佳）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Nanocrystal-tailored recombination for all-perovskite tandem solar modules",
-    "authors": "Ke Xiao, Hongfei Sun, Xinke Kong, Han Gao, Jing Lou, Xingze Chen et al.",
-    "abstract": "",
-    "tags": [
-      "Tandem"
-    ],
-    "doi": "10.1038/s41586-026-10768-1",
-    "url": "https://doi.org/10.1038/s41586-026-10768-1",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "纳米晶调控复合用于全钙钛矿叠层太阳能组件"
-  },
-  {
-    "id": "759efcdeddc9",
-    "category": "其他前沿",
-    "date": "2026-06-15",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Journal of Physics and Chemistry of Solids",
-    "issn": "0022-3697",
-    "impactFactor": 6.2,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "bjtu",
-        "name": "北京交通大学（唐爱伟/滕枫）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "A hierarchical core-shell Co0.85Se@Co(OH)2 heterostructure for high-performance supercapacitors",
-    "authors": "Hao Wang, Songyan Zhao, Wanping Su, Zhigang Liu, Feng Teng, Peng Hu et al.",
-    "abstract": "",
-    "tags": [],
-    "doi": "10.1016/j.jpcs.2026.113942",
-    "url": "https://doi.org/10.1016/j.jpcs.2026.113942",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "用于高性能超级电容器的分级核壳结构 Co0.85Se@Co(OH)2 异质结构"
   }
 ]
