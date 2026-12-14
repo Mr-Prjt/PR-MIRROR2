@@ -1,5 +1,99 @@
 [
   {
+    "id": "b5fcce305d5d",
+    "category": "其他前沿",
+    "date": "2026-06-16",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of the American Chemical Society",
+    "issn": "0002-7863",
+    "impactFactor": 14.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "uchicago",
+        "name": "芝加哥大学（Talapin）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Atomic Alignment in PbS Nanocrystal Superlattices with Compact Inorganic Ligands via Reversible Oriented Attachment of Nanocrystals",
+    "authors": "Ahhyun Jeong, Aditya Narayan Singh, Josh Portner, Xiaoben Zhang, Saghar Rezaie, Justin C. Ondry et al.",
+    "abstract": "Nanocrystals (NCs) serve as versatile building blocks for the creation of functional materials with NC self-assembly offering opportunities to enable novel material properties. Here, we demonstrate that PbS NCs functionalized with strongly negatively charged metal chalcogenide complex (MCC) ligands, such as Sn2S64- and AsS43-, can self-assemble into all-inorganic superlattices with both long-range superlattice translational and atomic-lattice orientational order. Structural characterizations reveal that the NCs adopt an unexpected edge-to-edge alignment, and numerical simulation clarifies that orientational order is thermodynamically stabilized by many-body ion correlations originating from the dense electrolyte. Furthermore, we show that the superlattices of Sn2S64--functionalized PbS NCs can be fully disassembled back into the colloidal state, which is highly unusual for orientationally attached superlattices with atomic-lattice alignment. The reversible oriented attachment of NCs, enabling their dynamic assembly and disassembly into effectively single-crystalline superstructures, offers a pathway toward designing reconfigurable materials with adaptive and controllable electronic and optoelectronic properties.",
+    "tags": [],
+    "doi": "10.1021/jacs.6c00744",
+    "url": "https://doi.org/10.1021/jacs.6c00744",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "紧凑无机配体修饰的PbS纳米晶超晶格中通过纳米晶可逆取向附着实现的原子取向排列",
+    "abstractZh": "纳米晶（NCs）是构建功能材料的多功能构筑单元，其自组装为获得新颖材料特性提供了机会。本文证明，经强负电荷金属硫族化合物配合物（MCC）配体（如 Sn2S6^4− 和 AsS4^3−）功能化的 PbS NCs 可自组装形成同时具有长程超晶格平动有序和原子晶格取向有序的全无机超晶格。结构表征表明，NCs 呈现出意想不到的边对边排列，数值模拟阐明该取向有序由致密电解质产生的多体离子关联在热力学上稳定。此外，我们表明 Sn2S6^4− 功能化 PbS NCs 的超晶格可完全解组装回到胶体状态，这对于具有原子晶格取向排列的取向附着超晶格而言非常罕见。NCs 的可逆取向附着使其能够动态组装和解组装为有效单晶超结构，为设计具有自适应且可控电子与光电特性的可重构材料提供了途径。"
+  },
+  {
+    "id": "ac1cb516dd99",
+    "category": "OLED",
+    "date": "2026-06-16",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Organic Electronics",
+    "issn": "1566-1199",
+    "impactFactor": 3.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "gxu",
+        "name": "广西大学（张恒）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Quantum dot/organic hybrid tandem white LEDs with external quantum efficiency surpassing 20%",
+    "authors": "Yufeng Mai, Yue Wang, Cuixia Yuan, Qiang Su, Heng Zhang",
+    "abstract": "",
+    "tags": [
+      "Tandem"
+    ],
+    "doi": "10.1016/j.orgel.2026.107458",
+    "url": "https://doi.org/10.1016/j.orgel.2026.107458",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "外量子效率超过20%的量子点/有机混合叠层白光LED"
+  },
+  {
+    "id": "1a0c0cae7f98",
+    "category": "其他前沿",
+    "date": "2026-06-16",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Materials Research and Technology",
+    "issn": "2238-7854",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "fzu",
+        "name": "福州大学（李福山）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Structure-property relationship of open-cell Cu foams under compression: A micro-CT-based finite element study",
+    "authors": "Yuan Luo, Songyang Ren, Haijun Wu, Jingmei Tao, Qi Zhao, Yichun Liu et al.",
+    "abstract": "Open-cell copper foams are promising for energy absorption, yet the systematic influence of pore density (PPI) on their compressive deformation and energy absorption has not been fully explored. In this work, realistic CT-reconstructed finite element models of 20, 40 and 60 PPI foams were developed, and the annealed copper matrix was described by the Ludwik hardening law. Quasi-static compression simulations were validated through size convergence and kinetic-to-internal energy ratio checks. The results show that yield strength increases monotonically with PPI. The 20 PPI foam deforms via localized bending of struts, forming a collapse band and a lower plateau stress. The 40 PPI foam exhibits the highest energy absorption efficiency (0.349) and the largest densification strain (0.577), making it suitable for applications requiring large deformation at nearly constant stress. The 60 PPI foam achieves the highest energy absorption both at the densification strain (2.181 MJ/m 3 ) and at ε = 0.7 (3.760 MJ/m 3 ). These findings quantify how PPI governs the compressive behavior of open-cell copper foams and provide guidance for selecting optimal pore densities in energy-absorbing applications.",
+    "tags": [],
+    "doi": "10.1016/j.jmrt.2026.06.131",
+    "url": "https://doi.org/10.1016/j.jmrt.2026.06.131",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "压缩载荷下开孔铜泡沫的结构-性能关系：基于微CT的有限元研究",
+    "abstractZh": "开孔铜泡沫在能量吸收方面具有前景，但孔密度（PPI）对其压缩变形和能量吸收的系统性影响尚未得到充分探究。本工作建立了20、40和60 PPI泡沫的真实CT重建有限元模型，并采用Ludwik硬化律描述退火铜基体。通过尺寸收敛和动能-内能比检查对准静态压缩模拟进行了验证。结果表明，屈服强度随PPI单调增加。20 PPI泡沫通过支柱的局部弯曲发生变形，形成坍塌带和较低的平台应力。40 PPI泡沫具有最高的能量吸收效率（0.349）和最大的致密化应变（0.577），适用于需要在近似恒定应力下发生大变形的应用。60 PPI泡沫在致密化应变处（2.181 MJ/m³）和ε = 0.7处（3.760 MJ/m³）均实现最高的能量吸收。这些发现量化了PPI如何控制开孔铜泡沫的压缩行为，并为在能量吸收应用中选择最佳孔密度提供了指导。"
+  },
+  {
     "id": "ce83b0dbbb3e",
     "category": "太阳能电池",
     "date": "2026-06-15",

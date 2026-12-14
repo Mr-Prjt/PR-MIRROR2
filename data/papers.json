@@ -1284,6 +1284,34 @@
     "titleZh": "均匀应变稳定的纯相FAPbI3钙钛矿光伏器件"
   },
   {
+    "id": "c10cfb8ea1c0",
+    "category": "太阳能电池",
+    "date": "2026-12-14",
+    "fetchedAt": "2026-12-14T17:46:50+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Locking Grains in Place: A Symmetric Elastomeric Caging Strategy for Mechanically Robust Flexible Perovskite Solar Cells",
+    "authors": "Pengbo Zhong, Tianqi Niu, Xin Chen, Zheng Zhang, Cheng Ma, Yongchao Tu et al.",
+    "abstract": "ABSTRACT Flexible perovskite solar cells (F‐PSCs) hold promise for portable and wearable power systems, but long‐term mechanical instability remains a critical bottleneck. Beyond film‐scale crack‐driven failure, we identify a cascading grain‐level deterioration as the governing mechanism: cyclic stress concentrates at fragile imperfections, initiating cracks that gradually propagate and widen. Intergranular extrusion and collision along crack openings further drive grain detachment at both contact interfaces, culminating in irreversible structural collapse. To address this issue, we propose a symmetric “caging” design that incorporates an ultrathin elastomeric copolymer (SEBS‐MA) interlayer at both perovskite interfaces. This architecture stabilizes grains in place through synergistic functions: top confinement suppresses upward grain detachment, bottom anchoring raises fracture energy from 2.6 to 11.1 J m −2 , and intermediate buffering dissipates stress residue from 27.8 to 1.3 MPa after cycling through reversible conformational adaptation, collectively shielding the perovskite absorber from mechanical damage. The resulting F‐PSCs deliver 25.6% efficiency for small‐area cells and 20.6% for flexible modules (aperture area: 13.68 cm 2 ), with 92.8% efficiency retention after 50 000 bending cycles under humidity exposure, representing a record bending‐cycle durability for F‐PSCs exceeding 25.5% efficiency. This work establishes grain retention, rather than crack suppression, as the key to extending the mechanical lifetime of flexible photovoltaics.",
+    "tags": [
+      "Perovskite Solar",
+      "Flexible",
+      "Stability"
+    ],
+    "doi": "10.1002/adma.76128",
+    "url": "https://doi.org/10.1002/adma.76128",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "锁定晶粒：一种面向机械稳健柔性钙钛矿太阳能电池的对称弹性体笼状限域策略",
+    "abstractZh": "柔性钙钛矿太阳能电池（F-PSCs）在便携式和可穿戴能源系统中具有应用前景，但长期机械不稳定性仍是关键瓶颈。除薄膜尺度的裂纹驱动失效外，我们识别出一种级联的晶粒级退化作为主导机制：循环应力在脆弱缺陷处集中，引发裂纹并使其逐渐扩展和加宽。沿裂纹开口发生的晶间挤出与碰撞进一步促使晶粒在两侧接触界面处脱离，最终导致不可逆的结构崩塌。为解决该问题，我们提出一种对称的“笼状限域”设计，在钙钛矿两侧界面处引入超薄弹性体共聚物（SEBS-MA）中间层。该结构通过协同作用将晶粒稳定在位：顶部限域抑制晶粒向上脱离，底部锚定将断裂能从 2.6 J m⁻² 提高至 11.1 J m⁻²，而中间缓冲层通过可逆构象适配在循环后将残余应力从 27.8 MPa 耗散至 1.3 MPa，共同保护钙钛矿吸收层免受机械损伤。所得 F-PSCs 的小面积电池效率为 25.6%，柔性组件效率为 20.6%（孔径面积：13.68 cm²），在湿度暴露下经过 50 000 次弯折循环后仍保持 92.8% 的效率，创造了效率超过 25.5% 的 F-PSCs 的弯折循环耐久性纪录。本工作确立了晶粒保持（而非裂纹抑制）是延长柔性光伏机械寿命的关键。"
+  },
+  {
     "id": "b8d42417c0db",
     "category": "太阳能电池",
     "date": "2026-12-12",
@@ -1336,6 +1364,33 @@
     ],
     "titleZh": "解析双添加剂在氢键组装与聚集延缓中的位点特异性作用以实现20.19%有机太阳能电池",
     "abstractZh": "摘要：加工添加剂与活性层组分之间的相互作用对有机太阳能电池（OSCs）的成膜动力学、形貌和光伏性能至关重要。本文采用由1,4-二碘苯（DIB）和2-(噻吩-3-基)乙醇（3-TE）组成的双添加剂体系，调控D18:L8-BO活性层中的分子间相互作用和分子堆积。3-TE的羟基与L8-BO的极性端基形成氢键，促进有序分子组装；而DIB通过调节成膜过程中的分子扩散来延缓过度聚集。两种添加剂的联用实现了明确的纳米尺度相分离以及有利于受体在薄膜表面富集的垂直组分分布。因此，基于D18:L8-BO的器件实现了20.19%的功率转换效率（PCE）。这些结果加深了对通过双添加剂策略协同调控分子间相互作用和成膜动力学如何优化高性能OSCs活性层形貌的理解。"
+  },
+  {
+    "id": "3a4ffca1b314",
+    "category": "太阳能电池",
+    "date": "2026-12-11",
+    "fetchedAt": "2026-12-14T17:46:50+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Molecularly Ductile Polymer Donor Enables Efficient and Fatigue‐Resistant Stretchable All‐Polymer Solar Cells",
+    "authors": "Huizhen Ke, Chunlong Sun, Dexia Han, Shuiwang Lv, Qinghe Wu, Long Ye et al.",
+    "abstract": "ABSTRACT Organic solar cells (OSCs) that simultaneously achieve high photovoltaic efficiency and excellent mechanical robustness are essential for wearable electronic applications. However, conventional high‑efficiency polymer donors and acceptors often exhibit certain crystallinity and rigid backbones, which render the active layer prone to brittle fracture and pose a fundamental challenge in balancing photovoltaic performance with tensile properties. Herein, we identify a ductile polymer donor, PNTB‑HD, which enables precise modulation of both crystallinity and chain segment flexibility. PNTB‑HD exhibits energy level alignment and light absorption characteristics comparable to those of the benchmark donor PM6, yet achieves a fracture strain more than three times higher than that of PM6, along with significantly enhanced stress dissipation capacity, thereby affording an optimal trade‑off between photovoltaic performance and tensile ductility. Leveraging this structural advantage, intrinsically stretchable OSCs based on PNTB‑HD deliver power conversion efficiency on par with PM6‑based devices while demonstrating outstanding mechanical stability: the PCE retention remains above 80% under a high tensile strain, and retains over 70% of its initial efficiency after operating 500 stretch & release cycles at 50% strain. These results show that dual‐donor polymer blending is an effective way to improve the mechanical reliability of high‐performance all‐polymer solar cells.",
+    "tags": [
+      "OPV",
+      "Flexible"
+    ],
+    "doi": "10.1002/adfm.80165",
+    "url": "https://doi.org/10.1002/adfm.80165",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "分子延性聚合物给体实现高效且抗疲劳的可拉伸全聚合物太阳能电池",
+    "abstractZh": "同时实现高光伏效率和优异机械稳健性的有机太阳能电池（OSCs）对可穿戴电子应用至关重要。然而，传统高效聚合物给体和受体通常具有一定的结晶性和刚性骨架，使活性层易发生脆性断裂，并在平衡光伏性能与拉伸性能方面构成根本挑战。本文发现了一种延性聚合物给体 PNTB-HD，可精确调控结晶度和链段柔性。PNTB-HD 的能级匹配和光吸收特性与基准给体 PM6 相当，但其断裂应变达到 PM6 的三倍以上，并具有显著增强的应力耗散能力，从而在光伏性能与拉伸延性之间实现优化权衡。利用这一结构优势，基于 PNTB-HD 的本征可拉伸 OSCs 的功率转换效率与基于 PM6 的器件相当，同时表现出优异的机械稳定性：在高拉伸应变下 PCE 保持率仍在 80% 以上，并在 50% 应变下经历 500 次拉伸-释放循环后仍保持初始效率的 70% 以上。这些结果表明，双给体聚合物共混是提高高性能全聚合物太阳能电池机械可靠性的有效途径。"
   },
   {
     "id": "2d360d803f91",
@@ -11629,99 +11684,5 @@
     ],
     "titleZh": "钒掺杂纳米结构MnO₂电极用于非对称超级电容器",
     "abstractZh": "二氧化锰（MnO₂）因其高理论比电容、低成本以及源于多氧化态的优秀容量保持率和稳定性，已成为极具前景的超级电容器电极材料。然而，其本征电导率较低严重限制了快速电荷传输，导致实际容量显著低于理论值。为解决该问题，本研究通过简单的一步水热法在碳布（CC）上成功生长了钒（V）掺杂MnO₂复合材料，质量负载量高达11.5 mg/cm²。V的引入有效调控了MnO₂的纳米尺度形貌与微观结构，将原始纳米网络转变为独特的三维纳米球结构。当V掺杂浓度为0.5 mmol时，所制备的V₀.₅-MnO₂/CC复合电极表现出优异的电化学性能：在1 mA/cm²电流密度下面积电容高达3.99 F/cm²，并具有优异的循环稳定性。该非对称超级电容器（ASC）器件在1.5643 mW/cm²功率密度下实现了0.5298 mWh/cm²的高能量密度。本工作为通过纳米尺度阳离子掺杂工程构建高负载、高性能锰基电极提供了一条可行途径，这类电极非常适用于面向可穿戴电子和便携式储能的非对称超级电容器。"
-  },
-  {
-    "id": "b5fcce305d5d",
-    "category": "其他前沿",
-    "date": "2026-06-16",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Journal of the American Chemical Society",
-    "issn": "0002-7863",
-    "impactFactor": 14.4,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "uchicago",
-        "name": "芝加哥大学（Talapin）",
-        "region": "国际顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Atomic Alignment in PbS Nanocrystal Superlattices with Compact Inorganic Ligands via Reversible Oriented Attachment of Nanocrystals",
-    "authors": "Ahhyun Jeong, Aditya Narayan Singh, Josh Portner, Xiaoben Zhang, Saghar Rezaie, Justin C. Ondry et al.",
-    "abstract": "Nanocrystals (NCs) serve as versatile building blocks for the creation of functional materials with NC self-assembly offering opportunities to enable novel material properties. Here, we demonstrate that PbS NCs functionalized with strongly negatively charged metal chalcogenide complex (MCC) ligands, such as Sn2S64- and AsS43-, can self-assemble into all-inorganic superlattices with both long-range superlattice translational and atomic-lattice orientational order. Structural characterizations reveal that the NCs adopt an unexpected edge-to-edge alignment, and numerical simulation clarifies that orientational order is thermodynamically stabilized by many-body ion correlations originating from the dense electrolyte. Furthermore, we show that the superlattices of Sn2S64--functionalized PbS NCs can be fully disassembled back into the colloidal state, which is highly unusual for orientationally attached superlattices with atomic-lattice alignment. The reversible oriented attachment of NCs, enabling their dynamic assembly and disassembly into effectively single-crystalline superstructures, offers a pathway toward designing reconfigurable materials with adaptive and controllable electronic and optoelectronic properties.",
-    "tags": [],
-    "doi": "10.1021/jacs.6c00744",
-    "url": "https://doi.org/10.1021/jacs.6c00744",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "紧凑无机配体修饰的PbS纳米晶超晶格中通过纳米晶可逆取向附着实现的原子取向排列",
-    "abstractZh": "纳米晶（NCs）是构建功能材料的多功能构筑单元，其自组装为获得新颖材料特性提供了机会。本文证明，经强负电荷金属硫族化合物配合物（MCC）配体（如 Sn2S6^4− 和 AsS4^3−）功能化的 PbS NCs 可自组装形成同时具有长程超晶格平动有序和原子晶格取向有序的全无机超晶格。结构表征表明，NCs 呈现出意想不到的边对边排列，数值模拟阐明该取向有序由致密电解质产生的多体离子关联在热力学上稳定。此外，我们表明 Sn2S6^4− 功能化 PbS NCs 的超晶格可完全解组装回到胶体状态，这对于具有原子晶格取向排列的取向附着超晶格而言非常罕见。NCs 的可逆取向附着使其能够动态组装和解组装为有效单晶超结构，为设计具有自适应且可控电子与光电特性的可重构材料提供了途径。"
-  },
-  {
-    "id": "ac1cb516dd99",
-    "category": "OLED",
-    "date": "2026-06-16",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Organic Electronics",
-    "issn": "1566-1199",
-    "impactFactor": 3.2,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "gxu",
-        "name": "广西大学（张恒）",
-        "region": "国内顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Quantum dot/organic hybrid tandem white LEDs with external quantum efficiency surpassing 20%",
-    "authors": "Yufeng Mai, Yue Wang, Cuixia Yuan, Qiang Su, Heng Zhang",
-    "abstract": "",
-    "tags": [
-      "Tandem"
-    ],
-    "doi": "10.1016/j.orgel.2026.107458",
-    "url": "https://doi.org/10.1016/j.orgel.2026.107458",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "外量子效率超过20%的量子点/有机混合叠层白光LED"
-  },
-  {
-    "id": "1a0c0cae7f98",
-    "category": "其他前沿",
-    "date": "2026-06-16",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Journal of Materials Research and Technology",
-    "issn": "2238-7854",
-    "impactFactor": null,
-    "ifEstimated": false,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "fzu",
-        "name": "福州大学（李福山）",
-        "region": "国内顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Structure-property relationship of open-cell Cu foams under compression: A micro-CT-based finite element study",
-    "authors": "Yuan Luo, Songyang Ren, Haijun Wu, Jingmei Tao, Qi Zhao, Yichun Liu et al.",
-    "abstract": "Open-cell copper foams are promising for energy absorption, yet the systematic influence of pore density (PPI) on their compressive deformation and energy absorption has not been fully explored. In this work, realistic CT-reconstructed finite element models of 20, 40 and 60 PPI foams were developed, and the annealed copper matrix was described by the Ludwik hardening law. Quasi-static compression simulations were validated through size convergence and kinetic-to-internal energy ratio checks. The results show that yield strength increases monotonically with PPI. The 20 PPI foam deforms via localized bending of struts, forming a collapse band and a lower plateau stress. The 40 PPI foam exhibits the highest energy absorption efficiency (0.349) and the largest densification strain (0.577), making it suitable for applications requiring large deformation at nearly constant stress. The 60 PPI foam achieves the highest energy absorption both at the densification strain (2.181 MJ/m 3 ) and at ε = 0.7 (3.760 MJ/m 3 ). These findings quantify how PPI governs the compressive behavior of open-cell copper foams and provide guidance for selecting optimal pore densities in energy-absorbing applications.",
-    "tags": [],
-    "doi": "10.1016/j.jmrt.2026.06.131",
-    "url": "https://doi.org/10.1016/j.jmrt.2026.06.131",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "压缩载荷下开孔铜泡沫的结构-性能关系：基于微CT的有限元研究",
-    "abstractZh": "开孔铜泡沫在能量吸收方面具有前景，但孔密度（PPI）对其压缩变形和能量吸收的系统性影响尚未得到充分探究。本工作建立了20、40和60 PPI泡沫的真实CT重建有限元模型，并采用Ludwik硬化律描述退火铜基体。通过尺寸收敛和动能-内能比检查对准静态压缩模拟进行了验证。结果表明，屈服强度随PPI单调增加。20 PPI泡沫通过支柱的局部弯曲发生变形，形成坍塌带和较低的平台应力。40 PPI泡沫具有最高的能量吸收效率（0.349）和最大的致密化应变（0.577），适用于需要在近似恒定应力下发生大变形的应用。60 PPI泡沫在致密化应变处（2.181 MJ/m³）和ε = 0.7处（3.760 MJ/m³）均实现最高的能量吸收。这些发现量化了PPI如何控制开孔铜泡沫的压缩行为，并为在能量吸收应用中选择最佳孔密度提供了指导。"
   }
 ]
