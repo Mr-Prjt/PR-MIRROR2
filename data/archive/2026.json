@@ -1,5 +1,68 @@
 [
   {
+    "id": "d66c4c6f5c0d",
+    "category": "其他前沿",
+    "date": "2026-06-17",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Sensors and Actuators B Chemical",
+    "issn": "0925-4005",
+    "impactFactor": 8.7,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A probability-based unified Model of FRET and NSET for highly sensitive cisplatin detection using DNA-functionalized Au-Ag alloy nanoparticles",
+    "authors": "Xinjun Chen, L Wang, Junyu Wei, Chenlong Xue, Shuiqing He, Guoying Liu et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/j.snb.2026.140361",
+    "url": "https://doi.org/10.1016/j.snb.2026.140361",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "基于概率的FRET与NSET统一模型：利用DNA功能化Au-Ag合金纳米颗粒实现高灵敏顺铂检测"
+  },
+  {
+    "id": "52e33b18fb3e",
+    "category": "其他前沿",
+    "date": "2026-06-17",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "ACS Applied Nano Materials",
+    "issn": "2574-0970",
+    "impactFactor": 6.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "bjtu",
+        "name": "北京交通大学（唐爱伟/滕枫）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "V Doped Nanostructured MnO 2 Electrodes for Asymmetric Supercapacitors",
+    "authors": "Yuanyi Liu, Hao Wang, Zhenghang Tian, Z Liu, Peng Hu, Feng Teng et al.",
+    "abstract": "Manganese dioxide (MnO 2 ) has emerged as a highly promising supercapacitor electrode material due to its high theoretical specific capacitance, low cost, and excellent capacity retention and stability stemming from its multiple redox states. However, its inherently low electrical conductivity severely limits rapid charge transport, resulting in practical capacities significantly below theoretical values. To overcome this problem, this study successfully grew vanadium(V)─doped MnO 2 composites on carbon cloth (CC) via a simple one-step hydrothermal method, achieving a mass loading as high as 11.5 mg/cm 2 . The introduction of V effectively modulates the nanoscale morphology and microstructure of MnO 2, converting the original nanonetwork into distinctive three-dimensional nanospheres structure. At a V doping concentration of 0.5 mmol, the prepared V 0.5 -MnO 2 /CC composite electrode exhibits outstanding electrochemical performance: a surface capacitance as high as 3.99 F/cm 2 at a current density of 1 mA/cm 2, coupled with exceptional cycling stability. The asymmetric supercapacitor (ASC) device achieved a high energy density of 0.5298 mWh/cm 2 at a power density of 1.5643 mW/cm 2 . This work offers a feasible route to construct high-loading and high-performance manganese-based electrodes via nanoscale cation doping engineering, which are well applicable to asymmetric supercapacitors serving wearable electronics and portable energy storage.",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "10.1021/acsanm.6c01648",
+    "url": "https://doi.org/10.1021/acsanm.6c01648",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "钒掺杂纳米结构MnO₂电极用于非对称超级电容器",
+    "abstractZh": "二氧化锰（MnO₂）因其高理论比电容、低成本以及源于多氧化态的优秀容量保持率和稳定性，已成为极具前景的超级电容器电极材料。然而，其本征电导率较低严重限制了快速电荷传输，导致实际容量显著低于理论值。为解决该问题，本研究通过简单的一步水热法在碳布（CC）上成功生长了钒（V）掺杂MnO₂复合材料，质量负载量高达11.5 mg/cm²。V的引入有效调控了MnO₂的纳米尺度形貌与微观结构，将原始纳米网络转变为独特的三维纳米球结构。当V掺杂浓度为0.5 mmol时，所制备的V₀.₅-MnO₂/CC复合电极表现出优异的电化学性能：在1 mA/cm²电流密度下面积电容高达3.99 F/cm²，并具有优异的循环稳定性。该非对称超级电容器（ASC）器件在1.5643 mW/cm²功率密度下实现了0.5298 mWh/cm²的高能量密度。本工作为通过纳米尺度阳离子掺杂工程构建高负载、高性能锰基电极提供了一条可行途径，这类电极非常适用于面向可穿戴电子和便携式储能的非对称超级电容器。"
+  },
+  {
     "id": "b5fcce305d5d",
     "category": "其他前沿",
     "date": "2026-06-16",

@@ -499,6 +499,58 @@
     "abstractZh": "在过去的十年中，通过采用自组装单分子层（SAMs）替代传统空穴传输……，共蒸发p-i-n钙钛矿太阳能电池（PSCs）的性能得到了显著提升。"
   },
   {
+    "id": "877e5c3c0869",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Journal of Materials Chemistry A",
+    "issn": "2050-7496",
+    "impactFactor": 10.7,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "What makes a good photoactive monomer: insights from excited state analysis",
+    "authors": "Marta Gałyńska, Sourian Toranjipour, Paweł Tecmer, Carl Svennerstedt, Johann Lüder, Iulia Emilia Brumboiu",
+    "abstract": "The computational design of copolymers for organic photovoltaics involves several layers of screening: identification of promising donor (D) and acceptor (A) building blocks, screening of monomers, and excited-state analysis of longer oligomers.",
+    "tags": [
+      "OPV"
+    ],
+    "doi": "10.1039/d6ta07313a",
+    "url": "https://doi.org/10.1039/d6ta07313a",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "什么造就了优良的光活性单体：来自激发态分析的启示",
+    "abstractZh": "有机光伏共聚物的计算设计涉及多个层面的筛选：识别有前景的给体（D）和受体（A）构筑单元、筛选单体，以及对较长寡聚物进行激发态分析。"
+  },
+  {
+    "id": "84bb60a942c5",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Journal of Materials Chemistry A",
+    "issn": "2050-7496",
+    "impactFactor": 10.7,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Impact of acceptor impurities in donor-rich phases on exciton collection in organic photovoltaics",
+    "authors": "Kyohei Nakano, Yumiko Kaji, Keisuke Tajima",
+    "abstract": "At 1 wt% N3, the D18-layer photocurrent contribution in PHJs retains ∼88% of its pristine value despite ∼95% PL quenching in separate D18 films. This contrast highlights competition between exciton loss and interfacial charge generation.",
+    "tags": [
+      "OPV"
+    ],
+    "doi": "10.1039/d6ta07431f",
+    "url": "https://doi.org/10.1039/d6ta07431f",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "富供体相中受体杂质对有机光伏激子收集的影响",
+    "abstractZh": "在1 wt% N3下，PHJs中D18层的光电流贡献仍保持其原始值的约88%，尽管在单独的D18薄膜中PL猝灭约95%。这种对比凸显了激子损失与界面电荷产生之间的竞争。"
+  },
+  {
     "id": "5af3d5dc0850",
     "category": "太阳能电池",
     "date": "2027-01-01",
@@ -887,6 +939,195 @@
     "abstractZh": "遵循“从分子设计到器件”的研究思路，通过计算设计并合成了一系列窄带蓝光发光体，并在 OLED 中对其进行了评估。"
   },
   {
+    "id": "9e80b79dd760",
+    "category": "QLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Journal of Materials Chemistry C",
+    "issn": "2050-7526",
+    "impactFactor": 6.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "fzu",
+        "name": "福州大学（李福山）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Extending the operational lifetime of quantum-dot light-emitting diodes through waveform-controlled electrical reconditioning",
+    "authors": "Yongshen Yu, Haolin Luo, Jieyu Bai, ZHONGWEI XU, Fushan Li",
+    "abstract": "Operational stability remains a major challenge for quantum-dot light-emitting diodes (QLEDs). Here, we demonstrate finite-duration electrical reconditioning that improves luminance retention after the original constant-current operation is resumed. A 10...",
+    "tags": [
+      "QLED",
+      "Stability"
+    ],
+    "doi": "10.1039/d6tc03561b",
+    "url": "https://doi.org/10.1039/d6tc03561b",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "通过波形调控的电学修复延长量子点发光二极管的工作寿命",
+    "abstractZh": "工作稳定性仍然是量子点发光二极管（QLED）面临的主要挑战。在此，我们展示了一种有限时长的电学修复方法，在恢复原有的恒流工作后，该方法能够提升亮度的保持率。10……"
+  },
+  {
+    "id": "40db6dc29340",
+    "category": "OLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Journal of Materials Chemistry C",
+    "issn": "2050-7526",
+    "impactFactor": 6.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "On the role of the host–guest interaction in the spin conversion of multi-resonant TADF systems: a vibronic picture",
+    "authors": "Silvia Cristofaro, Alessandro Landi, David Casanova, Yoann Olivier, Gaetano Ricci",
+    "abstract": "In this study, we demonstrate using computational modeling methods that host–guest exciplex states materials is not involved in reverse intersystem crossing in MR-TADF emitters which is rather assisted by vibronic coupling.",
+    "tags": [
+      "TADF"
+    ],
+    "doi": "10.1039/d6tc03586h",
+    "url": "https://doi.org/10.1039/d6tc03586h",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "宿主–客体相互作用在多共振TADF体系自旋转换中的作用：振动电子视角",
+    "abstractZh": "本研究通过计算建模方法表明，在MR-TADF发光体中，宿主–客体激基复合物态并不参与反向系间窜越，该过程反而由振动电子耦合辅助。"
+  },
+  {
+    "id": "d38da6eaad79",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Journal of Materials Chemistry C",
+    "issn": "2050-7526",
+    "impactFactor": 6.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Comparative investigation of charge recombination, hysteresis and photovoltaic performance in unencapsulated carbon-based perovskite solar cells",
+    "authors": "C. K. Vipin, Suraj Soman, K. N. Narayanan Unni",
+    "abstract": "Long-term operational stability remains a critical challenge for unencapsulated perovskite solar cells. In the present work we demonstrate long-term stability in unencapsulated carbon-based perovskite solar cells (C-PSCs) enabled by effective...",
+    "tags": [
+      "Perovskite Solar",
+      "Stability"
+    ],
+    "doi": "10.1039/d6tc02627c",
+    "url": "https://doi.org/10.1039/d6tc02627c",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "未封装碳基钙钛矿太阳能电池中电荷复合、迟滞与光伏性能的对比研究",
+    "abstractZh": "长期运行稳定性仍然是无封装钙钛矿太阳能电池面临的关键挑战。在本工作中，我们展示了未封装碳基钙钛矿太阳能电池（C-PSCs）的长期稳定性，该稳定性通过有效的……得以实现。"
+  },
+  {
+    "id": "6c39ca8e6718",
+    "category": "LED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Journal of Materials Chemistry C",
+    "issn": "2050-7526",
+    "impactFactor": 6.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Overcoming the hole injection bottleneck in AgInS 2 /ZnS quantum dot LEDs via formamidinium bromide interface engineering",
+    "authors": "Spyros Orfanoudakis, Polychronis Tsipas, Apostolos Kalafatis, Stefania Skorda, Alexandros El Sachat, Panagiotis Dallas et al.",
+    "abstract": "AgInS2/ZnS quantum dots (AIZS-QDs) are attractive heavy-metal-free emitters for environmentally benign light-emitting diodes, yet their device performance remains strongly limited by inefficient hole injection at the hole-transport-layer/quantum-dot interface. Here, we address this bottleneck by introducing formamidinium bromide (FABr) between the polymeric hole transport layer poly(9,9-dioctylfluorene-alt-N-(4-sec-butylphenyl)-diphenylamine) (TFB) and the AIZS-QD emissive layer. The FABr modification simultaneously improves the physical and electronic quality of the buried interface. Owing to its ionic and polar nature, FABr increases the surface polarity of TFB, enabling more uniform deposition of the AIZS-QD film, while also inducing an interfacial dipole that favorably realigns the energy levels and reduces the hole-injection barrier. Photophysical, photoemission, morphological, and electrical measurements collectively demonstrate improved wettability, smoother film formation, enhanced interfacial charge transfer, and increased hole current density. As a result, FABr-modified AIZS-QD LEDs exhibit reduced turn-on voltage, enhanced operational stability, and an increase in external quantum efficiency from 0.5% to 1.1%. These results demonstrate that simple ionic interlayers can effectively decouple and optimize interfacial morphology and energetics, providing a scalable strategy for improving heavy-metal-free quantum-dot optoelectronics.",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1039/d6tc03132c",
+    "url": "https://doi.org/10.1039/d6tc03132c",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "通过溴化甲脒（FABr）界面工程克服 AgInS2/ZnS 量子点 LED 中的空穴注入瓶颈",
+    "abstractZh": "AgInS2/ZnS 量子点（AIZS-QDs）是用于环境友好型发光二极管的有吸引力的无重金属发光体，但其器件性能仍受限于空穴传输层/量子点界面处低效的空穴注入。本文通过在聚合物空穴传输层 poly(9,9-dioctylfluorene-alt-N-(4-sec-butylphenyl)-diphenylamine)（TFB）与 AIZS-QD 发光层之间引入溴化甲脒（FABr）来解决这一瓶颈。FABr 修饰同时改善了埋底界面的物理与电子质量。由于其离子性和极性本质，FABr 提高了 TFB 的表面极性，使 AIZS-QD 薄膜能够更均匀地沉积，同时诱导界面偶极，有利地重新排列能级并降低空穴注入势垒。光物理、光发射、形貌和电学测量共同表明，润湿性改善、成膜更平滑、界面电荷转移增强以及空穴电流密度提高。因此，FABr 修饰的 AIZS-QD LED 表现出开启电压降低、运行稳定性增强，外量子效率从 0.5% 提高到 1.1%。这些结果表明，简单的离子中间层能够有效解耦并优化界面形貌与能级结构，为改善无重金属量子点光电子器件提供了一种可扩展策略。"
+  },
+  {
+    "id": "44ed6b3017f9",
+    "category": "OLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Journal of Materials Chemistry C",
+    "issn": "2050-7526",
+    "impactFactor": 6.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Peripheral programming for thermally activated delayed fluorescence emitters to modulate the electroluminescence performance of solution-processable devices",
+    "authors": "Guimin Zhao, Tao Zhou, Yuheng Lou, Renjie Ji, Bichen Wang, Wenwen Tian et al.",
+    "abstract": "Interfacial exciplexes lower turn-on voltage but lower-energy exciplexes and through-space intramolecular charge-transfer states provide energy-loss pathways, which induce a decline in EQE for solution-processable OLEDs with X-4CzIPN emitters.",
+    "tags": [
+      "TADF"
+    ],
+    "doi": "10.1039/d6tc03516g",
+    "url": "https://doi.org/10.1039/d6tc03516g",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "热活化延迟荧光发射体的外围编程以调控可溶液加工器件的电致发光性能",
+    "abstractZh": "界面激基复合物可降低开启电压，但低能量激基复合物和空间分子内电荷转移态提供了能量损失通道，从而导致采用X-4CzIPN发射体的可溶液加工OLED的EQE下降。"
+  },
+  {
+    "id": "4a8126473a7f",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Journal of Materials Chemistry C",
+    "issn": "2050-7526",
+    "impactFactor": 6.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Interlayer induced charge trap passivation of P-type silicon phthalocyanine organic thin-film transistors using a perfluorinated silicon phthalocyanine",
+    "authors": "Adam Richard, Nicolas Ledos, Joseph Manion, Chang-Hyun Kim, Benoit Hugo Lessard",
+    "abstract": "Modifying the electrode–semiconductor interface offers a route to improve the performance of organic thin-film transistors (OTFTs).",
+    "tags": [
+      "Passivation"
+    ],
+    "doi": "10.1039/d6tc03222b",
+    "url": "https://doi.org/10.1039/d6tc03222b",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "利用全氟化硅酞菁对P型硅酞菁有机薄膜晶体管进行层间诱导电荷陷阱钝化",
+    "abstractZh": "修饰电极–半导体界面为提高有机薄膜晶体管（OTFTs）的性能提供了一条途径。"
+  },
+  {
+    "id": "5365b874ac4a",
+    "category": "OLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Journal of Materials Chemistry C",
+    "issn": "2050-7526",
+    "impactFactor": 6.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Enhanced blue color purity and green external quantum efficiency in ultrathin PhOLEDs via molecular co-deposition",
+    "authors": "Sang Wook Song, Sang-Hun Lee, Dong Hoon Choi, Jeongyong Kim, Jinsoo Joo",
+    "abstract": "Ultrathin emissive co-deposition layers of TCTA and phosphorescent dopants enable the fabrication of blue and green PhOLEDs. Molecular co-deposition enhances the external quantum efficiency of green PhOLEDs and the color purity of blue PhOLEDs.",
+    "tags": [],
+    "doi": "10.1039/d6tc03251f",
+    "url": "https://doi.org/10.1039/d6tc03251f",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "通过分子共沉积提升超薄PhOLED的蓝光色纯度与绿光外量子效率",
+    "abstractZh": "由TCTA与磷光掺杂剂构成的超薄发光共沉积层可实现蓝光与绿光PhOLED的制备。分子共沉积提升了绿光PhOLED的外量子效率以及蓝光PhOLED的色纯度。"
+  },
+  {
     "id": "5ac319373fd6",
     "category": "太阳能电池",
     "date": "2027-01-01",
@@ -1089,6 +1330,32 @@
     "abstractZh": "π桥延伸是一种结构简洁的调控A-π-D-π-A型有机分子激发态性质的策略。本文采用紧束缚模型，结合非绝热量子动力学与电子布居速率方程，引入π桥单元数（m）作为结构参数，研究π桥延伸对激发态性质的影响。在一组代表性参数取值下，将m从0增至2会逐步降低电子-空穴重叠，从而促进电荷转移并使自发电荷分离效率最大化。进一步延伸（m > 2）会诱导自发对称破缺，使转移的电子电荷局域在一个端基上并抑制电荷转移。复合动力学表明，同样存在最佳值m = 2，其通过调节振动波函数重叠积分和Franck-Condon加权态密度，协同优化辐射复合与非辐射复合之间的竞争。此外，我们考察了分子电子-声子（e-p）耦合与电子耦合对该最佳m值的影响，并阐明其随e-p耦合强度增大或电子耦合强度减小而降低。这些发现为通过在A-π-D-π-A型有机分子中进行合理的π桥设计，在有机太阳能电池中实现高效电荷分离和低非辐射复合能量损失奠定了理论基础。"
   },
   {
+    "id": "896e7aa931e1",
+    "category": "OLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Physical Chemistry Chemical Physics",
+    "issn": "1463-9076",
+    "impactFactor": 3.3,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Anode chemisorption and interfacial charge transfer: a mechanistic picture of HAT-CN as a hole-injection layer in OLEDs",
+    "authors": "Hadi Abroshan, David J. Giesen, Paul Winget, Hyunwook Shaun Kwak, Mathew D. Halls",
+    "abstract": "The electron-accepting interlayer 1,4,5,8,9,11-hexaazatriphenylene-hexacarbonitrile (HAT-CN) improves hole injection at the indium tin oxide (ITO) anode in organic light-emitting diodes (OLEDs), yet whether this benefit arises from bulk doping, anode modification, interfacial diffusion, or electron extraction from the hole-transport layer (HTL) remains under debate. We address this using MLFF deposition, periodic DFT, classical molecular dynamics (MD), and electronic-structure analysis. MLFF simulations show HAT-CN selectively chemisorbs to surface indium on pristine In2O3(100) and (111) through its terminal nitrile nitrogens, often via two or more arms at once, a binding mode unavailable to NPB and MeO-Spiro-TPD, which remain largely physisorbed. This engagement persists on more realistic (100) terminations with an adapted character: hydroxylation redirects it to an analogous hydrogen-bonding mode, while an oxygen-terminated surface retains dative chemisorption alongside oxidative cleavage of some nitrile groups. Periodic DFT on an acceptor probe confirms this electronically (+1.18 eV work-function increase, 0.60e of ligand charge transfer), consistent with experimental photoelectron spectroscopy and device performance. Bilayer MD shows the interface broadens well above the HTL's glass transition temperature (Tg), while HAT-CN's much higher Tg keeps its layer intact. Within this region, HAT-CN:HTL heterodimers show the HOMO-LUMO gap collapsing from >2.8 eV in isolated monomers to about 0.5 eV in contact pairs, with the HOMO on the HTL and the LUMO on HAT-CN, the alignment required for interfacial electron transfer. By elucidating molecular-surface interactions, interfacial mixing, and dimer charge-transfer energetics, we provide a framework explaining experimental I-V enhancements and guiding rational design of next-generation OLEDs.",
+    "tags": [
+      "OLED"
+    ],
+    "doi": "10.1039/d6cp03971e",
+    "url": "https://doi.org/10.1039/d6cp03971e",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "阳极化学吸附与界面电荷转移：HAT-CN作为OLED空穴注入层的机理图景",
+    "abstractZh": "电子受体中间层1,4,5,8,9,11-六氮杂苯并菲-六甲腈（HAT-CN）可改善有机发光二极管（OLED）中氧化铟锡（ITO）阳极的空穴注入，但其有益作用究竟源于体相掺杂、阳极改性、界面扩散，还是从空穴传输层（HTL）提取电子，仍存在争议。我们采用MLFF沉积、周期性DFT、经典分子动力学（MD）和电子结构分析来研究这一问题。MLFF模拟表明，HAT-CN通过其末端腈氮选择性地化学吸附于原始In2O3(100)和(111)表面的铟位点，且常同时通过两个或多个臂进行吸附；NPB和MeO-Spiro-TPD不具备这种结合模式，它们主要保持物理吸附。这种相互作用在更真实的(100)端接表面上仍然存在，但性质有所调整：羟基化使其转向类似的氢键模式，而氧端接表面则在保留配位化学吸附的同时伴随部分腈基的氧化裂解。对受体探针的周期性DFT从电子结构上证实了这一点（功函数增加+1.18 eV，配体电荷转移0.60e），与实验光电子能谱和器件性能一致。双层MD表明，界面在远高于HTL玻璃化转变温度（Tg）时显著宽化，而HAT-CN高得多的Tg使其层保持完整。在该区域内，HAT-CN:HTL异二聚体的HOMO-LUMO能隙从孤立单体的>2.8 eV坍缩至接触对中的约0.5 eV，HOMO位于HTL、LUMO位于HAT-CN，这正是界面电子转移所需的能级排列。通过阐明分子-表面相互作用、界面混合及二聚体电荷转移能量学，我们提供了一个解释实验I-V增强并指导下一代OLED理性设计的框架。"
+  },
+  {
     "id": "7689347e9cc7",
     "category": "OLED",
     "date": "2027-01-01",
@@ -1185,6 +1452,87 @@
     "abstractZh": "在六个基于 PXZ 的 D–B–A 体系中，B 2 N–DOBNA 通过平衡的电荷分离实现相对更高的 PLQY，而 B 2 N–BTD 由于激子限域效应抑制了辐射速率。这表明了一种“桥–受体功能配对”策略。"
   },
   {
+    "id": "ace595e60ba1",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "EES Solar",
+    "issn": "3033-4063",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Computational design of flexible perovskite photovoltaics on high-temperature superstrate foil",
+    "authors": "Federica Saitta, Barbara Huijskes, Govind Padmakumar, Niels van Silfhout, Paula Perez Rodriguez, Paul A. Procel Moya et al.",
+    "abstract": "Building on established thin-film silicon manufacturing concepts, this study computationally explores flexible perovskite tandem architectures on temporary aluminum superstrates, predicting efficiencies exceeding 29%.",
+    "tags": [
+      "Perovskite Solar",
+      "Tandem",
+      "Flexible"
+    ],
+    "doi": "10.1039/d6el00047a",
+    "url": "https://doi.org/10.1039/d6el00047a",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "高温上衬底箔上柔性钙钛矿光伏的计算设计",
+    "abstractZh": "本研究基于成熟的薄膜硅制造理念，通过计算探索了临时铝上衬底上的柔性钙钛矿叠层架构，预测效率超过29%。"
+  },
+  {
+    "id": "f4987348e48e",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "EES Solar",
+    "issn": "3033-4063",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Suppressing charge recombination at the perovskite/C60 interface using slot-die-coated passivation for scalable semi-transparent p-i-n modules",
+    "authors": "Anna Capitaine, Yassine Raoui, Alexandra Levtchenko, Van Son Nguyen, Pilar López-Varo, Karim Medjoubi et al.",
+    "abstract": "Slot-die coating of EDAI 2 and PEACl effectively suppresses recombination at the perovskite/C60 interface, enabling the fabrication of fully scalable, wide band gap, semi-transparent p-i-n modules up to 174 cm 2 with 16.3% active-area PCE and stable indoor and outdoor operation.",
+    "tags": [
+      "Passivation"
+    ],
+    "doi": "10.1039/d6el00148c",
+    "url": "https://doi.org/10.1039/d6el00148c",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "利用狭缝涂布钝化抑制钙钛矿/C60界面电荷复合以实现可扩展半透明p-i-n组件",
+    "abstractZh": "通过狭缝涂布 EDAI2 和 PEACl 可有效抑制钙钛矿/C60界面处的复合，从而实现完全可扩展的宽带隙半透明p-i-n组件的制备，组件面积可达174 cm²，有效面积PCE为16.3%，并具有稳定的室内和室外运行性能。"
+  },
+  {
+    "id": "e016ea8d5626",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "EES Solar",
+    "issn": "3033-4063",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Trifluoromethyl-based additive engineering enables 5.43% light utilization efficiency in semitransparent wide-bandgap perovskite solar cells",
+    "authors": "Suryakanta Tanty, Jeonggeun Lee, Aidana K. Azamat, Seokyoung Lee, Vishal Gupta, Songmin Han et al.",
+    "abstract": "The TFMSA additive passivates perovskite defects through multiple interactions, enabling a high PCE in wide-bandgap (1.75 eV) PSCs. The 1 cm 2 semitransparent device achieved a high LUE of 5.43% using a 150 nm-thick perovskite layer.",
+    "tags": [
+      "Perovskite Solar",
+      "Passivation"
+    ],
+    "doi": "10.1039/d6el00207b",
+    "url": "https://doi.org/10.1039/d6el00207b",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "基于三氟甲基的添加剂工程实现半透明宽带隙钙钛矿太阳能电池5.43%的光利用率",
+    "abstractZh": "TFMSA添加剂通过多重相互作用钝化钙钛矿缺陷，从而在宽带隙（1.75 eV）PSC中实现高PCE。采用150 nm厚钙钛矿层的1 cm²半透明器件实现了5.43%的高LUE。"
+  },
+  {
     "id": "5f24b79dffd3",
     "category": "太阳能电池",
     "date": "2026-12-30",
@@ -1233,6 +1581,223 @@
     ],
     "titleZh": "基于双孢蘑菇提取物的染料敏化太阳能电池[DSSC]器件评估",
     "abstractZh": "本研究评估了来自双孢蘑菇[Portobello品种]的天然提取物作为染料敏化太阳能电池[DSSCs]光敏剂的光电化学性能。采用介孔TiO2制备光阳极，并对活性炭对电极进行催化热活化。在自然太阳辐照[930 W/m]下的光电表征表明，DOPA-黑色素发色团促进了有效的电荷注入。原型器件实现了最高开路电压[Voc]为34.2 mV、填充因子[FF]为0.454，以及总功率转换效率[η]为0.0374%。这些结果证实了粗真菌生物质用于可持续光电器件的稳定性和技术可行性，并为未纯化生物敏化剂设定了实验基线。"
+  },
+  {
+    "id": "97640398f30b",
+    "category": "太阳能电池",
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Integrated Molecular Design of Self‐Assembled Monolayer for Simultaneous Molecular Packing and Interfacial Engineering in High‐Efficiency Perovskite Photovoltaic",
+    "authors": "Qingping Zhao, Chengyun Wang, Jike Ding, Shilin Wu, Xueping Zong, Yinan Gu et al.",
+    "abstract": "ABSTRACT Self‐assembled monolayers (SAMs) have emerged as transformative hole‐selective contacts for inverted perovskite solar cells (PSCs), yet their large aromatic scaffolds exhibit limited interaction at the buried perovskite interface, causing fragile contact and interfacial non‐radiative recombination. While co‐assembly/co‐adsorbent strategies with alkyl ammonium salts have been explored, critical bottlenecks remain regarding molecular compatibility, disorder‐induced disruption of SAM packing, and batch‐to‐batch reproducibility. Herein, an integrated molecular design is reported that reconciles the trade‐off between SAM ordering and interfacial optimization. By covalently tethering phenethylammonium iodide (PEAI)‐like moiety to an indenocarbazole‐based backbone, PAI‐InCz is synthesized as a unified bifunctional molecule that simultaneously achieves dense molecular packing via π‐π stacking and stoichiometrically precise engineering of the perovskite/SAM interface. This synergistic design retards perovskite crystallization and minimizes strain, yielding high‐quality films with suppressed recombination. Consequently, inverted PSCs achieve a champion efficiency of 27.21% with a certified steady‐state average efficiency of 26.46% over 300 s of maximum power point tracking test, and retain 92.9% of initial efficiency after 1000 h of aging at 85°C. In addition, the PAI‐InCz‐based lab‐scale perovskite/silicon tandem solar cell delivers 31.69% efficiency (1.0 cm 2 ). This strategy establishes a universal paradigm for multifunctional interfacial materials, circumventing the compromise between molecular ordering and interfacial optimization.",
+    "tags": [
+      "Perovskite Solar",
+      "Tandem",
+      "SAM"
+    ],
+    "doi": "10.1002/adma.76117",
+    "url": "https://doi.org/10.1002/adma.76117",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "用于高效钙钛矿光伏中同步实现分子堆积与界面工程的集成化自组装单分子层分子设计",
+    "abstractZh": "摘要：自组装单分子层（SAMs）已成为倒置钙钛矿太阳能电池（PSCs）中具有变革性的空穴选择性接触层，然而其大芳香骨架在埋底钙钛矿界面处的相互作用有限，导致接触脆弱并引发界面非辐射复合。尽管已探索了与烷基铵盐的共组装/共吸附策略，但在分子相容性、无序诱导的SAM堆积破坏以及批次间重现性方面仍存在关键瓶颈。本文报道了一种集成化分子设计，可调和SAM有序性与界面优化之间的权衡。通过将类苯乙基碘化铵（PEAI）基元共价连接至茚并咔唑基骨架，合成了PAI-InCz作为一种统一的双功能分子，其通过π-π堆叠同时实现致密的分子堆积，并化学计量精确地构筑钙钛矿/SAM界面。这种协同设计延缓了钙钛矿结晶并最大限度减小了应变，从而获得具有受抑复合的高质量薄膜。因此，倒置PSCs实现了27.21%的冠军效率，经300 s最大功率点跟踪测试认证的稳态平均效率为26.46%，并在85°C老化1000 h后仍保持初始效率的92.9%。此外，基于PAI-InCz的实验室规模钙钛矿/硅叠层太阳能电池实现了31.69%的效率（1.0 cm2）。该策略为多功能界面材料建立了通用范式，规避了分子有序性与界面优化之间的折衷。"
+  },
+  {
+    "id": "4340dcd33c87",
+    "category": "太阳能电池",
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Advanced Energy Materials",
+    "issn": "1614-6832",
+    "impactFactor": 22.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Foldable Perovskite Solar Cells: From Materials Design, Mechanical Robustness to Practical Applications",
+    "authors": "Xian‐Gang Hu, Bingsheng Li, Zihan Hu, Zhenhua Lin, Liming Ding, Jianyong Ouyang et al.",
+    "abstract": "ABSTRACT Foldable perovskite solar cells (PSCs) have attracted increasing interest owing to their inherent advantages in lightweight, compact size and shape adaptability. However, achieving true foldability with sub‐millimeter bending radii and thousands of folding cycles remains challenging due to the brittleness of conventional indium tin oxide (ITO) electrodes and polycrystalline perovskite films. This review systematically summarizes recent breakthroughs in foldable PSCs, with emphasis on four key strategies for constructing high‑performance and mechanically durable devices: flexible substrate and transparent electrode engineering, neutral‑plane modulation, interface reinforcement, and additive engineering. The practical applications of these devices are also elaborated, covering self‐powered wearable electronics, portable and stowable power sources, and building‐integrated photovoltaics. Finally, we discuss remaining challenges and outline future perspectives, aiming to guide foldable PSCs toward practical applications.",
+    "tags": [
+      "Perovskite Solar",
+      "Flexible"
+    ],
+    "doi": "10.1002/aenm.71959",
+    "url": "https://doi.org/10.1002/aenm.71959",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "可折叠钙钛矿太阳能电池：从材料设计、机械鲁棒性到实际应用",
+    "abstractZh": "摘要：可折叠钙钛矿太阳能电池（PSCs）因其在轻质、紧凑尺寸和形状适应性方面的固有优势而受到越来越多的关注。然而，由于传统氧化铟锡（ITO）电极和多晶钙钛矿薄膜具有脆性，实现亚毫米级弯曲半径和数千次折叠循环的真正可折叠性仍然具有挑战性。本综述系统总结了可折叠PSCs的最新突破，重点介绍了构建高性能且机械耐久器件的四种关键策略：柔性基底与透明电极工程、中性面调控、界面增强以及添加剂工程。文中还详细阐述了这些器件的实际应用，涵盖自供电可穿戴电子设备、便携式与可收纳电源以及建筑一体化光伏。最后，我们讨论了尚存的挑战并展望了未来发展方向，旨在引导可折叠PSCs走向实际应用。"
+  },
+  {
+    "id": "95f7923f2cb0",
+    "category": "太阳能电池",
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Advanced Energy Materials",
+    "issn": "1614-6832",
+    "impactFactor": 22.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Ge‐Alloying Enabling 1.75 eV Wide‐Bandgap Cd‐Free Sulfide Kesterite Solar Cells With 10.65% Efficiency on Transparent Substrate",
+    "authors": "Hongkun Liu, Xinyu Li, Yize Li, Yuqin Zhong, Tiantian Zhang, Na Zhao et al.",
+    "abstract": "ABSTRACT Development of stable and sustainable wide‐bandgap semitransparent solar cell is essential for tandem structure to surpass the single‐junction Shockley–Queisser limit. Here we report expanding the bandgap of earth‐abundant elements composed kesterite Cu 2 ZnSnS 4 (CZTS) semiconductor via solution germanium (Ge) alloying and fabrication of highly efficient wide‐bandgap solar cells on fluorine‐doped tin oxide (FTO) substrate. Cu 2 Zn(Sn,Ge)S 4 (CZTGS) with precise and continuous bandgap in a range of 1.62 to 1.85 eV has been realized with different Ge alloying concentration. Beyond bandgap expansion, Ge incorporation modifies the sulfurization pathway through enhanced chemical interactions, contributing to the suppression of deleterious secondary phases and accelerating early‐stage film densification, which effectively protects the FTO substrate from sulfur corrosion. Further, replacing conventional CdS buffer layer with zinc tin oxide (ZTO) results in a favorable “spike‐like” heterojunction energy band alignment and suppression of interface non‐radiative recombination. Solar cell with an efficiency of 10.65% and an open‐circuit voltage of 0.835 V has been achieved on FTO substrate based on CZTGS with a wide bandgap of 1.75 eV, which is the first truly wide‐bandgap kesterite solar cell. This work demonstrates the great potential of kesterite as stable and green top cell for tandem structure.",
+    "tags": [
+      "Tandem"
+    ],
+    "doi": "10.1002/aenm.71956",
+    "url": "https://doi.org/10.1002/aenm.71956",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "Ge合金化实现透明衬底上效率达10.65%的1.75 eV宽带隙无镉硫化物锌黄锡矿太阳能电池",
+    "abstractZh": "摘要：开发稳定且可持续的宽带隙半透明太阳能电池，对于叠层结构超越单结Shockley–Queisser极限至关重要。在此，我们报道通过溶液法Ge合金化拓宽由地球丰产元素组成的锌黄锡矿Cu2ZnSnS4（CZTS）半导体的带隙，并在掺氟氧化锡（FTO）衬底上制备高效宽带隙太阳能电池。通过不同Ge合金化浓度，实现了带隙在1.62至1.85 eV范围内精确且连续可调的Cu2Zn(Sn,Ge)S4（CZTGS）。除带隙拓宽外，Ge的引入通过增强化学相互作用改变了硫化路径，有助于抑制有害二次相并加速早期薄膜致密化，从而有效保护FTO衬底免受硫腐蚀。此外，用锌锡氧化物（ZTO）替代传统CdS缓冲层，可获得有利的“尖峰状”异质结能带排列，并抑制界面非辐射复合。基于带隙为1.75 eV的宽带隙CZTGS，在FTO衬底上实现了效率10.65%、开路电压0.835 V的太阳能电池，这是首个真正的宽带隙锌黄锡矿太阳能电池。本工作展示了锌黄锡矿作为叠层结构中稳定、绿色顶电池的巨大潜力。"
+  },
+  {
+    "id": "9b8874275022",
+    "category": "太阳能电池",
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Advanced Energy Materials",
+    "issn": "1614-6832",
+    "impactFactor": 22.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Quantifying Mobile Ion Concentration in Perovskite Solar Cells via Impedance Spectroscopy: Exploiting Mobile‐Ion Screening of the Built‐In Electric Field",
+    "authors": "F. D. Elhorst, Y. Park, P. Martin Fernandez, J. E. Sebastián Alonso, H. J. Bolink, L. J. A. Koster",
+    "abstract": "ABSTRACT Quantifying mobile ion concentration in perovskite solar cells (PSCs) remains challenging, but is crucial for understanding their impact on device stability and performance. Here, we develop an electrostatic model to estimate the critical ion concentration—the concentration where the electric field across the perovskite is fully screened—and show ion screening has to be considered to understand the impedance response of PSCs. The ion concentration can be approximated by the critical ion concentration when the impedance measurement is performed at 0 V under illumination and both the low‐frequency and high‐frequency feature appear. To quantify the latter, we define the ionic screening ratio capturing the balance between the low‐frequency and high‐frequency contributions in the impedance response. Extensive drift–diffusion simulations establish the approximation is valid for ionic screening ratios between 0.15 and 0.85. Since the derived analytical expression for the critical ion concentration relies solely on experimentally known values (voltage, layer thicknesses and dielectric constants), this method is directly applicable to real devices. Applying this method to a methylammonium lead iodide PSC yields a mobile ion concentration of . This approach provides a straightforward and robust method to quantify the mobile ion concentration in PSCs.",
+    "tags": [
+      "Perovskite Solar"
+    ],
+    "doi": "10.1002/aenm.71895",
+    "url": "https://doi.org/10.1002/aenm.71895",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "通过阻抗谱量化钙钛矿太阳能电池中的可移动离子浓度：利用可移动离子对内建电场的屏蔽作用",
+    "abstractZh": "摘要：量化钙钛矿太阳能电池（PSC）中的可移动离子浓度仍具挑战性，但这对于理解其对器件稳定性和性能的影响至关重要。本文建立了一个静电模型来估算临界离子浓度——即钙钛矿层两端电场被完全屏蔽时的离子浓度——并表明必须考虑离子屏蔽才能理解 PSC 的阻抗响应。当阻抗测量在光照下于 0 V 进行且低频与高频特征同时出现时，可通过临界离子浓度近似得到该离子浓度。为量化后者，我们定义了离子屏蔽比，用以表征阻抗响应中低频与高频贡献之间的平衡。大量漂移-扩散模拟表明，该近似在离子屏蔽比介于 0.15 和 0.85 之间时有效。由于推导出的临界离子浓度解析表达式仅依赖于实验已知值（电压、层厚度和介电常数），该方法可直接应用于实际器件。将该方法应用于甲铵碘化铅 PSC，得到可移动离子浓度为 。该方法为量化 PSC 中的可移动离子浓度提供了一种直接且稳健的方法。"
+  },
+  {
+    "id": "465ea420d6a1",
+    "category": "太阳能电池",
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Advanced Energy Materials",
+    "issn": "1614-6832",
+    "impactFactor": 22.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Quantifying Interfacial Recombination to Resolve Voltage Losses in Perovskite Solar Stacks",
+    "authors": "Lara M. van der Poll, Sander Heester, Mare S. Dijkstra, Dragoș N. Mihalescu, Jiashang Zhao, L. Jan Anton Koster et al.",
+    "abstract": "ABSTRACT Quantifying recombination losses at the interface between the perovskite (PVK) absorber and charge transport layers (TLs) is crucial for improving the open‐circuit voltage of perovskite solar cells (PSCs). Here, we combine double‐pulse excitation time‐resolved microwave conductivity (DPE‐TRMC) with drift‐diffusion simulations (SIMsalabim) to investigate how bulk and interfacial recombination govern carrier dynamics. Varying both the delay time and fluence of two consecutive laser pulses constrains the fits, which is essential once TLs are introduced. By systematically investigating bare PVK, bilayer, and trilayer architectures and performing automated global fitting across multiple measurement conditions, a unique parameter set is obtained, allowing transient carrier densities and recombination fluxes to be visualized. Applying this to PVK (Cs 0.05 MA 0.10 FA 0.85 Pb(I 0.97 Br 0.03 ) 3 ) interfaces with hole (PTAA) and electron (C60) transport layers, we find that the PVK/ETL interface exhibits an approximately 200‐fold higher trap density than the HTL/PVK interface, preferential electron trapping, and incomplete charge extraction. Consequently, the HTL/PVK stack exhibits ten times lower interfacial recombination and four orders of magnitude lower bulk recombination than the PVK/ETL stack, signifying less carrier loss. Importantly, the simulations accurately predict the quasi‐Fermi level splitting, linking time‐resolved data to relevant steady‐state device parameters. This work offers a powerful framework for identifying loss mechanisms within PSCs.",
+    "tags": [
+      "Perovskite Solar"
+    ],
+    "doi": "10.1002/aenm.71938",
+    "url": "https://doi.org/10.1002/aenm.71938",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "量化界面复合以解析钙钛矿太阳能叠层中的电压损失",
+    "abstractZh": "摘要：量化钙钛矿（PVK）吸收层与电荷传输层（TLs）界面处的复合损失对于提升钙钛矿太阳能电池（PSCs）的开路电压至关重要。本文中，我们将双脉冲激发时间分辨微波电导（DPE-TRMC）与漂移-扩散模拟（SIMsalabim）相结合，研究体相复合和界面复合如何主导载流子动力学。通过改变两个连续激光脉冲的延迟时间和通量，可对拟合施加约束，这在引入传输层后尤为关键。通过系统研究裸PVK、双层和三层结构，并在多种测量条件下进行自动化全局拟合，获得了唯一参数集，从而可可视化瞬态载流子密度和复合通量。将该方法应用于PVK（Cs0.05MA0.10FA0.85Pb(I0.97Br0.03)3）与空穴传输层（PTAA）和电子传输层（C60）的界面，我们发现PVK/ETL界面的陷阱密度比HTL/PVK界面高约200倍，并存在优先电子捕获以及不完全电荷提取。因此，与PVK/ETL叠层相比，HTL/PVK叠层的界面复合低十倍、体相复合低四个数量级，表明载流子损失更少。重要的是，模拟能够准确预测准费米能级分裂，将时间分辨数据与相关稳态器件参数联系起来。这项工作为识别PSCs中的损失机制提供了有力框架。"
+  },
+  {
+    "id": "43edbfcd6bb0",
+    "category": "太阳能电池",
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "ACS Energy Letters",
+    "issn": "2380-8195",
+    "impactFactor": 19.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Hole Transport Layer Stack for Monolithic Perovskite-Silicon Tandem Solar Cells",
+    "authors": "The Duong, Viqar Ahmad, Yihui Hou, Wei Wang, Qian Cui, Menglei Xu et al.",
+    "abstract": "Abstract Scalable hole-selective contacts are essential for efficient and stable large-area perovskite−silicon tandem solar cells. Here, we combine sputtered nickel oxide (NiOx) with an evaporated self-assembled-monolayer (SAM, [4-(3,6-dimethyl-9H-carbazol-9-yl)butyl]phosphonic Acid-Me-4PACz) on textured tunnel oxide passivated contact (TOPCon) silicon. Compared with spin-coated Me-4PACz, the evaporated contact exhibits a higher work function and more uniform local current distributions. Integration with a hybrid evaporation/blade-coating perovskite process enables a champion reverse-scan efficiency 27.1% over an active areas of 20 cm2. The tested encapsulated 20 cm2 device with evaporated Me-4PACz also exhibits improved operational stability, retaining over 86% of its initial output after 1000 h, whereas its spin-coated counterpart reaches approximately 80% after 550 h. Testing was conducted under simulated AM1.5G illumination in ambient air at approximately 50 °C and a fixed voltage near the initial maximum power point. These results demonstrate the potential of scalable NiOx/evaporated molecular contacts to improve both efficiency and operational stability in large-area perovskite−TOPCon tandems.",
+    "tags": [
+      "Tandem",
+      "SAM",
+      "Passivation",
+      "Stability"
+    ],
+    "doi": "10.1021/acsenergylett.6c02843",
+    "url": "https://doi.org/10.1021/acsenergylett.6c02843",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "用于单片钙钛矿-硅叠层太阳能电池的空穴传输层叠层",
+    "abstractZh": "可扩展的空穴选择性接触对于高效、稳定的大面积钙钛矿-硅叠层太阳能电池至关重要。在此，我们将溅射氧化镍（NiOx）与蒸发沉积的自组装单分子层（SAM，[4-(3,6-二甲基-9H-咔唑-9-基)丁基]膦酸-Me-4PACz）结合于织构化隧穿氧化层钝化接触（TOPCon）硅上。与旋涂 Me-4PACz 相比，蒸发沉积接触具有更高的功函数和更均匀的局部电流分布。将其与蒸发/刮涂混合钙钛矿工艺集成，可在 20 cm² 有效面积上实现 27.1% 的冠军器件反扫效率。所测试的采用蒸发 Me-4PACz 的封装 20 cm² 器件还表现出改善的运行稳定性，在 1000 h 后保持初始输出的 86% 以上，而旋涂对应器件在 550 h 后约为 80%。测试在模拟 AM1.5G 光照、约 50 °C 的环境空气中、接近初始最大功率点的固定电压下进行。这些结果表明，可扩展的 NiOx/蒸发分子接触有望同时提高大面积钙钛矿-TOPCon 叠层器件的效率和运行稳定性。"
+  },
+  {
+    "id": "4f93151a993e",
+    "category": "太阳能电池",
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "A Mechanistic Approach to Unraveling the Role of ALD‐AlO\n                    <sub>x</sub>\n                    in Perovskite Solar Cell Performance",
+    "authors": "Thi Hue Nguyen, Chittaranjan Das, Asfaw Negash, Pradhi Srivastava, Mayank Kedia, Somayeh Gholipour et al.",
+    "abstract": "ABSTRACT Ultra‐thin atomic layer deposited (ALD) aluminum oxide (AlO x ) is widely implemented as an interfacial passivation layer in perovskite solar cells (PSCs), protecting the perovskite from external stressors such as moisture and oxygen, and from intrinsic instabilities such as halide migration. However, its specific chemical interactions with the adjacent layers are not well understood. We investigated how ALD‐AlO x interacts with the perovskite and 2,2′,7,7′‐tetrakis[N,N‐di(4‐methoxyphenyl)amino]‐9,9′‐spirobifluorene (Spiro‐MeOTAD or Spiro) layer and found that it reduces perovskite surface defects and reacts with fluorine (F) from the lithium bis(trifluoromethanesulfonyl)imide (LiTFSI) dopant in Spiro, forming AlO y F z at the perovskite/Spiro interface. Reducing surface defects in the AlO x ‐modified perovskite film increases the quasi‐Fermi level splitting by 40 meV. Ultimately, reduced surface defects and AlO y F z formation promote charge separation, improving efficiency from 19.89% to 20.73%, open‐circuit voltage ( V OC ) from 1.15 to 1.17 V, and short‐circuit current density ( J SC ) from 21.45 to 22.01 mA cm −2 . Under AM 1.5G illumination at 45 °C and 35% relative humidity, the AlO X ‐modified device retained 91.2% of its initial power output after 943.5 min at a fixed bias of 1.0 V, compared with 15.8% for the control. The multifunctional, scalable, low‐temperature ALD‐AlO x process can support stable interface designs for commercializing both tandem and single‐junction PSCs.",
+    "tags": [
+      "Perovskite Solar",
+      "Tandem",
+      "Passivation"
+    ],
+    "doi": "10.1002/adfm.80061",
+    "url": "https://doi.org/10.1002/adfm.80061",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "从机理角度揭示ALD-AlOₓ在钙钛矿太阳能电池性能中的作用",
+    "abstractZh": "摘要：超薄原子层沉积（ALD）氧化铝（AlOₓ）被广泛用作钙钛矿太阳能电池（PSC）的界面钝化层，可保护钙钛矿免受水分和氧气等外部应力以及卤化物迁移等内禀不稳定性的影响。然而，其与相邻层之间的具体化学相互作用尚不明确。我们研究了ALD-AlOₓ如何与钙钛矿及2,2′,7,7′-四[N,N-二(4-甲氧基苯基)氨基]-9,9′-螺二芴（Spiro-MeOTAD或Spiro）层相互作用，发现其可减少钙钛矿表面缺陷，并与Spiro中双(三氟甲磺酰)亚胺锂（LiTFSI）掺杂剂中的氟（F）反应，在钙钛矿/Spiro界面形成AlOᵧF_z。减少AlOₓ修饰钙钛矿薄膜中的表面缺陷可使准费米能级分裂提高40 meV。最终，表面缺陷减少和AlOᵧF_z形成促进了电荷分离，使效率从19.89%提高到20.73%，开路电压（V_OC）从1.15 V提高到1.17 V，短路电流密度（J_SC）从21.45 mA cm⁻²提高到22.01 mA cm⁻²。在45 °C、35%相对湿度的AM 1.5G光照下，AlOₓ修饰器件在1.0 V固定偏压下经过943.5 min后仍保持初始功率输出的91.2%，而对照组仅为15.8%。这种多功能、可扩展的低温ALD-AlOₓ工艺可为叠层和单结PSC商业化提供稳定的界面设计支持。"
+  },
+  {
+    "id": "d902fcd26a00",
+    "category": "太阳能电池",
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Crystallization‐Coupled Reconstruction of Buried Interfaces in Perovskite/Silicon Tandem Solar Cells",
+    "authors": "Tengteng Yang, Yinyi Ma, Faming Li, Yang Yang, Lin Mao, Yicheng Qian et al.",
+    "abstract": "ABSTRACT Perovskite/silicon tandem solar cells (TSCs) offer a promising route beyond the Shockley‐Queisser limit of single‐junction photovoltaics, yet their efficiency and operational stability remain limited by non‐radiative recombination, energetic mismatch, and ion migration at the buried wide‐bandgap perovskite/hole‐transport‐layer (HTL) interface. Because this interface evolves during rapid crystallization, static pre‐deposited modifiers have limited ability to regulate its formation. Here, a crystallization‐coupled strategy is developed to reconstruct the buried interface during perovskite film formation. Trace ytterbium(III) trifluoromethanesulfonate (Yb(OTf) 3 ) in the precursor regulates the nucleation‐growth sequence and promotes preferential retention of OTf − at the forming buried interface. The resulting interface exhibits reduced structural disorder and deep‐level defects, improved energetic alignment, and suppressed non‐radiative recombination. Optimized monolithic TSCs deliver an open‐circuit voltage of 2.00 V and a power conversion efficiency of 34.35% over an active area of 1.04 cm 2 . Encapsulated devices retain over 90% of their initial efficiency after 1000 h of maximum‐power‐point operation under 1‐sun illumination at 85°C. This crystallization‐coupled approach provides a route to reconstruct dynamically formed buried interfaces for efficient and stable tandem photovoltaics.",
+    "tags": [
+      "Tandem",
+      "Stability"
+    ],
+    "doi": "10.1002/adfm.80244",
+    "url": "https://doi.org/10.1002/adfm.80244",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "钙钛矿/硅叠层太阳能电池中埋底界面的结晶耦合重构",
+    "abstractZh": "摘要：钙钛矿/硅叠层太阳能电池（TSCs）为突破单结光伏的 Shockley-Queisser 极限提供了一条极具前景的途径，但其效率和运行稳定性仍受限于埋底宽带隙钙钛矿/空穴传输层（HTL）界面处的非辐射复合、能级失配和离子迁移。由于该界面在快速结晶过程中不断演化，静态预沉积修饰剂对其形成过程的调控能力有限。本文开发了一种结晶耦合策略，在钙钛矿薄膜形成过程中重构埋底界面。前驱体中的痕量三氟甲磺酸镱(III)（Yb(OTf)3）可调控成核-生长序列，并促进 OTf− 在正在形成的埋底界面处优先富集。所得界面表现出结构无序度和深能级缺陷减少、能级排列改善以及非辐射复合受抑制。优化后的单片 TSCs 在 1.04 cm² 有效面积上实现了 2.00 V 的开路电压和 34.35% 的光电转换效率。封装器件在 85°C、1 个太阳光照下最大功率点运行 1000 h 后仍保持初始效率的 90% 以上。这种结晶耦合方法为重构动态形成的埋底界面、实现高效稳定的叠层光伏器件提供了一条途径。"
   },
   {
     "id": "9130ca0b34de",
@@ -1312,6 +1877,234 @@
     "abstractZh": "柔性钙钛矿太阳能电池（F-PSCs）在便携式和可穿戴能源系统中具有应用前景，但长期机械不稳定性仍是关键瓶颈。除薄膜尺度的裂纹驱动失效外，我们识别出一种级联的晶粒级退化作为主导机制：循环应力在脆弱缺陷处集中，引发裂纹并使其逐渐扩展和加宽。沿裂纹开口发生的晶间挤出与碰撞进一步促使晶粒在两侧接触界面处脱离，最终导致不可逆的结构崩塌。为解决该问题，我们提出一种对称的“笼状限域”设计，在钙钛矿两侧界面处引入超薄弹性体共聚物（SEBS-MA）中间层。该结构通过协同作用将晶粒稳定在位：顶部限域抑制晶粒向上脱离，底部锚定将断裂能从 2.6 J m⁻² 提高至 11.1 J m⁻²，而中间缓冲层通过可逆构象适配在循环后将残余应力从 27.8 MPa 耗散至 1.3 MPa，共同保护钙钛矿吸收层免受机械损伤。所得 F-PSCs 的小面积电池效率为 25.6%，柔性组件效率为 20.6%（孔径面积：13.68 cm²），在湿度暴露下经过 50 000 次弯折循环后仍保持 92.8% 的效率，创造了效率超过 25.5% 的 F-PSCs 的弯折循环耐久性纪录。本工作确立了晶粒保持（而非裂纹抑制）是延长柔性光伏机械寿命的关键。"
   },
   {
+    "id": "a83599dfb1b7",
+    "category": "太阳能电池",
+    "date": "2026-12-14",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Multisite Ligand Binding Enables Defect Passivation for Outdoor‐Stable Perovskite Solar Cells",
+    "authors": "Bingjian Zhu, Cheng Wang, Canyang Wu, Luyao Li, Weicun Chu, Luyao Zhao et al.",
+    "abstract": "ABSTRACT Achieving reliable outdoor operational stability is essential for the commercialization of perovskite solar cells (PSCs), yet maintaining effective defect passivation under dynamically varying operating stresses remains challenging. Here, we report a multisite ligand strategy based on 3,3′‐thiodipropionic acid (TPA) to enhance the resilience of PSCs to outdoor environmental stress. TPA regulates Pb − containing precursor species before crystallization, while residual TPA‐derived O/S interactions provide multisite defect passivation after film formation. The resulting devices achieve power conversion efficiencies (PCE) of 26.55% in the n–i–p architecture and 27.05% in the p–i–n architecture (certification efficiency: 26.8%), together with an efficiency of 21.70% for a p–i–n mini‐module with an active area of 10.04 cm 2 . Unencapsulated devices retain 97.64% of their initial efficiency after 2880 h under ambient conditions, over 90.95% after 1000 h of maximum power point tracking, and 97.46% after 1680 h of storage at 85°C. They further exhibit markedly enhanced outdoor operational stability during a 42‐day field test, demonstrating the effectiveness of the multisite ligand strategy for developing durable PSCs.",
+    "tags": [
+      "Perovskite Solar",
+      "Passivation",
+      "Stability"
+    ],
+    "doi": "10.1002/adma.76118",
+    "url": "https://doi.org/10.1002/adma.76118",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "多位点配体结合实现缺陷钝化以构建户外稳定的钙钛矿太阳能电池",
+    "abstractZh": "摘要：实现可靠的户外运行稳定性对钙钛矿太阳能电池（PSCs）的商业化至关重要，但在动态变化的工作应力下保持有效的缺陷钝化仍具挑战性。本文报道了一种基于3,3′-硫代二丙酸（TPA）的多位点配体策略，以增强PSCs对户外环境应力的耐受性。TPA在结晶前调控含Pb前驱体物种，而残留的TPA衍生O/S相互作用在成膜后提供多位点缺陷钝化。所得器件在n–i–p结构中实现了26.55%的光电转换效率（PCE），在p–i–n结构中达到27.05%（认证效率：26.8%），同时活性面积为10.04 cm²的p–i–n微型组件效率达到21.70%。未封装器件在环境条件下经过2880 h后仍保持初始效率的97.64%，在最大功率点跟踪1000 h后保持超过90.95%，在85°C下储存1680 h后保持97.46%。在为期42天的实地测试中，器件进一步展现出显著增强的户外运行稳定性，证明了多位点配体策略在开发耐久PSCs方面的有效性。"
+  },
+  {
+    "id": "852f18f472af",
+    "category": "太阳能电池",
+    "date": "2026-12-14",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Advanced Energy Materials",
+    "issn": "1614-6832",
+    "impactFactor": 22.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Lattice Reinforcement‐Mediated Ion Anchoring Toward Thermally Robust Perovskite Solar Cells and Modules",
+    "authors": "Haiying Zheng, Renyi You, Guozhen Liu, Yilin Gao, Bingying Xu, Shimin Liu et al.",
+    "abstract": "ABSTRACT Perovskite solar cells (PSCs) are plagued by intrinsic ion migration behavior, which triggers lattice structural instability and the formation of various charged defects, thereby severely compromising their operational stability under coupled thermal and light stresses. Herein, we propose a molecular modification strategy utilizing L‐histidine hydrochloride (L‐His·HCl) as a multifunctional spacer cation to construct a mixed‐dimensional (MD) perovskite structure. Distinct from conventional spacer cations, L‐His possesses unique imidazole side chains along with amine and carboxyl functional groups, which can form a synergistic bonding network consisting of coordinate covalent bonds and hydrogen bonds. Such multifunctional interfacial and lattice bonding significantly increases the activation energy for ion migration, as systematically verified by temperature‐dependent conductivity measurements and density functional theory (DFT) calculations, which effectively restrains the migration of mobile ions within the perovskite lattice. As a result, the L‐His‐modified PSCs delivered a champion power conversion efficiency (PCE) of 26.60% (certified 26.28%), with the strategy scalable to 65 cm 2 modules achieving the PCE of 22.55% (certified 21.90%). Remarkably, the unencapsulated devices maintain 90% of initial PCE after 2000 h at 85°C and 88% after 2100 h of maximum‐power‐point tracking, while the unencapsulated modules retain 90% after 1400 h under identical thermal stress.",
+    "tags": [
+      "Perovskite Solar",
+      "Stability"
+    ],
+    "doi": "10.1002/aenm.71965",
+    "url": "https://doi.org/10.1002/aenm.71965",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "晶格强化介导的离子锚定实现热稳健钙钛矿太阳能电池及组件",
+    "abstractZh": "摘要：钙钛矿太阳能电池（PSCs）受限于本征离子迁移行为，该行为会引发晶格结构不稳定并形成多种带电缺陷，从而严重损害其在热与光耦合应力下的运行稳定性。在此，我们提出一种分子修饰策略，利用L-组氨酸盐酸盐（L-His·HCl）作为多功能间隔阳离子构建混合维度（MD）钙钛矿结构。与传统间隔阳离子不同，L-His具有独特的咪唑侧链以及胺基和羧基官能团，可形成由配位共价键和氢键组成的协同键合网络。这种多功能界面与晶格键合显著提高了离子迁移活化能，并通过变温电导测量和密度泛函理论（DFT）计算得到系统验证，从而有效抑制钙钛矿晶格内可移动离子的迁移。因此，L-His修饰的PSCs实现了26.60%的最高功率转换效率（PCE）（认证26.28%），该策略可扩展至65 cm²组件，实现22.55%的PCE（认证21.90%）。值得注意的是，未封装器件在85°C下经过2000 h后仍保持初始PCE的90%，在最大功率点跟踪2100 h后保持88%；而未封装组件在相同热应力下经过1400 h后仍保持90%。"
+  },
+  {
+    "id": "7cd60b8d8359",
+    "category": "太阳能电池",
+    "date": "2026-12-14",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Semi‐Transparent Organic Photovoltaics for Smart Agriculture: Spectral Engineering, Bio‐Based Electronics, and System Integration",
+    "authors": "Linghui Qi, Liujia Fan, Chenxi He, Yu Xiao, Shanyu Cui, Vakhobjon Kuvondikov et al.",
+    "abstract": "ABSTRACT The growing demand for sustainable food production has prompted increasing interest in integrating renewable energy and environmentally friendly electronics into agricultural systems. This review examines recent progress in semi‐transparent organic photovoltaics (ST‐OPVs), biomass‐derived electronics, and their integration into smart agriculture under the concept of “From Nature, Back to Nature.” First, we discuss spectral engineering strategies for ST‐OPVs that enable electricity generation while maintaining sufficient light transmission for crop photosynthesis, with particular emphasis on balancing photovoltaic performance and plant growth. We then review the use of biomass‐derived materials in biodegradable sensors and other electronic devices, highlighting their potential to reduce electronic waste and improve resource utilization. Furthermore, we examine how ST‐OPVs can be integrated with sensors, the Internet of Things, and artificial intelligence to support greenhouse environmental monitoring and agricultural management. Representative greenhouse applications are discussed to assess the practical potential and current limitations of these technologies. Finally, we outline the remaining challenges in device stability, material sustainability, and system integration, and discuss future directions for developing energy self‐sufficient and environmentally sustainable agricultural systems.",
+    "tags": [
+      "OPV"
+    ],
+    "doi": "10.1002/adfm.80219",
+    "url": "https://doi.org/10.1002/adfm.80219",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "面向智慧农业的半透明有机光伏：光谱工程、生物基电子器件与系统集成",
+    "abstractZh": "摘要：对可持续粮食生产日益增长的需求，推动了将可再生能源和环境友好型电子器件融入农业系统的研究兴趣不断上升。本综述在“源于自然，回归自然”的理念下，考察了半透明有机光伏（ST-OPV）、生物质衍生电子器件及其在智慧农业中集成应用的最新进展。首先，我们讨论了ST-OPV的光谱工程策略，这些策略能够在发电的同时保持足够的透光率以供作物光合作用，并特别强调光伏性能与植物生长之间的平衡。随后，我们综述了生物质衍生材料在可生物降解传感器及其他电子器件中的应用，重点介绍了其在减少电子废弃物和提高资源利用率方面的潜力。此外，我们探讨了ST-OPV如何与传感器、物联网和人工智能集成，以支持温室环境监测和农业管理。文中讨论了代表性的温室应用，以评估这些技术的实际潜力和当前局限性。最后，我们概述了器件稳定性、材料可持续性和系统集成方面仍存在的挑战，并讨论了开发能源自给且环境可持续农业系统的未来方向。"
+  },
+  {
+    "id": "b4559ee07bd6",
+    "category": "LED",
+    "date": "2026-12-14",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "Applied Physics Letters",
+    "issn": "0003-6951",
+    "impactFactor": 3.5,
+    "ifEstimated": false,
+    "quartile": "Q2",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Mini-band assisted three-dimensional hole injection via MIS-based p-type contact on rod-shaped p-Al0.70Ga0.30N/Al0.82Ga0.18N superlattice to increase WPE for 258 nm DUV LEDs",
+    "authors": "Aixin Sun, Xuliang Wei, Chunshuang Chu, Shun Wan, Kangkai Tian, Yonghui Zhang et al.",
+    "abstract": "In this work, we propose and fabricate a three-dimensional hole injection structure by making metal/thin low-k insulator/semiconductor (MIS) on rodded p-Al0.70Ga0.30N/Al0.82Ga0.18N superlattice sidewalls for 258-nm deep-ultraviolet light-emitting diodes. The sidewall MIS structure and the mini-bands in the p-Al0.70Ga0.30N/Al0.82Ga0.18N superlattice reduce the barrier height to 1.659 eV for holes at the superlattice/Ni/Au interface. The rodded structure also increases the average light extraction efficiency (LEE) to ∼4.21% because the partial removal of the p-AlGaN region with low Al composition significantly enhances the LEE for the transverse-electric-polarized light. As a result, our study demonstrates that the proposed structure enhances the optical power density by 31.77% and the wall-plug efficiency by 56.96% at the current density of 57 A/cm2.",
+    "tags": [],
+    "doi": "10.1063/5.0361862",
+    "url": "https://doi.org/10.1063/5.0361862",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "基于MIS p型接触的微带辅助三维空穴注入：在棒状p-Al0.70Ga0.30N/Al0.82Ga0.18N超晶格上提高258 nm DUV LED的WPE",
+    "abstractZh": "本研究提出并制备了一种三维空穴注入结构，通过在棒状p-Al0.70Ga0.30N/Al0.82Ga0.18N超晶格侧壁构建金属/薄低k绝缘体/半导体（MIS）结构，用于258 nm深紫外发光二极管。侧壁MIS结构与p-Al0.70Ga0.30N/Al0.82Ga0.18N超晶格中的微带将超晶格/Ni/Au界面的空穴势垒高度降低至1.659 eV。棒状结构还使平均光提取效率（LEE）提高至约4.21%，因为部分去除低Al组分的p-AlGaN区域显著增强了横电偏振光的LEE。结果表明，在57 A/cm2的电流密度下，所提出的结构使光功率密度提高了31.77%，壁插效率提高了56.96%。"
+  },
+  {
+    "id": "cfdc8acad079",
+    "category": "LED",
+    "date": "2026-12-14",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "AIP Publishing",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Mini-band assisted three-dimensional hole injection via MIS-based p-type contact on rod-shaped p-Al0.70Ga0.30N/Al0.82Ga0.18N superlattice to increase WPE for 258 nm DUV LEDs",
+    "authors": "Chunshuang Chu, Xiao Wei Sun, Yonghui Zhang, Shun Wan, Aixin Sun, Zihui Zhang et al.",
+    "abstract": "In this work, we propose and fabricate a three-dimensional hole injection structure by making metal/thin low-k insulator/semiconductor (MIS) on rodded p-Al0.70Ga0.30N/Al0.82Ga0.18N superlattice sidewalls for 258-nm deep-ultraviolet light-emitting diodes (DUV LEDs). The sidewall MIS structure and the mini-bands in the p-Al0.70Ga0.30N/Al0.82Ga0.18N superlattice reduce the barrier height to 1.659 eV for holes at the superlattice/Ni/Au interface. The rodded structure also increases the average LEE to ~4.21% because the partial removal of the p-AlGaN region with low Al composition significantly enhances the LEE for the TE-polarized light. As a result, our study demonstrates that the proposed structure enhances the optical power density by 31.77% and the wall-plug efficiency (WPE) by 56.96% at the current density of 57 A/cm2.",
+    "tags": [],
+    "doi": "10.60893/figshare.apl.c.8881465",
+    "url": "https://doi.org/10.60893/figshare.apl.c.8881465",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "通过棒状p-Al0.70Ga0.30N/Al0.82Ga0.18N超晶格上的MIS基p型接触实现微带辅助的三维空穴注入以提高258 nm DUV LED的WPE",
+    "abstractZh": "在本工作中，我们针对258 nm深紫外发光二极管（DUV LED），通过在棒状p-Al0.70Ga0.30N/Al0.82Ga0.18N超晶格侧壁上制备金属/薄低k绝缘体/半导体（MIS）结构，提出并制备了一种三维空穴注入结构。侧壁MIS结构以及p-Al0.70Ga0.30N/Al0.82Ga0.18N超晶格中的微带将超晶格/Ni/Au界面处空穴的势垒高度降低至1.659 eV。棒状结构还将平均LEE提高至约4.21%，因为部分去除低Al组分的p-AlGaN区域显著增强了TE偏振光的LEE。结果表明，在57 A/cm2的电流密度下，所提出的结构使光功率密度提高了31.77%，并使电光转换效率（WPE）提高了56.96%。"
+  },
+  {
+    "id": "6a8138cfd643",
+    "category": "其他前沿",
+    "date": "2026-12-14",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "AIP Publishing",
+    "issn": "",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Supplement",
+    "authors": "Aixin Sun, Xuliang Wei, Chunshuang Chu, Shun Wan, Kangkai Tian, Yonghui Zhang et al.",
+    "abstract": "FDTD simulation models",
+    "tags": [],
+    "doi": "10.60893/figshare.apl.35191903",
+    "url": "https://doi.org/10.60893/figshare.apl.35191903",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "补充材料",
+    "abstractZh": "FDTD 仿真模型"
+  },
+  {
+    "id": "aeba8c1c0dbc",
+    "category": "LED",
+    "date": "2026-12-14",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "arXiv Preprint",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": true,
+    "groups": [],
+    "title": "Near-universal acceleration factors and orthogonal stability tests for Perovskite Optoelectronics",
+    "authors": "Pradeep R. Nair",
+    "abstract": "Operational lifetime, an important performance metric of perovskite light emitting diodes (PeLEDs), is usually estimated through accelerated tests under various luminances. Multiple experiments indicate that the corresponding acceleration factor ($m$) is nearly universal with $1.5<m<2.0$. However, the physical origins of this scaling exponent are yet to be elucidated and hence the existing accelerated tests are not equipped to explore parameteric degradation and long-term stability. Here, we develop a predictive model for the time dependent evolution of luminance under constant current stress. The model establishes the fundamental nature of the luminance scaling laws and anticipates the near-universal acceleration factors reported in literature. Our results indicate that bimolecular recombination limited operation is key to improve both luminance and operational lifetime. In addition, we identify a set of orthogonal accelerated tests for independent, non-ambiguous exploration of the temporal evolution of key material and device parameters that contributes to the long-term performance degradation in PeLEDs and perovskite solar cells.",
+    "tags": [
+      "PeLED",
+      "Perovskite Solar",
+      "Stability"
+    ],
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.21500v1",
+    "sources": [
+      "arxiv"
+    ],
+    "titleZh": "钙钛矿光电子器件的近普适加速因子与正交稳定性测试",
+    "abstractZh": "工作寿命是钙钛矿发光二极管（PeLEDs）的重要性能指标，通常通过不同亮度下的加速测试进行估算。多项实验表明，相应的加速因子（$m$）几乎是普适的，满足 $1.5<m<2.0$。然而，这种标度指数的物理起源尚未阐明，因此现有加速测试无法用于探索参数退化与长期稳定性。在此，我们建立了一个预测模型，用于描述恒流应力下亮度随时间演化的规律。该模型确立了亮度标度律的基本性质，并预测了文献中报道的近普适加速因子。我们的结果表明，双分子复合受限的工作模式是同时提高亮度和工作寿命的关键。此外，我们确定了一组正交加速测试，用于独立、明确地探索关键材料和器件参数的时间演化，这些参数会导致 PeLEDs 和钙钛矿太阳能电池长期性能退化。"
+  },
+  {
+    "id": "44327e628b19",
+    "category": "太阳能电池",
+    "date": "2026-12-13",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "arXiv Preprint",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": true,
+    "groups": [],
+    "title": "Computational Insights into Rb2AgBiBr6/FASnI3 Dual-Absorber Perovskite Solar Cells for Efficient Lead-Free Photovoltaics",
+    "authors": "Abdullah Saleh, Md Bin Yeamin, Md Tashfiq Bin Kashem",
+    "abstract": "The development of efficient lead-free perovskite solar cells remains challenging owing to the limited spectral utilization of inorganic double perovskites and the unfavorable recombination and stability characteristics of tin-based perovskites. Here, a dual-absorber architecture integrating rubidium silver bismuth bromide (Rb2AgBiBr6) and formamidinium tin iodide (FASnI3) within a common junction is investigated to exploit their complementary optoelectronic properties. A physics-based numerical framework implemented in Silvaco ATLAS is employed to elucidate the interplay between optical absorption, carrier transport, and recombination. Incorporating FASnI3 beneath Rb2AgBiBr6 broadens the spectral response, increasing the short-circuit current density from 10.0 to 30.42 mA cm-2 and the power conversion efficiency (PCE) from 9.27% to 26.22%, despite a reduction in photovoltage. Systematic parametric investigations reveal that a thinner Rb2AgBiBr6 layer combined with a thicker FASnI3 layer and low acceptor concentrations favors efficient carrier collection. Bulk recombination within FASnI3 and interfacial recombination at the Rb2AgBiBr6/FASnI3 and FASnI3/Cu2O junctions are identified as the dominant recombination-related constraints. With optimized material and device parameters, the proposed architecture achieves a predicted open-circuit voltage of 1.086 V, short-circuit current density of 32.05 mA cm-2, fill factor of 85.21%, and PCE of 29.65% under standard operating conditions. Beyond efficiency optimization, this work establishes design guidelines for integrating inorganic double perovskites with tin-based absorbers, identifying critical material and interfacial requirements for experimental realization and opening avenues for combined spectral management and interface engineering in lead-free perovskite photovoltaics.",
+    "tags": [
+      "Perovskite Solar"
+    ],
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.21042v1",
+    "sources": [
+      "arxiv"
+    ],
+    "titleZh": "面向高效无铅光伏的Rb2AgBiBr6/FASnI3双吸收层钙钛矿太阳能电池计算研究",
+    "abstractZh": "由于无机双钙钛矿的光谱利用有限，以及锡基钙钛矿存在不利的复合与稳定性特征，高效无铅钙钛矿太阳能电池的发展仍具挑战。本文研究了一种在同一结中集成溴化铷银铋（Rb2AgBiBr6）与甲脒锡碘（FASnI3）的双吸收层结构，以利用二者互补的光电性质。采用基于物理的Silvaco ATLAS数值框架，阐明光吸收、载流子输运与复合之间的相互作用。在Rb2AgBiBr6下方引入FASnI3可拓宽光谱响应，使短路电流密度从10.0提高至30.42 mA cm-2，功率转换效率（PCE）从9.27%提高至26.22%，尽管光电压有所降低。系统参数研究表明，较薄的Rb2AgBiBr6层与较厚的FASnI3层以及低受主浓度有利于高效载流子收集。FASnI3中的体复合以及Rb2AgBiBr6/FASnI3和FASnI3/Cu2O界面的界面复合被确定为与复合相关的主要限制因素。通过优化材料和器件参数，所提出结构在标准工作条件下预测的开路电压为1.086 V、短路电流密度为32.05 mA cm-2、填充因子为85.21%、PCE为29.65%。除效率优化外，本工作还建立了将无机双钙钛矿与锡基吸收层集成的设计准则，明确了实验实现所需的关键材料和界面要求，并为无铅钙钛矿光伏中的光谱管理与界面工程协同开辟了途径。"
+  },
+  {
     "id": "b8d42417c0db",
     "category": "太阳能电池",
     "date": "2026-12-12",
@@ -1338,6 +2131,65 @@
     ],
     "titleZh": "钙钛矿光伏中成核与晶体生长的时域调控",
     "abstractZh": "摘要：控制成核与晶体生长是钙钛矿薄膜形成的核心，但在溶剂去除过程中，这两个阶段仍难以分别调控。本文提出一种真空辅助时域非平衡结晶（TDC）策略，通过压力-时间程序来调控溶剂萃取过程。快速的初始萃取在高过饱和度下诱导爆发式成核，随后采用缓和萃取以实现可控的晶体生长。这种非对称结晶路径改善了薄膜质量，并将平均光致发光寿命延长至8.05 μs。所制备的反式钙钛矿太阳能电池获得26.87%的最高PCE，在5 × 5 cm2衬底上实现均匀薄膜沉积，迷你组件（有效面积12.6 cm2）效率达23.48%。器件在连续一个太阳等效光强MPP跟踪1000 h后仍保持初始效率的91.6%。本工作确立了溶剂萃取的压力-时间程序化调控作为一种可规模化策略，用于实现高性能且耐久的钙钛矿光伏。"
+  },
+  {
+    "id": "a652d096c355",
+    "category": "其他前沿",
+    "date": "2026-12-12",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "arXiv",
+    "issn": "2331-8422",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": true,
+    "groups": [
+      {
+        "groupId": "mit",
+        "name": "MIT（Bawendi/Bulović）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Broadband Acoustic Transducer on a Fabric Substrate",
+    "authors": "Tong Dang, Mark Rau, Jeffrey H. Lang, Vladimir Bulović",
+    "abstract": "We demonstrate a mechanically flexible acoustic transducer comprised of a piezoelectric polyvinylidene fluoride (PVDF) film laminated onto Dyneema composite fabric, forming a paper-thin, fabric-like device of $100~\\mathrm{cm}^2$ in area, which operates effectively as both a loudspeaker and a microphone across the audible and ultrasonic frequencies. In contrast to thin-film speakers demonstrated to date, which optimize performance by focusing almost exclusively on engineering the active piezoelectric layer itself, here we show that comparable or superior performance can be obtained without any modification to the piezoelectric component, but by instead engineering the passive supporting substrate. This substrate-centric design suggests a simple and rapidly scalable route to producing large-area, lightweight acoustic devices for wearable electronics, soft robotics, and immersive audio.",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.19544",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "基于织物基底的宽带声学换能器",
+    "abstractZh": "我们展示了一种机械柔性声学换能器，由压电聚偏氟乙烯（PVDF）薄膜层压到Dyneema复合织物上构成，形成面积达100 cm²、薄如纸张且类似织物的器件，可在可听频段和超音频段有效用作扬声器和麦克风。与迄今已展示的薄膜扬声器不同——这些扬声器几乎仅通过优化压电活性层本身来提升性能——我们在此表明，无需对压电组件进行任何改性，而是通过对被动支撑基底进行工程化设计，即可获得相当或更优的性能。这种以基底为中心的设计为制备大面积、轻量化声学器件提供了一条简单且可快速扩展的途径，适用于可穿戴电子设备、软体机器人和沉浸式音频。"
+  },
+  {
+    "id": "79206377584f",
+    "category": "太阳能电池",
+    "date": "2026-12-12",
+    "fetchedAt": "2026-12-15T23:52:52+08:00",
+    "journal": "arXiv Preprint",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": true,
+    "groups": [],
+    "title": "Linking Ionic Redistribution to Efficiency and Short-Circuit Current in Fast and Stabilized Current-Voltage Scans of Perovskite Solar Cells",
+    "authors": "Shudi Jiao, Zhaosheng Xia, Xingang Ren, Wei E. I. Sha",
+    "abstract": "In perovskite solar cells, the difference in power conversion efficiency ($Δ$PCE) or short-circuit current ($ΔJ_\\mathrm{sc}$) between fast and stabilized $J-V$ scans is commonly used to estimate the ionic loss. However, the relationship between this ionic loss and the corresponding ionic state is not well understood, and the different behavior of $Δ$PCE and $ΔJ_\\mathrm{sc}$ remains unexplained. In this work, drift-diffusion simulations show that the two differences are read in different ionic states, which are described by the average ionic displacement. $Δ$PCE is read close to the ion-free state and contains an ionic gain of the fast scan, whereas $ΔJ_\\mathrm{sc}$ contains only the loss at short circuit, where the ions screen the potential drop across the perovskite. With a fixed device configuration, a higher ion density strengthens the screening and increases $ΔJ_\\mathrm{sc}$, whereas $Δ$PCE increases mainly through the gain of the fast scan. With a fixed ion density, a larger transport-layer (TL) capacitance leads to a larger potential drop across the perovskite although more ions redistribute, so that both differences almost vanish. In contrast, a higher interface recombination strongly amplifies $ΔJ_\\mathrm{sc}$ although the ionic state is unchanged, and turns the gain in stabilized efficiency relative to the ion-free reference into a loss. Overall, the ionic loss is determined by the potential drop remaining across the perovskite after screening. Comparisons across devices or during aging must account for how TL capacitance affects ionic screening and how interface recombination affects the resulting current loss.",
+    "tags": [
+      "Perovskite Solar"
+    ],
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.19639v1",
+    "sources": [
+      "arxiv"
+    ],
+    "titleZh": "将离子再分布与钙钛矿太阳能电池快速及稳态电流-电压扫描中的效率和短路电流联系起来",
+    "abstractZh": "在钙钛矿太阳能电池中，快速与稳态 J-V 扫描之间的功率转换效率差（ΔPCE）或短路电流差（ΔJsc）常被用于评估离子损失。然而，这种离子损失与相应离子态之间的关系尚未得到充分理解，ΔPCE 与 ΔJsc 的不同行为也仍缺乏解释。本工作通过漂移-扩散模拟表明，这两个差值是在不同的离子态下读取的，而这些离子态可由平均离子位移描述。ΔPCE 在接近无离子态时读取，并包含快速扫描的离子增益；而 ΔJsc 仅包含短路条件下的损失，此时离子屏蔽了钙钛矿层上的电势降。在固定器件构型下，更高的离子密度会增强屏蔽并增大 ΔJsc，而 ΔPCE 则主要通过快速扫描的增益而增大。在固定离子密度下，更大的传输层（TL）电容会导致钙钛矿层上更大的电势降，尽管有更多离子发生再分布，因此这两个差值几乎消失。相反，更高的界面复合会显著放大 ΔJsc，尽管离子态未发生变化，并使相对于无离子参考的稳态效率增益转变为损失。总体而言，离子损失由屏蔽后仍保留在钙钛矿层上的电势降决定。在不同器件之间或老化过程中进行比较时，必须考虑 TL 电容如何影响离子屏蔽，以及界面复合如何影响由此产生的电流损失。"
   },
   {
     "id": "c9b3b9efb068",
@@ -11621,68 +12473,5 @@
     ],
     "titleZh": "通过光学取向探测甲基铵碘化铅钙钛矿晶体中电子和空穴与原子核的超精细相互作用",
     "abstractZh": "研究了圆偏振光对MAPbI3单晶中电子和空穴自旋的光学取向。分别在横向和纵向磁场中测量的Hanle效应和偏振恢复效应表明，与核自旋的超精细相互作用是决定低温下载流子自旋动力学的主要因素。评估了载流子局域体积内核自旋涨落的参数。通过作用于电子的Overhauser场达到5 mT、作用于空穴的Overhauser场达到−30 mT，证实了核自旋的动态极化。"
-  },
-  {
-    "id": "d66c4c6f5c0d",
-    "category": "其他前沿",
-    "date": "2026-06-17",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Sensors and Actuators B Chemical",
-    "issn": "0925-4005",
-    "impactFactor": 8.7,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "sustech",
-        "name": "南方科技大学（孙小卫/陈树明）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "A probability-based unified Model of FRET and NSET for highly sensitive cisplatin detection using DNA-functionalized Au-Ag alloy nanoparticles",
-    "authors": "Xinjun Chen, L Wang, Junyu Wei, Chenlong Xue, Shuiqing He, Guoying Liu et al.",
-    "abstract": "",
-    "tags": [],
-    "doi": "10.1016/j.snb.2026.140361",
-    "url": "https://doi.org/10.1016/j.snb.2026.140361",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "基于概率的FRET与NSET统一模型：利用DNA功能化Au-Ag合金纳米颗粒实现高灵敏顺铂检测"
-  },
-  {
-    "id": "52e33b18fb3e",
-    "category": "其他前沿",
-    "date": "2026-06-17",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "ACS Applied Nano Materials",
-    "issn": "2574-0970",
-    "impactFactor": 6.2,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "bjtu",
-        "name": "北京交通大学（唐爱伟/滕枫）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "V Doped Nanostructured MnO 2 Electrodes for Asymmetric Supercapacitors",
-    "authors": "Yuanyi Liu, Hao Wang, Zhenghang Tian, Z Liu, Peng Hu, Feng Teng et al.",
-    "abstract": "Manganese dioxide (MnO 2 ) has emerged as a highly promising supercapacitor electrode material due to its high theoretical specific capacitance, low cost, and excellent capacity retention and stability stemming from its multiple redox states. However, its inherently low electrical conductivity severely limits rapid charge transport, resulting in practical capacities significantly below theoretical values. To overcome this problem, this study successfully grew vanadium(V)─doped MnO 2 composites on carbon cloth (CC) via a simple one-step hydrothermal method, achieving a mass loading as high as 11.5 mg/cm 2 . The introduction of V effectively modulates the nanoscale morphology and microstructure of MnO 2, converting the original nanonetwork into distinctive three-dimensional nanospheres structure. At a V doping concentration of 0.5 mmol, the prepared V 0.5 -MnO 2 /CC composite electrode exhibits outstanding electrochemical performance: a surface capacitance as high as 3.99 F/cm 2 at a current density of 1 mA/cm 2, coupled with exceptional cycling stability. The asymmetric supercapacitor (ASC) device achieved a high energy density of 0.5298 mWh/cm 2 at a power density of 1.5643 mW/cm 2 . This work offers a feasible route to construct high-loading and high-performance manganese-based electrodes via nanoscale cation doping engineering, which are well applicable to asymmetric supercapacitors serving wearable electronics and portable energy storage.",
-    "tags": [
-      "Flexible"
-    ],
-    "doi": "10.1021/acsanm.6c01648",
-    "url": "https://doi.org/10.1021/acsanm.6c01648",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "钒掺杂纳米结构MnO₂电极用于非对称超级电容器",
-    "abstractZh": "二氧化锰（MnO₂）因其高理论比电容、低成本以及源于多氧化态的优秀容量保持率和稳定性，已成为极具前景的超级电容器电极材料。然而，其本征电导率较低严重限制了快速电荷传输，导致实际容量显著低于理论值。为解决该问题，本研究通过简单的一步水热法在碳布（CC）上成功生长了钒（V）掺杂MnO₂复合材料，质量负载量高达11.5 mg/cm²。V的引入有效调控了MnO₂的纳米尺度形貌与微观结构，将原始纳米网络转变为独特的三维纳米球结构。当V掺杂浓度为0.5 mmol时，所制备的V₀.₅-MnO₂/CC复合电极表现出优异的电化学性能：在1 mA/cm²电流密度下面积电容高达3.99 F/cm²，并具有优异的循环稳定性。该非对称超级电容器（ASC）器件在1.5643 mW/cm²功率密度下实现了0.5298 mWh/cm²的高能量密度。本工作为通过纳米尺度阳离子掺杂工程构建高负载、高性能锰基电极提供了一条可行途径，这类电极非常适用于面向可穿戴电子和便携式储能的非对称超级电容器。"
   }
 ]
