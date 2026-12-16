@@ -889,6 +889,32 @@
     "abstractZh": "碳基钙钛矿太阳能电池因其低成本和运行稳定性而在商业化应用中极具前景。然而，钙钛矿/碳界面处的界面缺陷和能级失配严重限制了器件性能。本文中，我们在甲基铵碘化铅表面数值构建了二维Ruddlesden-Popper钙钛矿层，以形成混合维度钙钛矿太阳能电池。采用混合维度吸收层的电池可有效影响光生载流子收集，并优化钙钛矿/碳界面的能级排列，从而使所有光伏参数均得到提升。Ruddlesden-Popper钙钛矿通过增强光电流收集来改善器件性能，同时伴随额外的可见光吸收和背界面能级结构的改变。利用一维太阳能电池电容模拟器，我们实现了有序的能级排列、低能垒和有效载流子传输，使碳基钙钛矿太阳能电池在两种异质界面处界面缺陷密度均为10^11 cm^-2时实现23.75%的效率。这种维度工程方法为进一步提升可规模化高效钙钛矿器件的性能提供了有前景的途径。"
   },
   {
+    "id": "8c9083b11145",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-16T17:40:46+08:00",
+    "journal": "RSC Advances",
+    "issn": "2046-2069",
+    "impactFactor": 7.1,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Diagnosing degradation mechanisms in lead-free RbSn 0.5 Ge 0.5 I 3 perovskite solar cells using temperature- and light-dependent open-circuit voltage measurements with interpretable machine learning",
+    "authors": "Nabanita Sarker, Hafiz Imtiaz",
+    "abstract": "A classifier trained on about 35 000 SCAPS-1D simulations identifies which of six loss mechanisms limit a lead-free perovskite cell from temperature- and light-dependent V OC (macro-F1 0.938 vs. 0.687 for physics rules).",
+    "tags": [
+      "Perovskite Solar"
+    ],
+    "doi": "10.1039/d6ra11136j",
+    "url": "https://doi.org/10.1039/d6ra11136j",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "利用可解释机器学习结合温度和光强依赖的开路电压测量诊断无铅RbSn0.5Ge0.5I3钙钛矿太阳能电池的降解机制",
+    "abstractZh": "基于约35,000次SCAPS-1D模拟训练的分类器，可通过温度和光强依赖的VOC测量识别六种损失机制中哪一种限制了无铅钙钛矿电池（macro-F1为0.938，而物理规则为0.687）。"
+  },
+  {
     "id": "9385537517a5",
     "category": "太阳能电池",
     "date": "2027-01-01",
@@ -1533,6 +1559,32 @@
     "abstractZh": "TFMSA添加剂通过多重相互作用钝化钙钛矿缺陷，从而在宽带隙（1.75 eV）PSC中实现高PCE。采用150 nm厚钙钛矿层的1 cm²半透明器件实现了5.43%的高LUE。"
   },
   {
+    "id": "182a0da0ab05",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-16T17:40:46+08:00",
+    "journal": "EES Solar",
+    "issn": "3033-4063",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Mixed ionic-electronic conduction and electrochemical doping in FAPbI 3 perovskite solar cells",
+    "authors": "Gerrit Boschloo",
+    "abstract": "Impedance spectrum of a perovskite solar cell and its equivalent circuit, showing mixed ionic-electronic conduction.",
+    "tags": [
+      "Perovskite Solar"
+    ],
+    "doi": "10.1039/d6el00227g",
+    "url": "https://doi.org/10.1039/d6el00227g",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "FAPbI3 钙钛矿太阳能电池中的混合离子-电子传导与电化学掺杂",
+    "abstractZh": "钙钛矿太阳能电池的阻抗谱及其等效电路，展示了混合离子-电子传导。"
+  },
+  {
     "id": "5f24b79dffd3",
     "category": "太阳能电池",
     "date": "2026-12-30",
@@ -1583,6 +1635,37 @@
     "abstractZh": "本研究评估了来自双孢蘑菇[Portobello品种]的天然提取物作为染料敏化太阳能电池[DSSCs]光敏剂的光电化学性能。采用介孔TiO2制备光阳极，并对活性炭对电极进行催化热活化。在自然太阳辐照[930 W/m]下的光电表征表明，DOPA-黑色素发色团促进了有效的电荷注入。原型器件实现了最高开路电压[Voc]为34.2 mV、填充因子[FF]为0.454，以及总功率转换效率[η]为0.0374%。这些结果证实了粗真菌生物质用于可持续光电器件的稳定性和技术可行性，并为未纯化生物敏化剂设定了实验基线。"
   },
   {
+    "id": "e72bc1154b7d",
+    "category": "其他前沿",
+    "date": "2026-12-16",
+    "fetchedAt": "2026-12-16T17:40:46+08:00",
+    "journal": "CHIMIA International Journal for Chemistry",
+    "issn": "0009-4293",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "A Home for the Vibrant Interdisciplinary Materials Chemistry Community in Switzerland",
+    "authors": "Simon Christian Boehme, Jovana V. Milić, Maksym V. Kovalenko",
+    "abstract": "The recently established Swiss Chemical Society (SCS) Division of Materials Chemistry (MatChem) strengthens the Swiss materials chemistry community and fosters interdisciplinary scientific exchange across Switzerland and beyond. It provides a platform for connecting researchers across disciplines and career stages. This article highlights recent developments and activities, including scientific events, community initiatives, and special contributions, and offers perspectives on future directions. Particular attention is given to emerging opportunities for scientific exchange, collaboration, and community engagement, inviting researchers from academia and industry to contribute to the continued development.",
+    "tags": [],
+    "doi": "10.2533/chimia.2026.857",
+    "url": "https://doi.org/10.2533/chimia.2026.857",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "瑞士充满活力的跨学科材料化学社区之家",
+    "abstractZh": "新近成立的瑞士化学会（SCS）材料化学分会（MatChem）壮大了瑞士材料化学社区，并促进了瑞士境内外跨学科科学交流。该分会为连接不同学科和职业阶段的研究人员提供了平台。本文重点介绍近期发展与活动，包括学术活动、社区倡议和特别贡献，并对未来方向提出展望。文章尤其关注科学交流、合作和社区参与方面的新兴机遇，诚邀学术界和产业界的研究人员为持续发展作出贡献。"
+  },
+  {
     "id": "97640398f30b",
     "category": "太阳能电池",
     "date": "2026-12-15",
@@ -1609,6 +1692,37 @@
     ],
     "titleZh": "用于高效钙钛矿光伏中同步实现分子堆积与界面工程的集成化自组装单分子层分子设计",
     "abstractZh": "摘要：自组装单分子层（SAMs）已成为倒置钙钛矿太阳能电池（PSCs）中具有变革性的空穴选择性接触层，然而其大芳香骨架在埋底钙钛矿界面处的相互作用有限，导致接触脆弱并引发界面非辐射复合。尽管已探索了与烷基铵盐的共组装/共吸附策略，但在分子相容性、无序诱导的SAM堆积破坏以及批次间重现性方面仍存在关键瓶颈。本文报道了一种集成化分子设计，可调和SAM有序性与界面优化之间的权衡。通过将类苯乙基碘化铵（PEAI）基元共价连接至茚并咔唑基骨架，合成了PAI-InCz作为一种统一的双功能分子，其通过π-π堆叠同时实现致密的分子堆积，并化学计量精确地构筑钙钛矿/SAM界面。这种协同设计延缓了钙钛矿结晶并最大限度减小了应变，从而获得具有受抑复合的高质量薄膜。因此，倒置PSCs实现了27.21%的冠军效率，经300 s最大功率点跟踪测试认证的稳态平均效率为26.46%，并在85°C老化1000 h后仍保持初始效率的92.9%。此外，基于PAI-InCz的实验室规模钙钛矿/硅叠层太阳能电池实现了31.69%的效率（1.0 cm2）。该策略为多功能界面材料建立了通用范式，规避了分子有序性与界面优化之间的折衷。"
+  },
+  {
+    "id": "78d65daaf6c7",
+    "category": "其他前沿",
+    "date": "2026-12-15",
+    "fetchedAt": "2026-12-16T17:40:46+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Shallow Lithium Chemical Potential Underlies Charge Storage in Lithium Iron Chlorides",
+    "authors": "Julian F. Baumgärtner, Chris Černe, Daniel Isler, Jaka Šivavec, Matthias Klimpel, Maksym V. Kovalenko et al.",
+    "abstract": "Lithium iron chlorides have emerged as compelling cathode active materials for all-solid-state batteries owing to their exceptionally flat voltage profiles and high power density. Unlike state-of-the-art oxide-based cathodes, Li2FeCl4 seemingly lacks characteristic voltage signatures despite undergoing both two-phase and solid-solution (de)lithiation. Here we show that all (de)lithiation stages of Li2FeCl4 occur within an exceptionally narrow potential window (<50 mV), reflecting a very shallow lithium chemical potential over a wide composition range. Using Li2FeCl4 and Li1.75FeCl4 as model compounds with well-defined cation configurations, we demonstrate that subtle differences in local cation arrangement and their dynamic redistribution during cycling are directly encoded in the voltage response, all while inducing minor unit-cell volume changes (∼1.5%) across the solid-solution regime. Combined with the high chemical conductivity of lithium iron chlorides, these characteristics enable stable room-temperature operation of all-solid-state batteries with ultrahigh cathode fractions (97 wt.%), retaining ∼70% charge-storage capacity at 2C.",
+    "tags": [],
+    "doi": "10.1002/adma.76071",
+    "url": "https://doi.org/10.1002/adma.76071",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "浅锂化学势是氯化铁锂中电荷存储的根本原因",
+    "abstractZh": "氯化铁锂因其异常平坦的电压平台和高功率密度，已成为全固态电池中极具吸引力的正极活性材料。与当前最先进的氧化物基正极不同，Li2FeCl4尽管经历两相和固溶体（脱）锂过程，却似乎缺乏特征性的电压信号。在此我们表明，Li2FeCl4的所有（脱）锂阶段均发生在异常狭窄的电位窗口内（<50 mV），反映出在较宽组成范围内非常浅的锂化学势。以具有明确阳离子构型的Li2FeCl4和Li1.75FeCl4作为模型化合物，我们证明局部阳离子排列的细微差异及其在循环过程中的动态再分布直接编码于电压响应中，同时在固溶体区间内仅引起微小的晶胞体积变化（约1.5%）。结合氯化铁锂的高化学电导率，这些特性使全固态电池能够在超高正极含量（97 wt.%）下实现稳定的室温运行，并在2C倍率下保持约70%的电荷存储容量。"
   },
   {
     "id": "4340dcd33c87",
@@ -12442,36 +12556,5 @@
       "openalex_backfill"
     ],
     "titleZh": "用于基于图像并具备自适应背景校正的微藻生物量估算的低成本无线系统"
-  },
-  {
-    "id": "f6c17adb533f",
-    "category": "其他前沿",
-    "date": "2026-06-18",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Physical review. B./Physical review. B",
-    "issn": "2469-9950",
-    "impactFactor": null,
-    "ifEstimated": false,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "eth",
-        "name": "ETH Zurich（Norris/Kovalenko）",
-        "region": "国际顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Hyperfine interaction of electrons and holes with nuclei probed by optical orientation in methylammonium lead iodide perovskite crystals",
-    "authors": "M. Kotur, Nataliia E. Kopteva, Dmitri R. Yakovlev, Bekir Türedi, Maksym V. Kovalenko, M. Bayer",
-    "abstract": "Optical orientation of electron and hole spins by circularly polarized light is investigated for ${\\mathrm{MAPbI}}_{3}$ single crystals. The Hanle and polarization recovery effects measured in transverse and longitudinal magnetic fields, respectively, evidence the hyperfine interaction with nuclear spins as the main factor determining the spin dynamics of charge carriers at cryogenic temperatures. The parameters of the nuclear spin fluctuations within the carrier localization volume are evaluated. Dynamic polarization of the nuclear spins is demonstrated by the Overhauser field reaching 5 mT for acting on the electrons and $\\ensuremath{-}30\\phantom{\\rule{0.28em}{0ex}}\\mathrm{mT}$ for acting on the holes.",
-    "tags": [],
-    "doi": "10.1103/3ptm-4tpd",
-    "url": "https://doi.org/10.1103/3ptm-4tpd",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "通过光学取向探测甲基铵碘化铅钙钛矿晶体中电子和空穴与原子核的超精细相互作用",
-    "abstractZh": "研究了圆偏振光对MAPbI3单晶中电子和空穴自旋的光学取向。分别在横向和纵向磁场中测量的Hanle效应和偏振恢复效应表明，与核自旋的超精细相互作用是决定低温下载流子自旋动力学的主要因素。评估了载流子局域体积内核自旋涨落的参数。通过作用于电子的Overhauser场达到5 mT、作用于空穴的Overhauser场达到−30 mT，证实了核自旋的动态极化。"
   }
 ]

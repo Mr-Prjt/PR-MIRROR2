@@ -1,5 +1,36 @@
 [
   {
+    "id": "f6c17adb533f",
+    "category": "其他前沿",
+    "date": "2026-06-18",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Physical review. B./Physical review. B",
+    "issn": "2469-9950",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Hyperfine interaction of electrons and holes with nuclei probed by optical orientation in methylammonium lead iodide perovskite crystals",
+    "authors": "M. Kotur, Nataliia E. Kopteva, Dmitri R. Yakovlev, Bekir Türedi, Maksym V. Kovalenko, M. Bayer",
+    "abstract": "Optical orientation of electron and hole spins by circularly polarized light is investigated for ${\\mathrm{MAPbI}}_{3}$ single crystals. The Hanle and polarization recovery effects measured in transverse and longitudinal magnetic fields, respectively, evidence the hyperfine interaction with nuclear spins as the main factor determining the spin dynamics of charge carriers at cryogenic temperatures. The parameters of the nuclear spin fluctuations within the carrier localization volume are evaluated. Dynamic polarization of the nuclear spins is demonstrated by the Overhauser field reaching 5 mT for acting on the electrons and $\\ensuremath{-}30\\phantom{\\rule{0.28em}{0ex}}\\mathrm{mT}$ for acting on the holes.",
+    "tags": [],
+    "doi": "10.1103/3ptm-4tpd",
+    "url": "https://doi.org/10.1103/3ptm-4tpd",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "通过光学取向探测甲基铵碘化铅钙钛矿晶体中电子和空穴与原子核的超精细相互作用",
+    "abstractZh": "研究了圆偏振光对MAPbI3单晶中电子和空穴自旋的光学取向。分别在横向和纵向磁场中测量的Hanle效应和偏振恢复效应表明，与核自旋的超精细相互作用是决定低温下载流子自旋动力学的主要因素。评估了载流子局域体积内核自旋涨落的参数。通过作用于电子的Overhauser场达到5 mT、作用于空穴的Overhauser场达到−30 mT，证实了核自旋的动态极化。"
+  },
+  {
     "id": "d66c4c6f5c0d",
     "category": "其他前沿",
     "date": "2026-06-17",
