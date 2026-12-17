@@ -1,5 +1,66 @@
 [
   {
+    "id": "9f146248af07",
+    "category": "其他前沿",
+    "date": "2026-06-19",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "ACS Nano",
+    "issn": "1936-0851",
+    "impactFactor": 15.8,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Broadband, Compact, and Training-Free Optical Processors for Parallel Image Classification",
+    "authors": "Sander J. W. Vonk, Boris De Jong, Yannik M. Glauser, David B. Seda, Matthieu F. Bidaut, Benjamin Savinson et al.",
+    "abstract": "As artificial intelligence becomes increasingly prevalent, the demand for faster and more energy-efficient computing approaches grows. While optical computing offers intrinsic advantages in bandwidth and power consumption, existing implementations remain bulky, wavelength-specific, and dependent on complex training procedures, limiting scalability and parallel operation. In this work, we demonstrate a compact, training-free optical processor based on wavy diffractive structures, known as Fourier surfaces, for parallel image classification. Our device achieves all-optical classification accuracies of up to 76% for digits and 59% for fashion items within a 40 × 40 μm2 footprint. A linear matrix operation on the optical outputs boosts the accuracies to 84% and 66%. The diffractive layer inherently separates incident wavelengths into distinct output directions, enabling broadband operation and allowing multiple colors to function as independent computation channels. As a result, this passive system supports up to 6 simultaneous computations. Theoretical inverse-designed extensions show that all-optical classification accuracies up to 94% are achievable within the same physical framework, and on-chip photonic integration could further enhance performance by enabling nonlinear transformations.",
+    "tags": [],
+    "doi": "10.1021/acsnano.6c03355",
+    "url": "https://doi.org/10.1021/acsnano.6c03355",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "用于并行图像分类的宽带、紧凑且免训练光学处理器",
+    "abstractZh": "随着人工智能日益普及，人们对更快、更节能的计算方法的需求不断增长。尽管光学计算在带宽和功耗方面具有固有优势，但现有实现仍体积庞大、波长特定，并依赖复杂的训练过程，从而限制了可扩展性和并行操作。在本工作中，我们展示了一种基于波纹衍射结构（称为傅里叶表面）的紧凑、免训练光学处理器，用于并行图像分类。我们的器件在40×40 μm²的占位面积内实现了全光分类精度，对数字最高达76%，对时尚物品最高达59%。对光学输出进行线性矩阵运算可将精度提升至84%和66%。衍射层本征地将入射波长分离到不同的输出方向，从而实现宽带操作，并允许多种颜色作为独立的计算通道。因此，该无源系统支持多达6个同时计算。理论逆向设计扩展表明，在同一物理框架内可实现高达94%的全光分类精度，而片上光子集成可通过实现非线性变换进一步增强性能。"
+  },
+  {
+    "id": "d937f92e4147",
+    "category": "其他前沿",
+    "date": "2026-06-19",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Bioresource Technology",
+    "issn": "0960-8524",
+    "impactFactor": 9.3,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Cost-effective wireless system for image-based microalgae biomass estimation with adaptive background correction",
+    "authors": "Hua Xiao, Qiaoyang Zhang, Haiyun Chen, Junjie Hao, Haodong Tang, Kai Wang et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/j.biortech.2026.135189",
+    "url": "https://doi.org/10.1016/j.biortech.2026.135189",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "用于基于图像并具备自适应背景校正的微藻生物量估算的低成本无线系统"
+  },
+  {
     "id": "f6c17adb533f",
     "category": "其他前沿",
     "date": "2026-06-18",

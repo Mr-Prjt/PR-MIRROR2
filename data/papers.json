@@ -1635,6 +1635,59 @@
     "abstractZh": "本研究评估了来自双孢蘑菇[Portobello品种]的天然提取物作为染料敏化太阳能电池[DSSCs]光敏剂的光电化学性能。采用介孔TiO2制备光阳极，并对活性炭对电极进行催化热活化。在自然太阳辐照[930 W/m]下的光电表征表明，DOPA-黑色素发色团促进了有效的电荷注入。原型器件实现了最高开路电压[Voc]为34.2 mV、填充因子[FF]为0.454，以及总功率转换效率[η]为0.0374%。这些结果证实了粗真菌生物质用于可持续光电器件的稳定性和技术可行性，并为未纯化生物敏化剂设定了实验基线。"
   },
   {
+    "id": "8becb1c80b62",
+    "category": "太阳能电池",
+    "date": "2026-12-16",
+    "fetchedAt": "2026-12-17T09:58:51+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Nano‐Buffering‐Enabled Full‑Size Perovskite Solar Modules",
+    "authors": "Qinggui Li, Shenglong Chu, Shaochen Zhang, Jiazhe Xu, Lu Jin, Libing Yao et al.",
+    "abstract": "ABSTRACT The scalable fabrication of high‐performance, full‐size perovskite solar modules requires homogeneous perovskite film deposition over large‐area substrates. This objective is critically hindered by the use of pre‐deposited self‐assembled molecular layers, which, despite their excellent performance in small‐area devices, fail to provide uniform coverage over meter‐scale areas and thereby preclude homogeneous perovskite crystallization on top. Current strategies heavily rely on a sputtered NiO x interlayer to enable scalable processing, yet this comes at the expense of device stability. Here we introduce a nano‐buffering mechanism that fundamentally bypasses this dilemma. By incorporating colloidal structures of silica nanoparticles and hole‐selective molecules directly into the perovskite precursor solution, we induced a local electrostatic confinement that delayed cation nucleation and regulated crystallization kinetics during large‐area film deposition. This approach enabled homogeneous perovskite film formation on full‐size, meter‐scale substrates without any pre‑deposited hole‑selective molecular layer. The fabricated large‐area modules with aperture areas of 0.6231 square meters achieved a certified power conversion efficiency of 19.1%, representing one of the highest efficiencies reported for full‐size, meter‐scale perovskite solar modules.",
+    "tags": [
+      "Perovskite Solar"
+    ],
+    "doi": "10.1002/adma.76153",
+    "url": "https://doi.org/10.1002/adma.76153",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "纳米缓冲策略实现全尺寸钙钛矿太阳能组件",
+    "abstractZh": "摘要 高性能全尺寸钙钛矿太阳能组件的可规模化制备需要在大面积基底上均匀沉积钙钛矿薄膜。然而，预沉积自组装分子层的使用严重阻碍了这一目标：尽管该类分子层在小面积器件中表现优异，但无法在米级面积上实现均匀覆盖，从而阻碍其上方钙钛矿的均匀结晶。目前的策略在很大程度上依赖溅射NiO x中间层来实现可规模化加工，但这以牺牲器件稳定性为代价。在此，我们提出一种纳米缓冲机制，从根本上绕开了这一困境。通过将二氧化硅纳米颗粒与空穴选择性分子的胶体结构直接引入钙钛矿前驱体溶液中，我们诱导产生局域静电限域效应，从而在大面积薄膜沉积过程中延缓阳离子成核并调控结晶动力学。该方法无需任何预沉积的空穴选择性分子层，即可在全尺寸米级基底上实现均匀的钙钛矿薄膜形成。所制备的孔径面积为0.6231平方米的大面积组件获得了19.1%的认证功率转换效率，是目前报道的全尺寸米级钙钛矿太阳能组件中的最高效率之一。"
+  },
+  {
+    "id": "219eed7c180f",
+    "category": "太阳能电池",
+    "date": "2026-12-16",
+    "fetchedAt": "2026-12-17T09:58:51+08:00",
+    "journal": "ACS Energy Letters",
+    "issn": "2380-8195",
+    "impactFactor": 19.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Quantitatively Resolving Deep-Level Traps Governing Carrier Dynamics in Wide-Bandgap Perovskite Solar Cells",
+    "authors": "Siming Huang, Yujie Wo, Galyam Sanfo, Rebecca L. Milot, Mojtaba Abdi-Jalebi",
+    "abstract": "Abstract Understanding and controlling trap states is critical for developing wide-bandgap perovskite solar cells (PSCs), yet direct correlation between trap energetics and carrier dynamics remains elusive. Here, we integrate temperature-dependent measurements with ultrafast spectroscopy to resolve trap states and their dynamic impact. Current-based deep-level transient spectroscopy (Q-DLTS) quantitatively identifies trap energetics distribution and capture cross-sections, while transient absorption (TA) and electronically delayed optical-pump terahertz-probe (E-OPTP) spectroscopy reveal carrier cooling and recombination dynamics. E-OPTP shows distinct prolonged photoconductivity decay at the perovskite/Spiro-OMeTAD interface, indicating suppressed cross-interfacial recombination rather than extraction-limited dynamics. N,N-Dimethyloctylammonium iodide (DMOAI) incorporation eliminates deep-level traps and weakens residual trapping, suppressing nonradiative recombination across bulk and interfaces. Consequently, 1.71 eV PSCs achieve a power conversion efficiency (PCE) of 21.14% with improved charge collection. This work establishes a direct link between defect landscape and device performance, providing targeted passivation strategies.",
+    "tags": [
+      "Perovskite Solar",
+      "Passivation"
+    ],
+    "doi": "10.1021/acsenergylett.6c03196",
+    "url": "https://doi.org/10.1021/acsenergylett.6c03196",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "定量解析决定宽带隙钙钛矿太阳能电池载流子动力学的深能级陷阱",
+    "abstractZh": "理解并调控陷阱态对于开发宽带隙钙钛矿太阳能电池（PSCs）至关重要，但陷阱能级与载流子动力学之间的直接关联仍不清楚。本文中，我们将变温测量与超快光谱相结合，以解析陷阱态及其动力学影响。基于电流的深能级瞬态谱（Q-DLTS）定量识别了陷阱能级分布与俘获截面，而瞬态吸收（TA）和电子延迟光泵浦-太赫兹探测（E-OPTP）光谱则揭示了载流子冷却与复合动力学。E-OPTP在钙钛矿/Spiro-OMeTAD界面表现出明显延长的光电导衰减，表明跨界面复合受到抑制，而非提取受限动力学。引入N,N-二甲基辛基碘化铵（DMOAI）可消除深能级陷阱并减弱残余俘获，从而抑制体相与界面处的非辐射复合。因此，1.71 eV PSCs实现了21.14%的功率转换效率（PCE），并改善了电荷收集。本工作建立了缺陷图谱与器件性能之间的直接联系，为靶向钝化策略提供了依据。"
+  },
+  {
     "id": "e72bc1154b7d",
     "category": "其他前沿",
     "date": "2026-12-16",
@@ -12495,66 +12548,5 @@
     ],
     "titleZh": "通过温度场优化实现超大尺寸Yb:YAG复合晶体的高质量热键合",
     "abstractZh": "大口径复合激光晶体的制备对于高功率固态激光器的发展具有重要意义。然而，热键合过程中温度分布不均引起的界面缺陷已成为制约晶体尺寸扩大和光学质量提升的关键瓶颈。针对这一问题，本工作提出了一种创新的底部悬空隔热结构。基于ANSYS有限元模拟，定量分析了涉及热传导、对流和辐射的多物理场传热过程。结果表明，优化后的结构能有效抑制底部传导热损失并增强空气对流，从而显著提高键合晶体的温度均匀性。内部最大温差从常规装置的63.94 K降低至仅3.94 K。据此，成功制备了超大尺寸（200 mm × 30 mm × 300 mm）无缺陷Yb:YAG/Yb:YAG复合晶体。所制备的复合晶体展现出优异的机械性能（抗弯强度270.7 MPa，维氏硬度1461.2 HV）和光学性能（透过率约90%，光学均匀性2.2 × 10^-6），与单晶Yb:YAG相当。本工作为抑制大尺寸激光晶体键合中的界面缺陷提供了可靠的技术方案，并为高性能高功率激光系统的发展奠定了重要的材料基础。"
-  },
-  {
-    "id": "9f146248af07",
-    "category": "其他前沿",
-    "date": "2026-06-19",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "ACS Nano",
-    "issn": "1936-0851",
-    "impactFactor": 15.8,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "eth",
-        "name": "ETH Zurich（Norris/Kovalenko）",
-        "region": "国际顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Broadband, Compact, and Training-Free Optical Processors for Parallel Image Classification",
-    "authors": "Sander J. W. Vonk, Boris De Jong, Yannik M. Glauser, David B. Seda, Matthieu F. Bidaut, Benjamin Savinson et al.",
-    "abstract": "As artificial intelligence becomes increasingly prevalent, the demand for faster and more energy-efficient computing approaches grows. While optical computing offers intrinsic advantages in bandwidth and power consumption, existing implementations remain bulky, wavelength-specific, and dependent on complex training procedures, limiting scalability and parallel operation. In this work, we demonstrate a compact, training-free optical processor based on wavy diffractive structures, known as Fourier surfaces, for parallel image classification. Our device achieves all-optical classification accuracies of up to 76% for digits and 59% for fashion items within a 40 × 40 μm2 footprint. A linear matrix operation on the optical outputs boosts the accuracies to 84% and 66%. The diffractive layer inherently separates incident wavelengths into distinct output directions, enabling broadband operation and allowing multiple colors to function as independent computation channels. As a result, this passive system supports up to 6 simultaneous computations. Theoretical inverse-designed extensions show that all-optical classification accuracies up to 94% are achievable within the same physical framework, and on-chip photonic integration could further enhance performance by enabling nonlinear transformations.",
-    "tags": [],
-    "doi": "10.1021/acsnano.6c03355",
-    "url": "https://doi.org/10.1021/acsnano.6c03355",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "用于并行图像分类的宽带、紧凑且免训练光学处理器",
-    "abstractZh": "随着人工智能日益普及，人们对更快、更节能的计算方法的需求不断增长。尽管光学计算在带宽和功耗方面具有固有优势，但现有实现仍体积庞大、波长特定，并依赖复杂的训练过程，从而限制了可扩展性和并行操作。在本工作中，我们展示了一种基于波纹衍射结构（称为傅里叶表面）的紧凑、免训练光学处理器，用于并行图像分类。我们的器件在40×40 μm²的占位面积内实现了全光分类精度，对数字最高达76%，对时尚物品最高达59%。对光学输出进行线性矩阵运算可将精度提升至84%和66%。衍射层本征地将入射波长分离到不同的输出方向，从而实现宽带操作，并允许多种颜色作为独立的计算通道。因此，该无源系统支持多达6个同时计算。理论逆向设计扩展表明，在同一物理框架内可实现高达94%的全光分类精度，而片上光子集成可通过实现非线性变换进一步增强性能。"
-  },
-  {
-    "id": "d937f92e4147",
-    "category": "其他前沿",
-    "date": "2026-06-19",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Bioresource Technology",
-    "issn": "0960-8524",
-    "impactFactor": 9.3,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "sustech",
-        "name": "南方科技大学（孙小卫/陈树明）",
-        "region": "国内顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Cost-effective wireless system for image-based microalgae biomass estimation with adaptive background correction",
-    "authors": "Hua Xiao, Qiaoyang Zhang, Haiyun Chen, Junjie Hao, Haodong Tang, Kai Wang et al.",
-    "abstract": "",
-    "tags": [],
-    "doi": "10.1016/j.biortech.2026.135189",
-    "url": "https://doi.org/10.1016/j.biortech.2026.135189",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "用于基于图像并具备自适应背景校正的微藻生物量估算的低成本无线系统"
   }
 ]
