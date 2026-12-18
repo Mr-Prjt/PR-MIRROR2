@@ -1,13 +1,13 @@
 {
-  "lastFetchDate": "2026-12-17",
-  "lastUpdated": "2026-12-17 09:58 (UTC+8)",
-  "totalPapers": 420,
-  "lastAddedCount": 2,
+  "lastFetchDate": "2026-12-18",
+  "lastUpdated": "2026-12-18 09:07 (UTC+8)",
+  "totalPapers": 431,
+  "lastAddedCount": 11,
   "journalCount": 133,
   "categoryCounts": {
-    "太阳能电池": 141,
+    "太阳能电池": 151,
     "OLED": 35,
-    "LED": 33,
+    "LED": 34,
     "QLED": 25,
     "其他前沿": 186
   },
