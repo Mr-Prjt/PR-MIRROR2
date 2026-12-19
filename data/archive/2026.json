@@ -1,5 +1,36 @@
 [
   {
+    "id": "6db469364294",
+    "category": "其他前沿",
+    "date": "2026-06-21",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Materials Research and Technology",
+    "issn": "2238-7854",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "fzu",
+        "name": "福州大学（李福山）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "High-quality thermal bonding of ultra-large-scale Yb:YAG composite crystals by temperature field optimization",
+    "authors": "Zhao Chen, F S Li, Huang Li, Xiaoxia Li, Qingli Zhang, Yufa Zhang et al.",
+    "abstract": "The preparation of large-aperture composite laser crystals is of great significance for the development of high-power solid-state lasers. However, interfacial defects induced by uneven temperature distribution during thermal bonding have become a key bottleneck restricting the enlargement of crystal size and the improvement of optical quality. To address this issue, an innovative bottom-suspended thermal insulation structure is proposed in this work. Based on ANSYS finite element simulation, the multi-physics heat transfer process involving heat conduction, convection and radiation is quantitatively analyzed. The results show that the optimized structure can effectively suppress conductive heat loss at the bottom and enhance air convection, thereby significantly improving the temperature uniformity of the bonded crystal. The maximum internal temperature difference is reduced from 63.94 K in the conventional setup to only 3.94 K. Accordingly, an ultra-large-scale (200 mm × 30 mm × 300 mm) defect-free Yb:YAG/Yb:YAG composite crystal is successfully prepared. The as-prepared composite crystal exhibits excellent mechanical properties (flexural strength 270.7 MPa, Vickers hardness 1461.2 HV) and optical properties (transmittance ∼90%, optical homogeneity 2.2 × 10 −6 ), which are comparable to those of single-crystal Yb:YAG. This work provides a reliable technical scheme for suppressing interfacial defects in large-scale laser crystal bonding, and lays an important material foundation for the development of high-performance high-power laser systems.",
+    "tags": [],
+    "doi": "10.1016/j.jmrt.2026.06.188",
+    "url": "https://doi.org/10.1016/j.jmrt.2026.06.188",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "通过温度场优化实现超大尺寸Yb:YAG复合晶体的高质量热键合",
+    "abstractZh": "大口径复合激光晶体的制备对于高功率固态激光器的发展具有重要意义。然而，热键合过程中温度分布不均引起的界面缺陷已成为制约晶体尺寸扩大和光学质量提升的关键瓶颈。针对这一问题，本工作提出了一种创新的底部悬空隔热结构。基于ANSYS有限元模拟，定量分析了涉及热传导、对流和辐射的多物理场传热过程。结果表明，优化后的结构能有效抑制底部传导热损失并增强空气对流，从而显著提高键合晶体的温度均匀性。内部最大温差从常规装置的63.94 K降低至仅3.94 K。据此，成功制备了超大尺寸（200 mm × 30 mm × 300 mm）无缺陷Yb:YAG/Yb:YAG复合晶体。所制备的复合晶体展现出优异的机械性能（抗弯强度270.7 MPa，维氏硬度1461.2 HV）和光学性能（透过率约90%，光学均匀性2.2 × 10^-6），与单晶Yb:YAG相当。本工作为抑制大尺寸激光晶体键合中的界面缺陷提供了可靠的技术方案，并为高性能高功率激光系统的发展奠定了重要的材料基础。"
+  },
+  {
     "id": "9f146248af07",
     "category": "其他前沿",
     "date": "2026-06-19",
