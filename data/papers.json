@@ -1832,7 +1832,14 @@
     "ifEstimated": false,
     "quartile": "Q1",
     "isPreprint": false,
-    "groups": [],
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
     "title": "Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices",
     "authors": "Xuqi Liu, Sergey Tsarev, Erfu Wu, Quang Nhat Dang Lung, Matthias Klimpel, Stefanie Frick et al.",
     "abstract": "Abstract Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support multilayer patterning and reliable vertical interconnects to read-out electronics. Here we report a back-end-of-line-compatible fabrication framework enabling the vertical integration of multichannel perovskite optoelectronics with an active read-out backplane. By establishing lithographic patterning, etching and sidewall passivation protocols compatible with perovskite device stacks, we develop a vertical interconnect strategy that enables low-leakage electrical access from stacked perovskite devices to a bottom electrode. We demonstrate a 32 × 32 × 3 vertically stacked thin-film perovskite colour image sensor, monolithically integrated with a thin-film-transistor active-matrix backplane. The sensor enables filter-free full-colour detection with high spectral selectivity; geometrical fill factors of 70%–75%; and functional pixel yields of 100%, 91.0% and 99.6% for the red, green and blue channels, respectively. Our framework provides a route towards compact, vertically integrated multichannel optoelectronic systems with improved light utilization and spatial accuracy.",
@@ -1842,7 +1849,8 @@
     "doi": "10.1038/s41566-026-02064-1",
     "url": "https://doi.org/10.1038/s41566-026-02064-1",
     "sources": [
-      "crossref"
+      "crossref",
+      "openalex_group"
     ],
     "titleZh": "面向单片垂直堆叠光电器件的三维钙钛矿集成",
     "abstractZh": "摘要：三维薄膜半导体集成可实现用于光电探测器、发光二极管和存储器件的紧凑型多功能光电子架构。然而，由于缺乏支持多层图案化以及与读出电子器件可靠垂直互连的制造方法，此类集成仍受到限制。在此，我们报道了一种与后道工艺兼容的制造框架，可实现多通道钙钛矿光电子器件与有源读出背板的垂直集成。通过建立与钙钛矿器件叠层兼容的光刻图案化、刻蚀和侧壁钝化方案，我们开发了一种垂直互连策略，可实现从堆叠钙钛矿器件到底部电极的低漏电电学访问。我们展示了一个 32 × 32 × 3 垂直堆叠薄膜钙钛矿彩色图像传感器，其与薄膜晶体管有源矩阵背板单片集成。该传感器可实现无滤光片全彩探测，具有高光谱选择性；几何填充因子为 70%–75%；红、绿、蓝通道的功能像素良率分别为 100%、91.0% 和 99.6%。我们的框架为紧凑型垂直集成多通道光电子系统提供了一条途径，可提高光利用率和空间精度。"
@@ -1940,7 +1948,14 @@
     "ifEstimated": false,
     "quartile": "Q1",
     "isPreprint": false,
-    "groups": [],
+    "groups": [
+      {
+        "groupId": "scut",
+        "name": "华南理工大学（彭俊彪/曹镛/王坚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
     "title": "Multifunctional Additive Enables Molecular‐Fluxing‐Assisted Annealing for High‐Performance Wide‐Bandgap Perovskite and Tandem Solar Cells",
     "authors": "Songtao Liu, Longfei Liu, Yao Xu, Lei Yu, Jianing Li, Wenxuan Xie et al.",
     "abstract": "ABSTRACT Wide‐bandgap perovskites are critical for high‐efficiency tandem photovoltaics. However, their device performance is severely hampered by rapid, disordered crystallization and defect‐induced non‐radiative recombination. Here, we report a molecular‐fluxing‐assisted annealing (MFAA) strategy that employs 4‐amino‐1,2,4‐triazole (4‐AT) as a multifunctional additive to address these challenges. Specifically, 4‐AT modulates perovskite crystallization through molecular interactions that promote more ordered crystal growth. Most importantly, it liquefies at the perovskite annealing temperature, facilitating grain boundary reconstruction and crystallite growth via fluxing‐assisted grain‐boundary wetting and reconstruction, which yields enlarged grains and effectively relaxes lattice strain. Furthermore, 4‐AT retained within the film effectively passivates lattice defects. Consequently, the 1.86 eV wide‐bandgap perovskite solar cell achieves a champion power conversion efficiency (PCE) of 20.15%, alongside markedly improved stability. When incorporated into perovskite/organic tandem solar cells, the device delivers an optimal efficiency of 27.07%, representing a substantial enhancement over the control tandem device (25.53%). This work establishes the MFAA strategy as a promising approach to simultaneously regulating crystallization, passivating defects, and relaxing strain in wide‐bandgap perovskite photovoltaics.",
@@ -1952,7 +1967,8 @@
     "doi": "10.1002/aenm.71988",
     "url": "https://doi.org/10.1002/aenm.71988",
     "sources": [
-      "crossref"
+      "crossref",
+      "openalex_group"
     ],
     "titleZh": "多功能添加剂实现分子通量辅助退火，用于高性能宽带隙钙钛矿及叠层太阳能电池",
     "abstractZh": "摘要：宽带隙钙钛矿对于高效叠层光伏器件至关重要。然而，其快速且无序的结晶以及缺陷诱导的非辐射复合严重制约了器件性能。本文报道了一种分子通量辅助退火（MFAA）策略，采用4-氨基-1,2,4-三唑（4-AT）作为多功能添加剂以解决上述挑战。具体而言，4-AT通过分子间相互作用调控钙钛矿结晶，促进更有序的晶体生长。最重要的是，4-AT在钙钛矿退火温度下液化，通过通量辅助的晶界润湿与重构促进晶界重构和晶粒生长，从而获得更大的晶粒并有效弛豫晶格应变。此外，保留在薄膜中的4-AT可有效钝化晶格缺陷。最终，1.86 eV宽带隙钙钛矿太阳能电池实现了20.15%的最高功率转换效率（PCE），同时稳定性显著提升。将其引入钙钛矿/有机叠层太阳能电池后，器件获得了27.07%的最佳效率，较对照叠层器件（25.53%）有大幅提升。本工作确立了MFAA策略作为一种有望同时调控结晶、钝化缺陷并弛豫应变的宽带隙钙钛矿光伏方法。"
@@ -2058,18 +2074,54 @@
     ],
     "title": "All-solution-processed tandem quantum-dot light-emitting diodes with exceptional efficiency and stability",
     "authors": "Xuelian Pu, Dawei Yang, Daocheng Pan, Bingsuo Zou, Heng Zhang",
-    "abstract": "",
+    "abstract": "Despite exhibiting high external quantum efficiency (EQE), all-solution-processed tandem quantum-dot light-emitting diodes (QLEDs) typically suffer from very limited operational stability, hindering their practical application in displays. Here, we report all-solution-processed tandem QLEDs incorporating a ZnMgO/PEDOT:PSS charge generation layer (CGL), enabled by a heat- and pressure-assisted transfer printing process that allows damage-free deposition of PEDOT:PSS onto ZnMgO. The pressure applied during the transfer process facilitates denser packing of PEDOT:PSS molecules, which enables more efficient and balanced charge generation within the CGL. The resulting tandem device exhibits a record-breaking EQE of 52.63% and an exceptional T 95 lifetime of 12,338 h (at 1000 cd/m²), representing the best performance reported so far for all-solution-processed tandem QLEDs. The transfer-printing method also enabled patterning of PEDOT:PSS layer with 45‑μm precision, yielding tandem QLEDs featuring well-defined emission patterns and excellent luminance uniformity. We believe that our all-solution-processed tandem QLEDs, offering record efficiency, long-term stability, and high-precision patterned emission, will advance their adoption in display applications.",
     "tags": [
       "QLED",
-      "Tandem"
+      "Tandem",
+      "Stability"
     ],
     "doi": "10.1038/s41467-026-81151-x",
     "url": "https://doi.org/10.1038/s41467-026-81151-x",
     "sources": [
+      "crossref",
       "openalex_group"
     ],
     "titleZh": "具有优异效率与稳定性的全溶液加工叠层量子点发光二极管",
-    "abstractZh": ""
+    "abstractZh": "尽管全溶液加工叠层量子点发光二极管（QLED）具有较高的外量子效率（EQE），但其运行稳定性通常非常有限，阻碍了其在显示领域的实际应用。本文报道了包含ZnMgO/PEDOT:PSS电荷产生层（CGL）的全溶液加工叠层QLED，该器件借助热压辅助转移印刷工艺实现，可在不损伤ZnMgO的情况下将PEDOT:PSS沉积于其上。转移过程中施加的压力促进了PEDOT:PSS分子更致密的堆积，从而在CGL内实现更高效且更平衡的电荷产生。所得叠层器件实现了创纪录的52.63% EQE以及优异的T95寿命（在1000 cd/m²下为12,338 h），代表了目前报道的全溶液加工叠层QLED的最佳性能。该转移印刷方法还实现了精度为45 μm的PEDOT:PSS层图案化，获得了具有清晰发光图案和优异亮度均匀性的叠层QLED。我们相信，我们的全溶液加工叠层QLED兼具创纪录的效率、长期稳定性和高精度图案化发光能力，将推动其在显示应用中的采用。"
+  },
+  {
+    "id": "bf0bd63738b2",
+    "category": "其他前沿",
+    "date": "2026-12-18",
+    "fetchedAt": "2026-12-20T08:16:55+08:00",
+    "journal": "Small",
+    "issn": "1613-6810",
+    "impactFactor": 13.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "bjtu",
+        "name": "北京交通大学（唐爱伟/滕枫）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Long‐Term Storable Quantum Dot Photoresist Ink Based on a Dual Photo‐Activated Crosslinker",
+    "authors": "Runtong Zhang, Shichao Rao, Zhongwei Man, Chen Zhong, Ouyang Lin, Feng Teng et al.",
+    "abstract": "Direct photolithography of colloidal quantum dots (QDs) has emerged as a highly attractive alternative to conventional photolithography owing to its simplicity and resist-free processing. Nevertheless, its practical implementation remains limited by severe photophysical degradation of QDs and insufficient control over interfacial chemistry during the patterning process. Herein, we report a dual-photoactive crosslinker (LAs) that enables storage-stable photopatternable QD inks and non-destructive direct photolithography. A conjugated tetraphenylethylene (TPE) bridge enhances light harvesting, reducing the pre-activation dose at 365 nm to 18 mJ cm- 2, while wavelength-selective activation of the disulfide and azide groups sequentially realizes QD surface passivation and photocrosslinking. As a result, the patterned QD films exhibit a PLQY retention of 142% with an extended exciton lifetime (10.12-11.85 ns). The prefunctionalized QD inks remain photopatternable after 12 days of storage and enable high-fidelity 1 µm patterns (12,700 PPI). Moreover, QLEDs fabricated from the patterned QDs achieve an EQE retention of 103.5% and high-quality electroluminescent QR-code displays. This work establishes a conjugated dual-photoactivation strategy for constructing storage-stable and non-destructive photopatternable QD inks, providing a practical route toward high-resolution QD displays and integrated optoelectronic devices.",
+    "tags": [
+      "Passivation",
+      "Stability"
+    ],
+    "doi": "10.1002/smll.77249",
+    "url": "https://doi.org/10.1002/smll.77249",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "基于双光活化交联剂的长期可储存量子点光刻胶墨水",
+    "abstractZh": "胶体量子点（QDs）的直接光刻法因其简便性和无光刻胶加工特性，已成为传统光刻技术极具吸引力的替代方案。然而，其实际应用仍受限于 QDs 严重的光物理性能退化以及图案化过程中界面化学调控不足。本文报道了一种双光活性交联剂（LAs），可实现可长期储存的可光图案化 QD 墨水及无损直接光刻。共轭四苯乙烯（TPE）桥连结构可增强光捕获能力，将 365 nm 下的预活化剂量降至 18 mJ cm⁻²，同时二硫键与叠氮基团的波长选择性活化依次实现 QD 表面钝化与光交联。结果，图案化的 QD 薄膜表现出 142% 的 PLQY 保持率，并具有延长的激子寿命（10.12–11.85 ns）。预功能化的 QD 墨水在储存 12 天后仍可进行光图案化，并可实现高保真的 1 µm 图案（12,700 PPI）。此外，由图案化 QDs 制备的 QLED 实现了 103.5% 的 EQE 保持率以及高质量电致发光二维码显示。本工作建立了一种共轭双光活化策略，用于构筑可长期储存且无损的可光图案化 QD 墨水，为高分辨率 QD 显示与集成光电子器件提供了实用途径。"
   },
   {
     "id": "aade5c48fd2e",
@@ -2087,7 +2139,7 @@
         "groupId": "northwestern",
         "name": "西北大学（Sargent）",
         "region": "国际顶尖",
-        "role": "合作参与"
+        "role": "本组主导"
       }
     ],
     "title": "Surface Passivation for Efficient and Stable Perovskite Photovoltaics",
@@ -13193,67 +13245,5 @@
       "openalex_backfill"
     ],
     "titleZh": "建筑固体废物回收系统数据驱动技术综合综述"
-  },
-  {
-    "id": "0daa5144dee0",
-    "category": "其他前沿",
-    "date": "2026-06-22",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "ACS Omega",
-    "issn": "2470-1343",
-    "impactFactor": 6.1,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "fzu",
-        "name": "福州大学（李福山）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Dual-Scandium-Capped Boron Cage: Structural and Electronic Properties of B 10 Sc 2",
-    "authors": "Shu‐Juan Gao, Chong Hu, F S Li, Er-Jie Shen, Wen-Kai Shi, Jia-Xin Wang",
-    "abstract": "Boron clusters exhibit a remarkable propensity to adopt planar or quasi-planar geometries owing to their electron-deficient nature and extensive multicenter bonding. Doping with heteroatoms, particularly transition metals, offers a powerful strategy to redirect these structural preferences and stabilize novel three-dimensional architectures. Herein, we present a comprehensive computational investigation of the geometric structure, electronic properties, and chemical bonding of the binary discandium-doped boron cluster of B10Sc2. In stark contrast to the planar bare B10 cluster, the B10Sc2 global minimum can be described as an elongated boron cage composed of ten boron atoms, with two scandium atoms symmetrically anchored at opposite ends. Chemical bonding analysis reveals a sophisticated bonding manifold characterized by dual 10π/6σ aromaticity, wherein a globally delocalized π dectet and a σ sextet cooperatively stabilize the cage framework. Notably, the scandium d orbitals actively participate in the delocalized π system, contributing approximately one electron to the aromatic network. This study elucidates the critical role of scandium in stabilizing an unprecedented boron cage skeleton and establishing dual aromatic character, offering new theoretical insights into the structure-bonding relationships in transition-metal-doped boron clusters.",
-    "tags": [],
-    "doi": "10.1021/acsomega.6c04129",
-    "url": "https://doi.org/10.1021/acsomega.6c04129",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "双钪封端硼笼：B10Sc2 的结构与电子性质",
-    "abstractZh": "硼簇因其缺电子性质和广泛的多中心成键而表现出显著的平面或准平面几何构型倾向。引入杂原子，尤其是过渡金属掺杂，为改变这些结构偏好并稳定新型三维构型提供了有力策略。本文对二元双钪掺杂硼簇 B10Sc2 的几何结构、电子性质和化学成键进行了系统的计算研究。与平面的裸 B10 簇形成鲜明对比，B10Sc2 的全局极小可描述为由十个硼原子构成的拉长硼笼，两个钪原子对称地锚定于其两端。化学成键分析揭示了一种复杂的成键模式，其特征为双重 10π/6σ 芳香性，其中全局离域的 π 十电子体系和 σ 六电子体系协同稳定笼状骨架。值得注意的是，钪的 d 轨道积极参与离域 π 体系，向芳香网络贡献约一个电子。本研究阐明了钪在稳定前所未有的硼笼骨架并建立双重芳香性中的关键作用，为过渡金属掺杂硼簇中的结构-成键关系提供了新的理论见解。"
-  },
-  {
-    "id": "6045466469b3",
-    "category": "其他前沿",
-    "date": "2026-06-22",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Journal of Materials Research and Technology",
-    "issn": "2238-7854",
-    "impactFactor": null,
-    "ifEstimated": false,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "fzu",
-        "name": "福州大学（李福山）",
-        "region": "国内顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Fabrication and performance of binder jetting ceramic shells via PTSA powder modification and cyclic infiltration–leveling post-treatment",
-    "authors": "Xiaohan Cui, Zhehan Li, Yetao Li, Weibo Jia, Yaozhong Zhang, F S Li",
-    "abstract": ": Binder jetting (BJ) faces two key challenges for the investment casting of superalloys: poor powder flowability when mixed with liquid furan resin curing agents, and insufficient thermo-mechanical strength of the printed shells. This work develops a surface modification method by coating ceramic foundry sand with p-toluenesulfonic acid (PTSA) via an ethanol solution. With 0.4–0.6 wt.% PTSA, the modified powder achieves a 29–31° angle of repose, a green bending strength of 1.5 MPa, and a dimensional deviation within ±0.21 mm. A multi-cycle silica sol vacuum infiltration and sintering process is then applied: after two cycles, the room-temperature bending strength reaches 21.17 MPa and the 1500 °C bending strength reaches 7.35 MPa. To improve the poor inner surface roughness (Ra ≥ 19.07 μm) of the infiltrated shells, a combined leveling method (face-coat slurry + vibratory polishing) reduces Ra from 8.99 μm (directly coated) to 4.21 μm after 24 h, while the coating thickness decreases from 1.05 mm to 0.01 mm. Casting trials of an impeller shell using a Ni-based superalloy at 1550 °C demonstrate that the shells withstand the thermal and mechanical loads. This work provides a comprehensive material and process strategy – integrating powder surface engineering, post-infiltration strengthening, and inner surface leveling – to advance BJ technology toward high-performance ceramic shell manufacturing for investment casting.",
-    "tags": [],
-    "doi": "10.1016/j.jmrt.2026.06.183",
-    "url": "https://doi.org/10.1016/j.jmrt.2026.06.183",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "通过PTSA粉末改性与循环浸渗-流平后处理的粘结剂喷射陶瓷型壳的制备与性能",
-    "abstractZh": "粘结剂喷射（BJ）在高温合金熔模铸造中面临两大关键挑战：与液体呋喃树脂固化剂混合时粉末流动性差，以及打印型壳的热机械强度不足。本研究开发了一种表面改性方法，通过乙醇溶液在陶瓷铸造砂表面包覆对甲苯磺酸（PTSA）。当PTSA含量为0.4–0.6 wt.%时，改性粉末的休止角达到29–31°，生坯抗弯强度为1.5 MPa，尺寸偏差在±0.21 mm以内。随后采用多循环硅溶胶真空浸渗与烧结工艺：经过两个循环后，室温抗弯强度达到21.17 MPa，1500 °C抗弯强度达到7.35 MPa。为改善浸渗型壳内表面粗糙度较差（Ra ≥ 19.07 μm）的问题，采用复合流平方法（面层浆料+振动抛光），使Ra从直接涂覆的8.99 μm在24 h后降低至4.21 μm，同时涂层厚度从1.05 mm减小至0.01 mm。采用镍基高温合金在1550 °C下对叶轮型壳进行的铸造试验表明，型壳能够承受热与机械载荷。本研究提供了一种综合的材料与工艺策略——集成粉末表面工程、浸渗后强化与内表面流平——以推动BJ技术向高性能熔模铸造陶瓷型壳制造方向发展。"
   }
 ]

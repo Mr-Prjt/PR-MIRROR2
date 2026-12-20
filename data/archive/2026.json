@@ -1,5 +1,67 @@
 [
   {
+    "id": "0daa5144dee0",
+    "category": "其他前沿",
+    "date": "2026-06-22",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "ACS Omega",
+    "issn": "2470-1343",
+    "impactFactor": 6.1,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "fzu",
+        "name": "福州大学（李福山）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Dual-Scandium-Capped Boron Cage: Structural and Electronic Properties of B 10 Sc 2",
+    "authors": "Shu‐Juan Gao, Chong Hu, F S Li, Er-Jie Shen, Wen-Kai Shi, Jia-Xin Wang",
+    "abstract": "Boron clusters exhibit a remarkable propensity to adopt planar or quasi-planar geometries owing to their electron-deficient nature and extensive multicenter bonding. Doping with heteroatoms, particularly transition metals, offers a powerful strategy to redirect these structural preferences and stabilize novel three-dimensional architectures. Herein, we present a comprehensive computational investigation of the geometric structure, electronic properties, and chemical bonding of the binary discandium-doped boron cluster of B10Sc2. In stark contrast to the planar bare B10 cluster, the B10Sc2 global minimum can be described as an elongated boron cage composed of ten boron atoms, with two scandium atoms symmetrically anchored at opposite ends. Chemical bonding analysis reveals a sophisticated bonding manifold characterized by dual 10π/6σ aromaticity, wherein a globally delocalized π dectet and a σ sextet cooperatively stabilize the cage framework. Notably, the scandium d orbitals actively participate in the delocalized π system, contributing approximately one electron to the aromatic network. This study elucidates the critical role of scandium in stabilizing an unprecedented boron cage skeleton and establishing dual aromatic character, offering new theoretical insights into the structure-bonding relationships in transition-metal-doped boron clusters.",
+    "tags": [],
+    "doi": "10.1021/acsomega.6c04129",
+    "url": "https://doi.org/10.1021/acsomega.6c04129",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "双钪封端硼笼：B10Sc2 的结构与电子性质",
+    "abstractZh": "硼簇因其缺电子性质和广泛的多中心成键而表现出显著的平面或准平面几何构型倾向。引入杂原子，尤其是过渡金属掺杂，为改变这些结构偏好并稳定新型三维构型提供了有力策略。本文对二元双钪掺杂硼簇 B10Sc2 的几何结构、电子性质和化学成键进行了系统的计算研究。与平面的裸 B10 簇形成鲜明对比，B10Sc2 的全局极小可描述为由十个硼原子构成的拉长硼笼，两个钪原子对称地锚定于其两端。化学成键分析揭示了一种复杂的成键模式，其特征为双重 10π/6σ 芳香性，其中全局离域的 π 十电子体系和 σ 六电子体系协同稳定笼状骨架。值得注意的是，钪的 d 轨道积极参与离域 π 体系，向芳香网络贡献约一个电子。本研究阐明了钪在稳定前所未有的硼笼骨架并建立双重芳香性中的关键作用，为过渡金属掺杂硼簇中的结构-成键关系提供了新的理论见解。"
+  },
+  {
+    "id": "6045466469b3",
+    "category": "其他前沿",
+    "date": "2026-06-22",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of Materials Research and Technology",
+    "issn": "2238-7854",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "fzu",
+        "name": "福州大学（李福山）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Fabrication and performance of binder jetting ceramic shells via PTSA powder modification and cyclic infiltration–leveling post-treatment",
+    "authors": "Xiaohan Cui, Zhehan Li, Yetao Li, Weibo Jia, Yaozhong Zhang, F S Li",
+    "abstract": ": Binder jetting (BJ) faces two key challenges for the investment casting of superalloys: poor powder flowability when mixed with liquid furan resin curing agents, and insufficient thermo-mechanical strength of the printed shells. This work develops a surface modification method by coating ceramic foundry sand with p-toluenesulfonic acid (PTSA) via an ethanol solution. With 0.4–0.6 wt.% PTSA, the modified powder achieves a 29–31° angle of repose, a green bending strength of 1.5 MPa, and a dimensional deviation within ±0.21 mm. A multi-cycle silica sol vacuum infiltration and sintering process is then applied: after two cycles, the room-temperature bending strength reaches 21.17 MPa and the 1500 °C bending strength reaches 7.35 MPa. To improve the poor inner surface roughness (Ra ≥ 19.07 μm) of the infiltrated shells, a combined leveling method (face-coat slurry + vibratory polishing) reduces Ra from 8.99 μm (directly coated) to 4.21 μm after 24 h, while the coating thickness decreases from 1.05 mm to 0.01 mm. Casting trials of an impeller shell using a Ni-based superalloy at 1550 °C demonstrate that the shells withstand the thermal and mechanical loads. This work provides a comprehensive material and process strategy – integrating powder surface engineering, post-infiltration strengthening, and inner surface leveling – to advance BJ technology toward high-performance ceramic shell manufacturing for investment casting.",
+    "tags": [],
+    "doi": "10.1016/j.jmrt.2026.06.183",
+    "url": "https://doi.org/10.1016/j.jmrt.2026.06.183",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "通过PTSA粉末改性与循环浸渗-流平后处理的粘结剂喷射陶瓷型壳的制备与性能",
+    "abstractZh": "粘结剂喷射（BJ）在高温合金熔模铸造中面临两大关键挑战：与液体呋喃树脂固化剂混合时粉末流动性差，以及打印型壳的热机械强度不足。本研究开发了一种表面改性方法，通过乙醇溶液在陶瓷铸造砂表面包覆对甲苯磺酸（PTSA）。当PTSA含量为0.4–0.6 wt.%时，改性粉末的休止角达到29–31°，生坯抗弯强度为1.5 MPa，尺寸偏差在±0.21 mm以内。随后采用多循环硅溶胶真空浸渗与烧结工艺：经过两个循环后，室温抗弯强度达到21.17 MPa，1500 °C抗弯强度达到7.35 MPa。为改善浸渗型壳内表面粗糙度较差（Ra ≥ 19.07 μm）的问题，采用复合流平方法（面层浆料+振动抛光），使Ra从直接涂覆的8.99 μm在24 h后降低至4.21 μm，同时涂层厚度从1.05 mm减小至0.01 mm。采用镍基高温合金在1550 °C下对叶轮型壳进行的铸造试验表明，型壳能够承受热与机械载荷。本研究提供了一种综合的材料与工艺策略——集成粉末表面工程、浸渗后强化与内表面流平——以推动BJ技术向高性能熔模铸造陶瓷型壳制造方向发展。"
+  },
+  {
     "id": "6db469364294",
     "category": "其他前沿",
     "date": "2026-06-21",
