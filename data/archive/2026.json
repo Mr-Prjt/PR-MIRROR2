@@ -1,5 +1,35 @@
 [
   {
+    "id": "5a6de1ebb21c",
+    "category": "其他前沿",
+    "date": "2026-06-23",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Waste Management",
+    "issn": "0956-053X",
+    "impactFactor": 9.2,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "fzu",
+        "name": "福州大学（李福山）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "A comprehensive survey of data-driven technologies for construction solid waste recycling systems",
+    "authors": "F S Li, Mohan Niu, Honggui Han, Nan Zhang",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/j.wasman.2026.115681",
+    "url": "https://doi.org/10.1016/j.wasman.2026.115681",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "建筑固体废物回收系统数据驱动技术综合综述"
+  },
+  {
     "id": "0daa5144dee0",
     "category": "其他前沿",
     "date": "2026-06-22",

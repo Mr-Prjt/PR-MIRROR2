@@ -1822,6 +1822,37 @@
     "abstractZh": "本研究评估了来自双孢蘑菇[Portobello品种]的天然提取物作为染料敏化太阳能电池[DSSCs]光敏剂的光电化学性能。采用介孔TiO2制备光阳极，并对活性炭对电极进行催化热活化。在自然太阳辐照[930 W/m]下的光电表征表明，DOPA-黑色素发色团促进了有效的电荷注入。原型器件实现了最高开路电压[Voc]为34.2 mV、填充因子[FF]为0.454，以及总功率转换效率[η]为0.0374%。这些结果证实了粗真菌生物质用于可持续光电器件的稳定性和技术可行性，并为未纯化生物敏化剂设定了实验基线。"
   },
   {
+    "id": "4f3a0801585f",
+    "category": "其他前沿",
+    "date": "2026-12-19",
+    "fetchedAt": "2026-12-21T08:50:58+08:00",
+    "journal": "Journal of the American Chemical Society",
+    "issn": "0002-7863",
+    "impactFactor": 14.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "uchicago",
+        "name": "芝加哥大学（Talapin）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "13C and 35Cl Nuclear Magnetic Resonance Crystallography of Chlorine-Terminated MXenes",
+    "authors": "Akila M. S. Karapitiye Pathiranage, Abu Rashed Md. Shawon, Young‐Hwan Kim, Yinan Yang, Lukman Yunusa, Noah L. Mason et al.",
+    "abstract": "MXenes are a family of two-dimensional (2D) transition metal carbides and nitrides with unique chemical and physical properties. Halide-terminated MXenes are of particular interest due to their regular surface structures and high reactivity. Here we characterize Ti3C2Cl2, Ti2CCl2, Nb2CCl2, and Zr2CCl2 MXenes with a combination of 13C and 35Cl solid-state Nuclear Magnetic Resonance (SSNMR) spectroscopy and density functional theory (DFT) computational studies. 35Cl SSNMR spectra of Ti3C2Cl2 and Ti2CCl2 reveal well-defined central transition powder patterns, with relatively small quadrupolar coupling constants, consistent with μ3 coordination of Cl to three surface Ti atoms. Planewave DFT calculations of the electric field gradient (EFG) tensors reproduce the experimentally observed 35Cl SSNMR spectra. Nb2CCl2 and Zr2CCl2 exhibit broadened 35Cl central transition powder patterns suggestive of disordered surface terminations. Distinct 13C chemical shifts are observed for the MXenes and are accurately reproduced by DFT calculations that account for coupling interactions with conduction band electrons. 2D 13C{35Cl} SSNMR experiments were performed on Ti3C2Cl2, Ti2CCl2, and Zr2CCl2 to probe the distance between 35Cl and 13C atoms of the MXenes. Notably, 13C{35Cl} spin-echo double resonance (SEDOR) dephasing curves can be measured. The 13C{35Cl} SEDOR curves can be accurately simulated by using DFT-optimized structural models as inputs to the INTERFACES computer program. These results establish the combination of SSNMR spectroscopy and DFT as a powerful approach for determining the atomic-level structures of halide-terminated MXenes and other functionalized two-dimensional materials.",
+    "tags": [],
+    "doi": "10.1021/jacs.6c17891",
+    "url": "https://doi.org/10.1021/jacs.6c17891",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "氯端基MXenes的13C与35Cl核磁共振晶体学研究",
+    "abstractZh": "MXenes是一类具有独特化学与物理性质的二维（2D）过渡金属碳化物和氮化物。卤素端基MXenes因其规则的表面结构和较高的反应活性而备受关注。本文结合13C与35Cl固态核磁共振（SSNMR）波谱和密度泛函理论（DFT）计算研究，对Ti3C2Cl2、Ti2CCl2、Nb2CCl2和Zr2CCl2 MXenes进行了表征。Ti3C2Cl2和Ti2CCl2的35Cl SSNMR谱图显示出轮廓清晰的中心跃迁粉末谱图，其四极耦合常数相对较小，与Cl以μ3配位方式连接三个表面Ti原子相一致。平面波DFT计算得到的电场梯度（EFG）张量重现了实验观察到的35Cl SSNMR谱图。Nb2CCl2和Zr2CCl2表现出展宽的35Cl中心跃迁粉末谱图，表明其表面端基存在无序性。观察到MXenes具有明显的13C化学位移，且考虑与导带电子耦合相互作用的DFT计算能够准确重现这些化学位移。对Ti3C2Cl2、Ti2CCl2和Zr2CCl2进行了二维13C{35Cl} SSNMR实验，以探测MXenes中35Cl与13C原子之间的距离。值得注意的是，可以测量13C{35Cl}自旋回波双共振（SEDOR）去相位曲线。以DFT优化的结构模型作为INTERFACES计算机程序的输入，可以准确模拟13C{35Cl} SEDOR曲线。这些结果确立了SSNMR波谱与DFT相结合是确定卤素端基MXenes及其他功能化二维材料原子级结构的一种有力方法。"
+  },
+  {
     "id": "70f77529d51d",
     "category": "LED",
     "date": "2026-12-18",
@@ -2052,6 +2083,32 @@
     ],
     "titleZh": "用于钙钛矿/硅叠层太阳能电池的反应等离子体沉积SnOx缓冲层",
     "abstractZh": "摘要：钙钛矿/硅叠层太阳能电池正迅速成为突破Shockley–Queisser极限并实现高功率转换效率的主流架构之一。在单片叠层器件中，位于钙钛矿顶电池之上的窗口叠层对于平衡光学透过率、横向导电性与界面稳定性起着关键作用。C60/ALD-SnOx/TCO窗口层可提供溅射保护与能级匹配，但受限于低温ALD工艺的制约，包括致密化不完全、化学计量比波动以及对钙钛矿表面潜在的化学扰动。本文提出一种RPD-SnOx缓冲层，作为单片钙钛矿/硅叠层电池中无需ALD的替代方案。RPD工艺可在室温下沉积致密、保形且化学计量比可控的SnOx，从而构建低损伤界面，在保持钙钛矿光电完整性的同时，提供透过率、导电性以及与溅射TCO的界面结合力。与传统ALD-SnOx相比，RPD-SnOx具有更匹配的能级结构，并在钙钛矿/C60界面处增强了载流子抽取。因此，倒置半透明PSC实现了20.8%的效率，单片钙钛矿/硅叠层电池的PCE达到31.54%，且具备运行耐久性，在连续光照500 h后仍保持初始效率的93.5%。本工作展示了一种室温RPD生长的SnOx缓冲层作为单片钙钛矿/硅叠层电池的无ALD界面层，并与传统ALD-SnOx进行了系统对比。"
+  },
+  {
+    "id": "290254262ffc",
+    "category": "LED",
+    "date": "2026-12-18",
+    "fetchedAt": "2026-12-21T08:50:58+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Defect Passivation and Carrier Regulation for High‐Efficiency CsSnI\n                    <sub>3</sub>\n                    Perovskite LEDs via Buried Interface Modification Strategy",
+    "authors": "Junnan Wang, Chunli Zhao, Jinli Liu, Jiaqi Wang, Xueting Liu, Yourong Wu et al.",
+    "abstract": "ABSTRACT Lead‐free CsSnI 3 perovskite light‐emitting diodes (PeLEDs) offer distinct prospects for near‐infrared (NIR) emitters owing to their emission wavelengths exceeding 900 nm. Nevertheless, their device performance is still limited by Sn 2+ oxidation, discontinuous film formation and mismatched carrier injection. These problems are particularly pronounced at the buried PEDOT:PSS/CsSnI 3 interface. Herein, we used 3,3,3‐trifluoropropyltrimethoxysilane (TFPTMS) to engineer the buried interface and create bridging interactions between PEDOT:PSS and CsSnI 3 layers. Upon hydrolysis and condensation, TFPTMS constructs a siloxane‐based interlayer firmly anchored on the PEDOT:PSS surface. Benefiting from fluorinated moieties (‐CF 3 ), this interlayer creates a more hydrophobic interfacial microenvironment. Meanwhile, the CF 3 groups interact with undercoordinated Sn 2+ through F···Sn coordination bonds, thereby alleviating Sn‐derived defects and suppressing interfacial non‐radiative recombination. Meanwhile, TFPTMS induces an interfacial dipole to restrain over‐injection of holes from PEDOT:PSS and realize balanced carrier recombination in the emitting layer. The resulting PeLEDs exhibit a NIR emission peak at 943 nm, achieving a peak external quantum efficiency (EQE) of 8.9% and a maximum radiance of 108 W sr −1 m −2 . This work establishes an innovative paradigm to boost the device performance of Sn‐based perovskite optoelectronic semiconductors with pronounced intrinsic carrier polarization via multifunctional buried‐interface modulation.",
+    "tags": [
+      "Passivation"
+    ],
+    "doi": "10.1002/adfm.80330",
+    "url": "https://doi.org/10.1002/adfm.80330",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "基于埋底界面修饰策略的高效CsSnI3钙钛矿LED缺陷钝化与载流子调控",
+    "abstractZh": "摘要：无铅CsSnI3钙钛矿发光二极管（PeLEDs）因其发射波长超过900 nm，在近红外（NIR）发射体方面具有独特前景。然而，其器件性能仍受限于Sn2+氧化、薄膜不连续形成以及载流子注入失配。这些问题在埋底PEDOT:PSS/CsSnI3界面处尤为突出。在此，我们采用3,3,3-三氟丙基三甲氧基硅烷（TFPTMS）对埋底界面进行工程化修饰，并在PEDOT:PSS与CsSnI3层之间构建桥接相互作用。经水解和缩合后，TFPTMS构建出牢固锚定在PEDOT:PSS表面的硅氧烷基中间层。得益于含氟基团（-CF3），该中间层形成了更疏水的界面微环境。同时，CF3基团通过F···Sn配位键与配位不足的Sn2+相互作用，从而减轻Sn相关缺陷并抑制界面非辐射复合。此外，TFPTMS诱导界面偶极，抑制来自PEDOT:PSS的空穴过度注入，并在发光层中实现平衡的载流子复合。所得PeLEDs在943 nm处呈现NIR发射峰，实现8.9%的峰值外量子效率（EQE）和108 W sr−1 m−2的最大辐射亮度。本工作建立了一种创新范式，通过多功能埋底界面调控来提升具有显著本征载流子极化的Sn基钙钛矿光电子半导体的器件性能。"
   },
   {
     "id": "61f3433d83da",
@@ -13215,35 +13272,5 @@
     ],
     "titleZh": "量子反作用扩展了软极性半导体中的激子希尔伯特空间",
     "abstractZh": "固体中的电子激发通常按如下层级描述：先定义激子哈密顿量，随后晶格通过重整化、弛豫和退相干起作用。该图像假设在光激发时刻，光学可及的激子流形已经存在。本文表明，这一假设在软极性半导体中不成立。利用飞秒相干多维光谱研究铅卤钙钛矿纳米晶，我们观察到电子激发与集体晶格极化场之间的量子反作用，该反作用实时扩展了激子希尔伯特空间。光脉冲首先制备激子极化 X1。第二种构型 X2 仅在极化子场形成之后才出现，而相干的 X1-X2 耦合在更晚时间出现。因此，态形成与相干性形成被分辨为准粒子形成的不同阶段。相反，CdSe 量子点表现出常规极限：激子态与耦合在零时刻即已存在，且仅受到声子的弱微扰。观测到的对角和反对角劈裂随纳米晶尺寸增大而增加，并与辐射振子强度相关，这与简单量子限域的预期相反。一个动力学极化子场模型将晶格极化描述为序参量，该序参量扩展光学可及流形并产生时间相关的相干耦合。这些结果表明，强系统-浴耦合能够主动产生激子态及其演化的相干流形。"
-  },
-  {
-    "id": "5a6de1ebb21c",
-    "category": "其他前沿",
-    "date": "2026-06-23",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Waste Management",
-    "issn": "0956-053X",
-    "impactFactor": 9.2,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "fzu",
-        "name": "福州大学（李福山）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "A comprehensive survey of data-driven technologies for construction solid waste recycling systems",
-    "authors": "F S Li, Mohan Niu, Honggui Han, Nan Zhang",
-    "abstract": "",
-    "tags": [],
-    "doi": "10.1016/j.wasman.2026.115681",
-    "url": "https://doi.org/10.1016/j.wasman.2026.115681",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "建筑固体废物回收系统数据驱动技术综合综述"
   }
 ]
