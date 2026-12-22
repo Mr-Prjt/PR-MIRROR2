@@ -1822,6 +1822,83 @@
     "abstractZh": "本研究评估了来自双孢蘑菇[Portobello品种]的天然提取物作为染料敏化太阳能电池[DSSCs]光敏剂的光电化学性能。采用介孔TiO2制备光阳极，并对活性炭对电极进行催化热活化。在自然太阳辐照[930 W/m]下的光电表征表明，DOPA-黑色素发色团促进了有效的电荷注入。原型器件实现了最高开路电压[Voc]为34.2 mV、填充因子[FF]为0.454，以及总功率转换效率[η]为0.0374%。这些结果证实了粗真菌生物质用于可持续光电器件的稳定性和技术可行性，并为未纯化生物敏化剂设定了实验基线。"
   },
   {
+    "id": "4d2706a5329f",
+    "category": "太阳能电池",
+    "date": "2026-12-21",
+    "fetchedAt": "2026-12-22T11:00:12+08:00",
+    "journal": "Nature Energy",
+    "issn": "2058-7546",
+    "impactFactor": 49.7,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
+    "authors": "",
+    "abstract": "Nature Energy, Published online: 21 December 2026; doi:10.1038/s41560-026-02140-4 The inhomogeneous vertical distribution of A-site cations in wide-bandgap perovskites limits solar cell stability. Hu et al. introduce a self-assembled molecule into the perovskite ink for selective interaction with cations, enabling balanced crystallization kinetics.",
+    "tags": [
+      "Tandem"
+    ],
+    "doi": "10.1038/s41560-026-02140-4",
+    "url": "https://www.nature.com/articles/s41560-026-02140-4",
+    "sources": [
+      "rss"
+    ],
+    "titleZh": "利用自组装分子均匀化宽带隙钙钛矿中的阳离子以实现空气环境制备的钙钛矿–有机叠层组件",
+    "abstractZh": "《Nature Energy》，在线发表：2026年12月21日；doi:10.1038/s41560-026-02140-4。宽带隙钙钛矿中A位阳离子的垂直分布不均匀限制了太阳能电池的稳定性。Hu等人将一种自组装分子引入钙钛矿墨水中，使其与阳离子发生选择性相互作用，从而实现平衡的结晶动力学。"
+  },
+  {
+    "id": "6732466de383",
+    "category": "太阳能电池",
+    "date": "2026-12-21",
+    "fetchedAt": "2026-12-22T11:00:12+08:00",
+    "journal": "ACS Energy Letters",
+    "issn": "2380-8195",
+    "impactFactor": 19.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Capillary-Assisted Deposition Enables Scalable Self-Assembled Monolayers for Perovskite Photovoltaics",
+    "authors": "Anil Reddy Pininti, Subhashri Mannar, Adi Prasetio, Shynggys Zhumagali, Sofiia Kosar, Thomas G. Allen et al.",
+    "abstract": "Abstract Translating self-assembled monolayer (SAM)-based perovskite photovoltaics from small-area cells to large-scale devices remains challenging, as existing deposition methods struggle to maintain homogeneous molecular interfaces at scale and are often material-, solvent-, or equipment-intensive. Here, we introduce a simple capillary-assisted coating strategy that delivers SAM interfaces and photovoltaic performance comparable to spin coating, while reducing material and equipment demands and enabling wide-bandgap perovskite modules up to 105 cm2 with ∼17% efficiency.",
+    "tags": [
+      "Perovskite Solar",
+      "SAM"
+    ],
+    "doi": "10.1021/acsenergylett.6c03255",
+    "url": "https://doi.org/10.1021/acsenergylett.6c03255",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "毛细管辅助沉积实现可扩展的自组装单分子层用于钙钛矿光伏",
+    "abstractZh": "将基于自组装单分子层（SAM）的钙钛矿光伏从小面积电池推广至大规模器件仍具挑战性，现有沉积方法难以在规模化条件下保持均一的分子界面，且往往对材料、溶剂或设备要求较高。在此，我们提出一种简单的毛细管辅助涂布策略，可构建与旋涂相当质量的SAM界面及光伏性能，同时降低材料与设备需求，并实现了面积达105 cm2、效率约17%的宽带隙钙钛矿组件。"
+  },
+  {
+    "id": "3c2fd96b4b03",
+    "category": "太阳能电池",
+    "date": "2026-12-20",
+    "fetchedAt": "2026-12-22T11:00:12+08:00",
+    "journal": "Advanced Energy Materials",
+    "issn": "1614-6832",
+    "impactFactor": 22.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Unraveling the Roles of Shallow, Deep, and Auger Trapping in Charge Carrier Recombination in Triple‐Cation Perovskites",
+    "authors": "Jitendra Kumar, Thomas Kirchartz, Alexandr Marunchenko, Alexander Kiligaridis, Shraddha M. Rao, Shivam Singh et al.",
+    "abstract": "ABSTRACT Understanding charge‐carrier recombination in metal halide perovskites is essential for accurately identifying the factors limiting solar cell efficiency, yet it remains challenging due to the interplay of multiple competing processes. Here, we combine time‐resolved photoluminescence and excitation‐dependent photoluminescence quantum yield measurements over a wide range of fluences and repetition rates to investigate recombination dynamics in triple‐cation perovskite thin films. By jointly analyzing these multidimensional datasets, we develop a unified model that quantitatively reproduces both photoluminescence decays and absolute quantum yields across all excitation conditions. Our results reveal the coexistence of deep and shallow traps, as well as a second‐order nonradiative recombination pathway attributed to Auger‐assisted trapping. Importantly, this mechanism dominates under one‐sun illumination, making it a critical limiting factor for photovoltaic performance. These findings provide a comprehensive framework for understanding recombination in perovskites and highlight the importance of higher‐order defect‐mediated processes in determining their efficiency.",
+    "tags": [],
+    "doi": "10.1002/aenm.71898",
+    "url": "https://doi.org/10.1002/aenm.71898",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "揭示浅能级陷阱、深能级陷阱和俄歇俘获在三阳离子钙钛矿载流子复合中的作用",
+    "abstractZh": "理解金属卤化物钙钛矿中的载流子复合对于准确识别限制太阳能电池效率的因素至关重要，但由于多种竞争过程的相互作用，这仍然具有挑战性。在此，我们结合时间分辨光致发光和激发依赖的光致发光量子产率测量，在广泛的注量和重复频率范围内研究三阳离子钙钛矿薄膜中的复合动力学。通过联合分析这些多维数据集，我们建立了一个统一模型，该模型能够定量重现所有激发条件下的光致发光衰减和绝对量子产率。我们的结果揭示了深陷阱和浅陷阱的共存，以及一种归因于俄歇辅助俘获的二阶非辐射复合通道。重要的是，该机制在一个太阳光强照射下占主导地位，使其成为光伏性能的关键限制因素。这些发现为理解钙钛矿中的复合提供了一个全面的框架，并凸显了高阶缺陷介导过程在决定其效率方面的重要性。"
+  },
+  {
     "id": "4f3a0801585f",
     "category": "其他前沿",
     "date": "2026-12-19",
@@ -13180,97 +13257,5 @@
       "openalex_backfill"
     ],
     "titleZh": "利用烯烃结合原子位点对轻质烃进行电驱动直接环氧化"
-  },
-  {
-    "id": "c4c0e1e7f0f8",
-    "category": "其他前沿",
-    "date": "2026-06-24",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Nature",
-    "issn": "0028-0836",
-    "impactFactor": 50.5,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "eth",
-        "name": "ETH Zurich（Norris/Kovalenko）",
-        "region": "国际顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Fourier pixels for bidirectional light control",
-    "authors": "Yannik M. Glauser, Sander J. W. Vonk, David B. Seda, Hannah Niese, Boris De Jong, Matthieu F. Bidaut et al.",
-    "abstract": "Digital cameras1 and displays2 use picture elements (pixels3) that perform a single function: detecting or emitting light intensity. To exploit the full information content of electromagnetic waves, more advanced elements are required. This has driven the development of multifunctional components that, for example, simultaneously detect and emit intensity4,5 or extract intensity and spectral information6-8. However, no pixel exists that both senses and generates optical wavefronts with full control over amplitude, phase and polarization, limiting bidirectional control and feedback of sophisticated light fields. Here we present a route to such pixels by demonstrating a versatile platform of miniaturized diffractive elements based on Fourier optics9. We use plasmonic surface waves10, which propagate coherently11 and efficiently12-15 across metallic surfaces. When these plasmons are launched towards wavy microstructures16 designed with simple Fourier analysis, arbitrary and background-free optical wavefronts are generated. Conversely, incoming light can be sensed, and its amplitude, phase and polarization can be fully characterized. By combining or superposing several such components, we create multifunctional 'Fourier pixels' that provide compact and accurate control over the optical field. Our approach, which we extend to photonic waveguide modes, establishes a scalable, universal architecture for vectorially programmable pixels with applications in adaptive optics17,18, holographic displays19-21, optical communication22,23 and quantum information processing24.",
-    "tags": [],
-    "doi": "10.1038/s41586-026-10681-7",
-    "url": "https://doi.org/10.1038/s41586-026-10681-7",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "用于双向光控制的傅里叶像素",
-    "abstractZh": "数码相机[1]和显示器[2]使用仅执行单一功能的图像元素（像素[3]）：探测或发射光强。为了充分利用电磁波的全部信息内容，需要更先进的元件。这推动了多功能元件的发展，例如可同时探测和发射强度[4,5]，或提取强度与光谱信息[6-8]。然而，尚不存在既能感知又能生成光波前、并可对振幅、相位和偏振进行全控制的像素，这限制了对复杂光场的双向控制与反馈。在此，我们通过展示基于傅里叶光学[9]的微型衍射元件通用平台，提出了一条实现此类像素的途径。我们利用等离激元表面波[10]，其可在金属表面相干[11]且高效[12-15]地传播。当这些等离激元被导向通过简单傅里叶分析设计的波浪形微结构[16]时，可生成任意且无背景的光波前。反过来，入射光可被感知，其振幅、相位和偏振可被完全表征。通过组合或叠加若干此类元件，我们构建了多功能“傅里叶像素”，可对光场实现紧凑而精确的控制。我们的方法还可推广至光子波导模式，为矢量可编程像素建立了一种可扩展的通用架构，并应用于自适应光学[17,18]、全息显示[19-21]、光通信[22,23]和量子信息处理[24]。"
-  },
-  {
-    "id": "16c89ca20d71",
-    "category": "其他前沿",
-    "date": "2026-06-24",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Nature Photonics",
-    "issn": "1749-4885",
-    "impactFactor": 32.3,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "uchicago",
-        "name": "芝加哥大学（Talapin）",
-        "region": "国际顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Self-organized nanoplasmonic artificial leaf for hot-carrier bioelectronic interfaces",
-    "authors": "Pengju Li, Mengzhan Liufu, Cooper R. Johnston, Young‐Woo Pyo, Yuze Zheng, Guangqing Yang et al.",
-    "abstract": "",
-    "tags": [],
-    "doi": "10.1038/s41566-026-01949-5",
-    "url": "https://doi.org/10.1038/s41566-026-01949-5",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "面向热载流子生物电子界面的自组织纳米等离激元人工叶片"
-  },
-  {
-    "id": "8e44e48aff56",
-    "category": "其他前沿",
-    "date": "2026-06-24",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "arXiv",
-    "issn": "2331-8422",
-    "impactFactor": null,
-    "ifEstimated": false,
-    "quartile": "",
-    "isPreprint": true,
-    "groups": [
-      {
-        "groupId": "eth",
-        "name": "ETH Zurich（Norris/Kovalenko）",
-        "region": "国际顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Quantum Back-Action Expands the Excitonic Hilbert Space in a Soft Polar Semiconductor",
-    "authors": "Arnab Ghosh, Patrick J. Brosseau, Priya Nagpal, Dmitry N. Dirin, Rui Tao, Maksym V. Kovalenko et al.",
-    "abstract": "Electronic excitations in solids are commonly described within a hierarchy in which the excitonic Hamiltonian is defined first and the lattice acts later through renormalization, relaxation, and dephasing. This picture assumes that the optically accessible excitonic manifold is already present at the moment of photoexcitation. Here we show that this assumption fails in a soft polar semiconductor. Using femtosecond coherent multidimensional spectroscopy on lead-halide perovskite nanocrystals, we observe quantum back-action between an electronic excitation and a collective lattice-polarization field that expands the excitonic Hilbert space in real time. The optical pulse first prepares an excitonic polarization, X1. A second configuration, X2, emerges only after the polaron field develops, while coherent X1-X2 coupling appears at later times. State formation and coherence formation are therefore resolved as distinct stages of quasiparticle formation. In contrast, CdSe quantum dots exhibit the conventional limit in which excitonic states and couplings are present at time zero and are only weakly perturbed by phonons. The observed diagonal and anti-diagonal splittings increase with nanocrystal size and correlate with radiative oscillator strength, opposite to expectations from simple quantum confinement. A dynamical polaron-field model describes the lattice polarization as an order parameter that expands the optically accessible manifold and generates time-dependent coherent coupling. These results show that strong system-bath coupling can actively create excitonic states and the coherent manifold in which they evolve.",
-    "tags": [],
-    "doi": "10.48550/arxiv.2606.26063",
-    "url": "https://doi.org/10.48550/arxiv.2606.26063",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "量子反作用扩展了软极性半导体中的激子希尔伯特空间",
-    "abstractZh": "固体中的电子激发通常按如下层级描述：先定义激子哈密顿量，随后晶格通过重整化、弛豫和退相干起作用。该图像假设在光激发时刻，光学可及的激子流形已经存在。本文表明，这一假设在软极性半导体中不成立。利用飞秒相干多维光谱研究铅卤钙钛矿纳米晶，我们观察到电子激发与集体晶格极化场之间的量子反作用，该反作用实时扩展了激子希尔伯特空间。光脉冲首先制备激子极化 X1。第二种构型 X2 仅在极化子场形成之后才出现，而相干的 X1-X2 耦合在更晚时间出现。因此，态形成与相干性形成被分辨为准粒子形成的不同阶段。相反，CdSe 量子点表现出常规极限：激子态与耦合在零时刻即已存在，且仅受到声子的弱微扰。观测到的对角和反对角劈裂随纳米晶尺寸增大而增加，并与辐射振子强度相关，这与简单量子限域的预期相反。一个动力学极化子场模型将晶格极化描述为序参量，该序参量扩展光学可及流形并产生时间相关的相干耦合。这些结果表明，强系统-浴耦合能够主动产生激子态及其演化的相干流形。"
   }
 ]

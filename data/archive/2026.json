@@ -1,5 +1,97 @@
 [
   {
+    "id": "c4c0e1e7f0f8",
+    "category": "其他前沿",
+    "date": "2026-06-24",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nature",
+    "issn": "0028-0836",
+    "impactFactor": 50.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Fourier pixels for bidirectional light control",
+    "authors": "Yannik M. Glauser, Sander J. W. Vonk, David B. Seda, Hannah Niese, Boris De Jong, Matthieu F. Bidaut et al.",
+    "abstract": "Digital cameras1 and displays2 use picture elements (pixels3) that perform a single function: detecting or emitting light intensity. To exploit the full information content of electromagnetic waves, more advanced elements are required. This has driven the development of multifunctional components that, for example, simultaneously detect and emit intensity4,5 or extract intensity and spectral information6-8. However, no pixel exists that both senses and generates optical wavefronts with full control over amplitude, phase and polarization, limiting bidirectional control and feedback of sophisticated light fields. Here we present a route to such pixels by demonstrating a versatile platform of miniaturized diffractive elements based on Fourier optics9. We use plasmonic surface waves10, which propagate coherently11 and efficiently12-15 across metallic surfaces. When these plasmons are launched towards wavy microstructures16 designed with simple Fourier analysis, arbitrary and background-free optical wavefronts are generated. Conversely, incoming light can be sensed, and its amplitude, phase and polarization can be fully characterized. By combining or superposing several such components, we create multifunctional 'Fourier pixels' that provide compact and accurate control over the optical field. Our approach, which we extend to photonic waveguide modes, establishes a scalable, universal architecture for vectorially programmable pixels with applications in adaptive optics17,18, holographic displays19-21, optical communication22,23 and quantum information processing24.",
+    "tags": [],
+    "doi": "10.1038/s41586-026-10681-7",
+    "url": "https://doi.org/10.1038/s41586-026-10681-7",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "用于双向光控制的傅里叶像素",
+    "abstractZh": "数码相机[1]和显示器[2]使用仅执行单一功能的图像元素（像素[3]）：探测或发射光强。为了充分利用电磁波的全部信息内容，需要更先进的元件。这推动了多功能元件的发展，例如可同时探测和发射强度[4,5]，或提取强度与光谱信息[6-8]。然而，尚不存在既能感知又能生成光波前、并可对振幅、相位和偏振进行全控制的像素，这限制了对复杂光场的双向控制与反馈。在此，我们通过展示基于傅里叶光学[9]的微型衍射元件通用平台，提出了一条实现此类像素的途径。我们利用等离激元表面波[10]，其可在金属表面相干[11]且高效[12-15]地传播。当这些等离激元被导向通过简单傅里叶分析设计的波浪形微结构[16]时，可生成任意且无背景的光波前。反过来，入射光可被感知，其振幅、相位和偏振可被完全表征。通过组合或叠加若干此类元件，我们构建了多功能“傅里叶像素”，可对光场实现紧凑而精确的控制。我们的方法还可推广至光子波导模式，为矢量可编程像素建立了一种可扩展的通用架构，并应用于自适应光学[17,18]、全息显示[19-21]、光通信[22,23]和量子信息处理[24]。"
+  },
+  {
+    "id": "16c89ca20d71",
+    "category": "其他前沿",
+    "date": "2026-06-24",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nature Photonics",
+    "issn": "1749-4885",
+    "impactFactor": 32.3,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "uchicago",
+        "name": "芝加哥大学（Talapin）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Self-organized nanoplasmonic artificial leaf for hot-carrier bioelectronic interfaces",
+    "authors": "Pengju Li, Mengzhan Liufu, Cooper R. Johnston, Young‐Woo Pyo, Yuze Zheng, Guangqing Yang et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1038/s41566-026-01949-5",
+    "url": "https://doi.org/10.1038/s41566-026-01949-5",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "面向热载流子生物电子界面的自组织纳米等离激元人工叶片"
+  },
+  {
+    "id": "8e44e48aff56",
+    "category": "其他前沿",
+    "date": "2026-06-24",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "arXiv",
+    "issn": "2331-8422",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": true,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Quantum Back-Action Expands the Excitonic Hilbert Space in a Soft Polar Semiconductor",
+    "authors": "Arnab Ghosh, Patrick J. Brosseau, Priya Nagpal, Dmitry N. Dirin, Rui Tao, Maksym V. Kovalenko et al.",
+    "abstract": "Electronic excitations in solids are commonly described within a hierarchy in which the excitonic Hamiltonian is defined first and the lattice acts later through renormalization, relaxation, and dephasing. This picture assumes that the optically accessible excitonic manifold is already present at the moment of photoexcitation. Here we show that this assumption fails in a soft polar semiconductor. Using femtosecond coherent multidimensional spectroscopy on lead-halide perovskite nanocrystals, we observe quantum back-action between an electronic excitation and a collective lattice-polarization field that expands the excitonic Hilbert space in real time. The optical pulse first prepares an excitonic polarization, X1. A second configuration, X2, emerges only after the polaron field develops, while coherent X1-X2 coupling appears at later times. State formation and coherence formation are therefore resolved as distinct stages of quasiparticle formation. In contrast, CdSe quantum dots exhibit the conventional limit in which excitonic states and couplings are present at time zero and are only weakly perturbed by phonons. The observed diagonal and anti-diagonal splittings increase with nanocrystal size and correlate with radiative oscillator strength, opposite to expectations from simple quantum confinement. A dynamical polaron-field model describes the lattice polarization as an order parameter that expands the optically accessible manifold and generates time-dependent coherent coupling. These results show that strong system-bath coupling can actively create excitonic states and the coherent manifold in which they evolve.",
+    "tags": [],
+    "doi": "10.48550/arxiv.2606.26063",
+    "url": "https://doi.org/10.48550/arxiv.2606.26063",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "量子反作用扩展了软极性半导体中的激子希尔伯特空间",
+    "abstractZh": "固体中的电子激发通常按如下层级描述：先定义激子哈密顿量，随后晶格通过重整化、弛豫和退相干起作用。该图像假设在光激发时刻，光学可及的激子流形已经存在。本文表明，这一假设在软极性半导体中不成立。利用飞秒相干多维光谱研究铅卤钙钛矿纳米晶，我们观察到电子激发与集体晶格极化场之间的量子反作用，该反作用实时扩展了激子希尔伯特空间。光脉冲首先制备激子极化 X1。第二种构型 X2 仅在极化子场形成之后才出现，而相干的 X1-X2 耦合在更晚时间出现。因此，态形成与相干性形成被分辨为准粒子形成的不同阶段。相反，CdSe 量子点表现出常规极限：激子态与耦合在零时刻即已存在，且仅受到声子的弱微扰。观测到的对角和反对角劈裂随纳米晶尺寸增大而增加，并与辐射振子强度相关，这与简单量子限域的预期相反。一个动力学极化子场模型将晶格极化描述为序参量，该序参量扩展光学可及流形并产生时间相关的相干耦合。这些结果表明，强系统-浴耦合能够主动产生激子态及其演化的相干流形。"
+  },
+  {
     "id": "5a6de1ebb21c",
     "category": "其他前沿",
     "date": "2026-06-23",
