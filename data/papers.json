@@ -1875,6 +1875,32 @@
     "abstractZh": "将基于自组装单分子层（SAM）的钙钛矿光伏从小面积电池推广至大规模器件仍具挑战性，现有沉积方法难以在规模化条件下保持均一的分子界面，且往往对材料、溶剂或设备要求较高。在此，我们提出一种简单的毛细管辅助涂布策略，可构建与旋涂相当质量的SAM界面及光伏性能，同时降低材料与设备需求，并实现了面积达105 cm2、效率约17%的宽带隙钙钛矿组件。"
   },
   {
+    "id": "2c36f54a7994",
+    "category": "太阳能电池",
+    "date": "2026-12-21",
+    "fetchedAt": "2026-12-23T09:53:10+08:00",
+    "journal": "arXiv Preprint",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": true,
+    "groups": [],
+    "title": "Mapping Nanodomains with Weak Reflections in Low-Dose 4D-SCED of Organic Solar-Cell Blends by Energy Filtering and Noise-Normalized Methods",
+    "authors": "Mingjian Wu, Irene Kraus, Konstantin Dengel, Philipp Pelz, Erdmann Spiecker",
+    "abstract": "Ordered nanodomains in organic solar-cell blends can be mapped by scanning electron diffraction, but their lamellar reflections are weak, lie on the inelastic background near the unscattered beam and receive few counts. We use a fast hybrid-pixel detector behind a post-column imaging energy filter to record zero-loss filtered patterns at every probe position. Oriented crystallites are detected with two noise-normalized methods, the two-fold azimuthal harmonic of each ring and a likelihood-ratio test that fits the expected arc shape, and compared with virtual dark-field sectors and polar peak finding under one false-alarm rule. In polythiophene:fullerene films at equal dose, energy filtering raised detections of weak higher-order and as-cast lamellar reflections 1.5--2.3-fold; for strong reflections the gain ranged from the variation between areas to about twice the dose, depending on the noise reference. Normalized by the counting noise, sector dark-field analysis matched the harmonics and detected several times more than other established methods. The likelihood-ratio test detected 20--40% more and, for narrow arcs like the measured ones, needed about a third less dose. Its two-pair extension found a second crystallite within about 17 nm in a fifth of the annealed-film detections. Detection fractions are lower bounds, comparable only at equal dose.",
+    "tags": [
+      "OPV"
+    ],
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.34810v1",
+    "sources": [
+      "arxiv"
+    ],
+    "titleZh": "利用能量过滤与噪声归一化方法在有机太阳能电池共混物的低剂量4D-SCED中测绘具有弱反射的纳米畴",
+    "abstractZh": "有机太阳能电池共混物中的有序纳米畴可通过扫描电子衍射进行测绘，但其层状反射较弱，位于未散射束附近非弹性背景上，且计数很少。我们将快速混合像素探测器置于柱后成像能量过滤器之后，在每个探针位置记录零损失过滤图样。采用两种噪声归一化方法检测取向微晶，即每个环的二重方位角谐波和拟合预期弧形的似然比检验，并在同一虚警规则下与虚拟暗场扇区及极坐标寻峰进行比较。在等剂量下，聚噻吩:富勒烯薄膜中，能量过滤使弱高阶层状反射和初铸态层状反射的检出率提高1.5–2.3倍；对于强反射，增益从区域间差异到约相当于两倍剂量不等，具体取决于噪声参考。经计数噪声归一化后，扇区暗场分析与谐波法相当，且检出数量是其他既有方法的数倍。似然比检验的检出量多20–40%，并且对于与实测弧线类似的窄弧，所需剂量减少约三分之一。其双对扩展在退火薄膜检出结果中约五分之一的情况下发现了约17 nm内的第二个微晶。检出比例是下限，仅在等剂量下具有可比性。"
+  },
+  {
     "id": "3c2fd96b4b03",
     "category": "太阳能电池",
     "date": "2026-12-20",
@@ -1897,6 +1923,65 @@
     ],
     "titleZh": "揭示浅能级陷阱、深能级陷阱和俄歇俘获在三阳离子钙钛矿载流子复合中的作用",
     "abstractZh": "理解金属卤化物钙钛矿中的载流子复合对于准确识别限制太阳能电池效率的因素至关重要，但由于多种竞争过程的相互作用，这仍然具有挑战性。在此，我们结合时间分辨光致发光和激发依赖的光致发光量子产率测量，在广泛的注量和重复频率范围内研究三阳离子钙钛矿薄膜中的复合动力学。通过联合分析这些多维数据集，我们建立了一个统一模型，该模型能够定量重现所有激发条件下的光致发光衰减和绝对量子产率。我们的结果揭示了深陷阱和浅陷阱的共存，以及一种归因于俄歇辅助俘获的二阶非辐射复合通道。重要的是，该机制在一个太阳光强照射下占主导地位，使其成为光伏性能的关键限制因素。这些发现为理解钙钛矿中的复合提供了一个全面的框架，并凸显了高阶缺陷介导过程在决定其效率方面的重要性。"
+  },
+  {
+    "id": "f897e105d362",
+    "category": "其他前沿",
+    "date": "2026-12-20",
+    "fetchedAt": "2026-12-23T09:53:10+08:00",
+    "journal": "Advanced Science",
+    "issn": "2198-3844",
+    "impactFactor": 14.1,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Silk Microfiber‐Based Textile Body‐Area Sensor Network for Wearable Physiological Monitoring",
+    "authors": "Hong Liang Pan, Fei Li, Xinkai Xu, Guorui Chen, Xiao Xiao, Huanyu Zhou et al.",
+    "abstract": "Wearable flexible bioelectronics hold great promise for continuous human monitoring, but prolonged use demands devices with high wearability, conformability, and biocompatibility, while simultaneously tracking diverse biomechanical activities requires sensors with high sensitivity across a broad pressure range. However, conventional piezoresistive sensors are often limited by a narrow detection range and insufficient sensitivity, which limits whole-body physiological monitoring. Here, we present a silk microfiber-based piezoresistive (SMBP) textile body-area sensor network that leverages a silk-derived textile platform to achieve wearability, conformability, and biocompatibility. Its modular architecture enables scalable, multi-site integration, providing high-fidelity and continuous physiological monitoring. The network offers a broad and tunable pressure-sensing range, allowing simultaneous monitoring of subtle and high-intensity biomechanical activities. The as-fabricated SMBP textiles exhibit a high sensitivity of 124.1 kPa-1 over a wide pressure range (≤ 12 kPa), a rapid response time (< 20 ms), an ultralow detection limit of 0.9 Pa, and excellent cyclic stability. With an integrated deep-learning algorithm, the SMBP textiles accurately capture motion-state-dependent pulsation patterns with a high recognition accuracy of 98.4%, enabling body-area sports-assisted training monitoring. This work establishes a versatile platform for next-generation wearable bioelectronics, bridging material innovation, device engineering, and practical applications in personalized health monitoring, rehabilitation, and human-machine interfaces.",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "10.1002/advs.79281",
+    "url": "https://doi.org/10.1002/advs.79281",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "用于可穿戴生理监测的基于蚕丝微纤维的织物体域传感器网络",
+    "abstractZh": "可穿戴柔性生物电子学在人体连续监测方面具有巨大前景，但长期使用要求器件具备高可穿戴性、共形性和生物相容性，同时追踪多种生物力学活动需要传感器在宽压力范围内具有高灵敏度。然而，传统压阻式传感器通常受限于较窄的检测范围和不足的灵敏度，从而限制了全身生理监测。在此，我们提出一种基于蚕丝微纤维的压阻式（SMBP）织物体域传感器网络，利用蚕丝衍生织物平台实现可穿戴性、共形性和生物相容性。其模块化架构可实现可扩展的多位点集成，提供高保真且连续的生理监测。该网络具有宽且可调的压力传感范围，可同时监测微弱和高强度生物力学活动。所制备的 SMBP 织物在宽压力范围（≤ 12 kPa）内表现出 124.1 kPa-1 的高灵敏度、快速响应时间（< 20 ms）、0.9 Pa 的超低检测限以及优异的循环稳定性。通过集成深度学习算法，SMBP 织物能够准确捕获运动状态依赖的脉搏波动模式，识别准确率高达 98.4%，从而实现体域运动辅助训练监测。这项工作为下一代可穿戴生物电子学建立了一个多功能平台，连接了材料创新、器件工程以及在个性化健康监测、康复和人机界面中的实际应用。"
+  },
+  {
+    "id": "f5b5f964f44a",
+    "category": "太阳能电池",
+    "date": "2026-12-20",
+    "fetchedAt": "2026-12-23T09:53:10+08:00",
+    "journal": "arXiv Preprint",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": true,
+    "groups": [],
+    "title": "The compensation voltage of organic solar cells is a measure of transport resistance, not charge photogeneration",
+    "authors": "Carsten Deibel, Maria Saladina",
+    "abstract": "The photocurrent of organic solar cells is usually determined as the difference between dark and illuminated current. When plotted against an effective voltage $V_{eff} = V_0 - V$, it is widely used to extract an exciton dissociation probability $η_{diss}$ and a charge collection probability $η_{col}$. The compensation voltage $V_0$, at which the dark and illuminated current-voltage curves cross, was introduced for single-layer polymer diodes as the bias that compensates the built-in field. However, for the ideal diode equation - and for any solar cell with voltage-independent generation and perfect charge extraction - the superposition principle holds: the two curves never cross, and the compensation voltage is infinite. A finite $V_0$ is therefore by itself a sign of a non-ideal device. Here, we show analytically that in a bulk-heterojunction solar cell $V_0$ is not a flat-band voltage, but is set by the transport resistance. We find that $V_0 - V_{oc}$ in units of $k_B T/e$ is a function of only the figure of merit $α$ and the recombination and transport ideality factors $n_{id}$ and $n_σ$, respectively, and approaches zero for large $α$. Our analytical model is validated with temperature- and light intensity-dependent current-voltage data of PM6:Y6, a blend with virtually barrierless charge photogeneration, between 100 and 300 K and between 0.1 and 1.4 suns. Our results demonstrate that $J_{photo}$ against $V_{eff}$ reports on the transport resistance, not on charge photogeneration.",
+    "tags": [
+      "OPV"
+    ],
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.33703v1",
+    "sources": [
+      "arxiv"
+    ],
+    "titleZh": "有机太阳能电池的补偿电压是传输电阻的量度，而非电荷光生",
+    "abstractZh": "有机太阳能电池的光电流通常由暗态电流与光照电流之差确定。将其对有效电压 V_eff = V_0 − V 作图时，被广泛用于提取激子解离概率 η_diss 和电荷收集概率 η_col。补偿电压 V_0 是暗态与光照电流-电压曲线相交处的偏压，最初针对单层聚合物二极管引入，作为补偿内建电场的偏压。然而，对于理想二极管方程——以及任何具有电压无关产生和完美电荷提取的太阳能电池——叠加原理成立：两条曲线永不相交，补偿电压为无穷大。因此，有限的 V_0 本身即是器件非理想的标志。本文通过解析分析表明，在体异质结太阳能电池中，V_0 不是平带电压，而是由传输电阻决定。我们发现，以 k_B T/e 为单位的 V_0 − V_oc 仅是品质因数 α 以及复合理想因子 n_id 和传输理想因子 n_σ 的函数，并且当 α 较大时趋近于零。我们的解析模型通过 PM6:Y6（一种几乎无势垒电荷光生的共混物）在 100 至 300 K 以及 0.1 至 1.4 suns 条件下的温度和光强依赖电流-电压数据得到验证。我们的结果表明，J_photo 对 V_eff 的曲线反映的是传输电阻，而非电荷光生。"
   },
   {
     "id": "4f3a0801585f",
@@ -13227,35 +13312,5 @@
     ],
     "titleZh": "从激子到四激子：弱限域钙钛矿量子点中的末态二重态与1P添加能",
     "abstractZh": "量子点中的多激子光物理目前主要通过双激子来理解，而更高阶多激子则因快速俄歇衰减和光谱拥挤而难以解析。本文利用时间分辨光致发光，在弱限域的18 nm CsPbBr3钙钛矿量子点中解析出多激子阶梯，涵盖从激子到至少四激子的过程。激子和双激子均以单一跃迁形式发光，而三激子和四激子则各自表现为二重态。这些二重态揭示了不同的关联末态，同时从3X到4X的演化暴露出并非简单线性叠加的1P添加能。因此，更高阶多激子阶梯并不遵循刚性的壳层填充序列，而是通过依赖占据的多体相互作用随激子数演化。在该弱限域体系中，更高能级组最好被视为一个关联的、晶格缀饰的人工原子，其内部结构仅在三激子和四激子能级上才直接可见。"
-  },
-  {
-    "id": "7c1b9904f4d8",
-    "category": "其他前沿",
-    "date": "2026-06-25",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Nature Synthesis",
-    "issn": "2731-0582",
-    "impactFactor": 13.3,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "northwestern",
-        "name": "西北大学（Sargent）",
-        "region": "国际顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Electrified direct epoxidation of light hydrocarbons using alkene-binding atomic sites",
-    "authors": "Yongxiang Liang, Yiqing Chen, Yu Yang, Rong Xia, Jianan Erick Huang, Zedong Zhang et al.",
-    "abstract": "",
-    "tags": [],
-    "doi": "10.1038/s44160-026-01104-6",
-    "url": "https://doi.org/10.1038/s44160-026-01104-6",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "利用烯烃结合原子位点对轻质烃进行电驱动直接环氧化"
   }
 ]

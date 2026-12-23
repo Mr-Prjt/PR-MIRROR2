@@ -1,5 +1,35 @@
 [
   {
+    "id": "7c1b9904f4d8",
+    "category": "其他前沿",
+    "date": "2026-06-25",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nature Synthesis",
+    "issn": "2731-0582",
+    "impactFactor": 13.3,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Electrified direct epoxidation of light hydrocarbons using alkene-binding atomic sites",
+    "authors": "Yongxiang Liang, Yiqing Chen, Yu Yang, Rong Xia, Jianan Erick Huang, Zedong Zhang et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1038/s44160-026-01104-6",
+    "url": "https://doi.org/10.1038/s44160-026-01104-6",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "利用烯烃结合原子位点对轻质烃进行电驱动直接环氧化"
+  },
+  {
     "id": "c4c0e1e7f0f8",
     "category": "其他前沿",
     "date": "2026-06-24",
