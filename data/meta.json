@@ -1,21 +1,21 @@
 {
-  "lastFetchDate": "2026-12-23",
-  "lastUpdated": "2026-12-23 09:53 (UTC+8)",
-  "totalPapers": 448,
-  "lastAddedCount": 3,
+  "lastFetchDate": "2026-12-24",
+  "lastUpdated": "2026-12-24 10:06 (UTC+8)",
+  "totalPapers": 452,
+  "lastAddedCount": 5,
   "journalCount": 131,
   "categoryCounts": {
-    "太阳能电池": 165,
+    "太阳能电池": 170,
     "OLED": 38,
     "QLED": 26,
     "LED": 37,
-    "其他前沿": 182
+    "其他前沿": 181
   },
   "groupCounts": {
     "fzu": 21,
     "snu": 24,
     "uchicago": 15,
-    "eth": 48,
+    "eth": 47,
     "scut": 21,
     "gxu": 2,
     "bjtu": 18,

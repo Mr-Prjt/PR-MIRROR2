@@ -1772,6 +1772,33 @@
     "abstractZh": "载流子的寿命与其从原始光子中保留的能量之间存在内在权衡。在此，我们提供了热力学严格的设计规则，通过平衡这些因素来优化模型有机光电阴极的光电化学功。"
   },
   {
+    "id": "d0d0b64ea86f",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-24T10:05:32+08:00",
+    "journal": "EES Solar",
+    "issn": "3033-4063",
+    "impactFactor": 0.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Diffusion-limited or dissociation-limited charge generation in organic solar cells? I. A combined diffusion-dissociation rate-equation model for charge generation in phase-separated donor–acceptor blends",
+    "authors": "Phillip Teschner, Atul Shukla, Dieter Neher",
+    "abstract": "A unified diffusion–dissociation model reveals how domain size and exciton lifetime determine the driving force required for efficient charge generation. Smaller domains and longer-lived excitons enable efficient generation at reduced LE–CT offsets.",
+    "tags": [
+      "OPV",
+      "Stability"
+    ],
+    "doi": "10.1039/d6el00048g",
+    "url": "https://doi.org/10.1039/d6el00048g",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "有机太阳能电池中的电荷产生是扩散限制还是解离限制？I. 相分离给体–受体共混物中电荷产生的扩散–解离联合速率方程模型",
+    "abstractZh": "一个统一的扩散–解离模型揭示了畴尺寸和激子寿命如何决定高效电荷产生所需的驱动力。更小的畴和更长寿命的激子能够在降低的 LE–CT 偏移下实现高效产生。"
+  },
+  {
     "id": "5f24b79dffd3",
     "category": "太阳能电池",
     "date": "2026-12-30",
@@ -1820,6 +1847,115 @@
     ],
     "titleZh": "基于双孢蘑菇提取物的染料敏化太阳能电池[DSSC]器件评估",
     "abstractZh": "本研究评估了来自双孢蘑菇[Portobello品种]的天然提取物作为染料敏化太阳能电池[DSSCs]光敏剂的光电化学性能。采用介孔TiO2制备光阳极，并对活性炭对电极进行催化热活化。在自然太阳辐照[930 W/m]下的光电表征表明，DOPA-黑色素发色团促进了有效的电荷注入。原型器件实现了最高开路电压[Voc]为34.2 mV、填充因子[FF]为0.454，以及总功率转换效率[η]为0.0374%。这些结果证实了粗真菌生物质用于可持续光电器件的稳定性和技术可行性，并为未纯化生物敏化剂设定了实验基线。"
+  },
+  {
+    "id": "dc1489d5df4b",
+    "category": "太阳能电池",
+    "date": "2026-12-23",
+    "fetchedAt": "2026-12-24T10:05:32+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Spatially Decoupled Anion−Cation Synergy for Self‐Assembled Monolayer and Perovskite Crystallization in High‐Performance Inverted Perovskite Solar Cells",
+    "authors": "Hui Chen, Zhenhuang Su, Xilai He, Zihao Zhou, Bing Wang, Junkang Hou et al.",
+    "abstract": "ABSTRACT Inverted perovskite solar cells employing self‐assembled monolayers (SAMs) as hole transport layer have achieved remarkable power conversion efficiencies, yet SAMs aggregation and limited crystallization regulation restrict progress. Although ionic additives have been explored, most strategies rely primarily on cations, while anions remain largely underutilized as inert counterions. Here, we propose an anion–cation synergistic regulation strategy based on spatial decoupling by incorporating phosphoenolpyruvic acid tris(cyclohexylammonium) salt (P‐3C) into the SAMs. The cation and anion of P‐3C synergistically suppress SAMs aggregation via electrostatic interactions in solution. Then, the anion anchors onto NiO x substrate to enhance SAMs coverage, while the cation enriches at the surface to selectively adsorb onto the perovskite (100) facet, inducing preferential crystallization and relieving residual stress. This coordinated regulation substantially reduces interfacial defects, prolongs carrier lifetime, and enhances hole extraction to suppress non‐radiative recombination. Thus, the co‐regulated device achieves an efficiency of 27.01% (certified steady‐state efficiency is 26.49%), while encapsulated devices retain 92.8% of initial efficiency after 1500 h of continuous maximum power point tracking at 85°C. This work highlights the untapped potential of anionic functionality in ionic additives and provides a spatially decoupled strategy to simultaneously optimize SAMs assembly and perovskite crystallization for high‐performance inverted devices.",
+    "tags": [
+      "Perovskite Solar",
+      "Stability"
+    ],
+    "doi": "10.1002/adma.76232",
+    "url": "https://doi.org/10.1002/adma.76232",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "空间解耦的阴–阳离子协同作用调控自组装单分子层与钙钛矿结晶以实现高性能倒置钙钛矿太阳能电池",
+    "abstractZh": "摘要：采用自组装单分子层（SAMs）作为空穴传输层的倒置钙钛矿太阳能电池已实现显著的光电转换效率，但SAMs聚集和结晶调控能力有限仍制约其进一步发展。尽管离子添加剂已被探索，但多数策略主要依赖阳离子，而阴离子作为惰性抗衡离子在很大程度上仍未得到充分利用。在此，我们提出一种基于空间解耦的阴–阳离子协同调控策略，将磷酸烯醇式丙酮酸三(环己基铵)盐（P-3C）引入SAMs中。P-3C的阳离子和阴离子通过溶液中的静电相互作用协同抑制SAMs聚集。随后，阴离子锚定在NiOx基底上以增强SAMs覆盖度，而阳离子在表面富集并选择性吸附于钙钛矿(100)晶面，诱导择优结晶并缓解残余应力。这种协同调控显著降低了界面缺陷，延长了载流子寿命，并增强了空穴提取以抑制非辐射复合。因此，经协同调控的器件实现了27.01%的效率（认证稳态效率为26.49%），而封装器件在85°C下连续最大功率点跟踪1500 h后仍保持初始效率的92.8%。本工作凸显了离子添加剂中阴离子官能团尚未被充分挖掘的潜力，并提供了一种空间解耦策略，可同时优化SAMs组装与钙钛矿结晶，从而用于高性能倒置器件。"
+  },
+  {
+    "id": "fee7fc9cdfa6",
+    "category": "太阳能电池",
+    "date": "2026-12-23",
+    "fetchedAt": "2026-12-24T10:05:32+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Aromatic Ammonium Salt Co‐Deposition Couples SAM Assembly and Perovskite Crystallization in Inverted Perovskite Solar Cells",
+    "authors": "Yunjia Wu, Sihao Huang, Jiayan Wang, Zhengjing Zhao, Zhiguo Zhao, Yude Wei et al.",
+    "abstract": "ABSTRACT Self‐assembled monolayers (SAMs) have emerged as efficient hole‐selective contacts for inverted perovskite solar cells, yet their molecular‐scale thickness makes device performance highly sensitive to incomplete coverage, nonuniform assembly, and insufficient chemical compatibility with the overlying perovskite. Here, we developed a molecular co‐deposition strategy by incorporating 4‐aminopyridine dihydroiodide (4‐APDI) into the (4‐(3,6‐diphenyl‐9H‐carbazol‐9‐yl)butyl)phosphonic acid (Ph‐4PACz) deposition solution to couple SAM assembly with subsequent perovskite crystallization. Spectroscopic measurements and theoretical calculations supported interactions between 4‐APDI and Ph‐4PACz and stronger molecular adsorption on indium tin oxide. The co‐deposited layer showed improved resistance to DMF rinsing and reduced local surface‐height and potential variations. Interactions of 4‐APDI with perovskite precursor species further contributed to crystallization control during subsequent film formation. These coupled effects promoted homogeneous perovskite nucleation, enlarged the grains, suppressed residual PbI 2 ‐rich phases, and improved the morphological and electronic uniformity of the buried interface. The 1.58 eV devices achieved a PCE of 26.20%. Extending the strategy to the 1.53 eV composition yielded a champion PCE of 27.22%. This work provides a practical molecular co‐deposition approach for improving the structural and electronic continuity of SAM‐based buried contacts without introducing an additional processing step.",
+    "tags": [
+      "Perovskite Solar",
+      "SAM"
+    ],
+    "doi": "10.1002/adfm.80384",
+    "url": "https://doi.org/10.1002/adfm.80384",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "芳香铵盐共沉积耦合SAM组装与钙钛矿结晶用于倒置钙钛矿太阳能电池",
+    "abstractZh": "自组装单分子层（SAMs）已成为倒置钙钛矿太阳能电池中高效的空穴选择性接触，但其分子级厚度使器件性能对覆盖不完全、组装不均匀以及与上层钙钛矿的化学相容性不足高度敏感。在此，我们通过将4-氨基吡啶二氢碘酸盐（4-APDI）引入(4-(3,6-二苯基-9H-咔唑-9-基)丁基)膦酸（Ph-4PACz）沉积溶液，开发了一种分子共沉积策略，以将SAM组装与后续钙钛矿结晶相耦合。光谱测量和理论计算支持了4-APDI与Ph-4PACz之间的相互作用以及在氧化铟锡上的更强分子吸附。共沉积层表现出改善的抗DMF冲洗能力，并降低了局部表面高度和电势起伏。4-APDI与钙钛矿前驱体物种的相互作用进一步有助于后续成膜过程中的结晶调控。这些耦合效应促进了均匀的钙钛矿成核、增大了晶粒、抑制了残留富PbI2相，并改善了埋底界面的形貌与电子均匀性。1.58 eV器件实现了26.20%的PCE。将该策略拓展至1.53 eV组分后，获得了27.22%的最高PCE。这项工作提供了一种实用的分子共沉积方法，可在不引入额外工艺步骤的情况下改善SAM基埋底接触的结构与电子连续性。"
+  },
+  {
+    "id": "e10b060c04fe",
+    "category": "太阳能电池",
+    "date": "2026-12-22",
+    "fetchedAt": "2026-12-24T10:05:32+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "In Situ Self‐Sustained Iodine Etching for Improving Photothermal Stability of Perovskite Photovoltaics",
+    "authors": "Haodan Guo, Lutong Guo, Mingquan Tao, Tian Hou, Yang Wang, Kun Zhang et al.",
+    "abstract": "ABSTRACT Perovskite solar cells (PSCs) are plagued by poor operational stability originating from photo‐ and thermal‐triggered degradation, where the escape of iodine (I 2 ) stands as a dominant contributor to irreversible device breakdown. In this study, we report an in situ self‐sustained iodine etching (ISIE) strategy employing zinc(II) dibutyldithiocarbamate (ZBT) as an initial redox mediator under ambient mild conditions. ZBT and its derivatives undergo reversible redox cycling between oxidized and reduced states in real time, which continuously capture volatile I 2 and replenish active redox moieties. Furthermore, ZBT‐derived molecules bind to undercoordinated Pb sites to passivate perovskite surface and grain boundary defects, collaboratively improving the photothermal stability of perovskite. Benefiting from the ISIE engineering, optimized small‐area PSCs deliver a champion power conversion efficiency (PCE) of 27.11%, with a certified efficiency of 26.93%, while the fabricated 655.2 cm 2 module attains a PCE of 21.43%. The corresponding stability is verified via standardized ISOS protocols, during which the target device retains 98% of its initial efficiency after 1800 h under ISOS‐L‐1 testing and maintains 80% of its initial performance over 1100 h under ISOS‐L‐2 conditions.",
+    "tags": [
+      "Perovskite Solar",
+      "Passivation",
+      "Stability"
+    ],
+    "doi": "10.1002/adma.76225",
+    "url": "https://doi.org/10.1002/adma.76225",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "原位自维持碘刻蚀提升钙钛矿光伏器件的光热稳定性",
+    "abstractZh": "摘要：钙钛矿太阳能电池（PSC）因光与热触发的降解而普遍面临运行稳定性差的难题，其中碘（I2）的逸出是导致器件不可逆失效的主要因素。本研究报道了一种原位自维持碘刻蚀（ISIE）策略，采用二丁基二硫代氨基甲酸锌（ZBT）作为初始氧化还原介体，在环境温和条件下实施。ZBT及其衍生物可在氧化态与还原态之间实时进行可逆的氧化还原循环，从而持续捕获挥发性I2并补充活性氧化还原基元。此外，ZBT衍生分子可与配位不足的Pb位点结合，钝化钙钛矿表面及晶界缺陷，共同提升钙钛矿的光热稳定性。得益于ISIE工程，优化后的小面积PSC实现了27.11%的冠军功率转换效率（PCE），认证效率达26.93%；所制备的655.2 cm²组件PCE达到21.43%。相关工作通过标准化ISOS协议验证了稳定性：目标器件在ISOS-L-1测试下经1800 h仍保持初始效率的98%，在ISOS-L-2条件下经1100 h仍维持初始性能的80%。"
+  },
+  {
+    "id": "50ab94f4936d",
+    "category": "太阳能电池",
+    "date": "2026-12-22",
+    "fetchedAt": "2026-12-24T10:05:32+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Searching for Stable and Efficient Formamidinium‐Cesium‐ Dimethylammonium Triple Cation Iodide‐Only Wide Bandgap Perovskite",
+    "authors": "Hangyu Gu, Zhifang Shi, Guang Yang, Huanxin Guo, Haoliang Wang, Mengru Wang et al.",
+    "abstract": "ABSTRACT Wide‐bandgap (WBG) perovskite solar cells (PSCs) are needed in perovskite‐silicon tandem solar cells for improved efficiency, however most reported WBG perovskite compositions with bromide are less stable than the lower bandgap iodide‐only counterparts. Here we report a composition‐control strategy to make dimethylammonium (DMA + )‐formamidinium (FA + )‐cesium (Cs + ) triple cation lead triiodide perovskites for better stability. A group of perovskite compositions with bandgaps of 1.60‐1.65 eV are found which are phase stable. Excess DMA + is needed to drive DMA + incorporation into the A‐site, and the remaining excess DMA + outside the lattice is removed by hypophosphite during crystallization, resulting in homogeneous cation distribution. The champion PSC with a bandgap of 1.61 eV fabricated in ambient condition retained >90% of the peak efficiency after 2112 h aging under one‐sun illumination and 85°C at open‐circuit condition. The champion semitransparent WBG minimodule showed an aperture efficiency of 20.2%.",
+    "tags": [
+      "Perovskite Solar",
+      "Tandem"
+    ],
+    "doi": "10.1002/adma.76178",
+    "url": "https://doi.org/10.1002/adma.76178",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "寻找稳定高效的甲脒-铯-二甲铵三阳离子纯碘宽带隙钙钛矿",
+    "abstractZh": "摘要：宽带隙（WBG）钙钛矿太阳能电池（PSCs）是提高钙钛矿-硅叠层太阳能电池效率所必需的，但大多数已报道的含溴WBG钙钛矿组分稳定性不如带隙较低的纯碘对应物。在此，我们报道一种组分调控策略，用于制备二甲铵（DMA+）-甲脒（FA+）-铯（Cs+）三阳离子三碘化铅钙钛矿，以获得更好的稳定性。我们发现了一组带隙为1.60-1.65 eV且相稳定的钙钛矿组分。需要过量的DMA+来驱动DMA+进入A位，而晶格外的剩余过量DMA+在结晶过程中由次磷酸盐去除，从而实现均匀的阳离子分布。在环境条件下制备的带隙为1.61 eV的冠军PSC，在一个太阳光照、85°C和开路条件下老化2112 h后仍保持峰值效率的>90%。冠军半透明WBG微型组件表现出20.2%的孔径效率。"
   },
   {
     "id": "4d2706a5329f",
@@ -13281,36 +13417,5 @@
     ],
     "titleZh": "用于制备具有改进频率响应度的电学自保护深紫外光电器件的双功能超宽禁带 AlGaN 材料",
     "abstractZh": "我们提出了一种基于 Al0.65Ga0.35N 超宽禁带半导体的单片集成光电器件。该原型光电器件将深紫外发光二极管（DUV LED）和肖特基势垒二极管（SBD）集成在同一芯片上，在交流（AC）工作条件下同时实现发光和电流整流。该集成器件在 AC 偏压正半周工作时产生 279 nm 电致发光。当器件处于 AC 偏压负半周时，SBD 工作在阻断模式。击穿电压为 −49 V，而集成器件在 −5 V 偏压下的泄漏电流为 1.78 × 10⁻¹⁰ A/cm²。即使在 −30 V 偏压下，泄漏电流也低于 3.8 × 10⁻³ A/cm²。这种优异的阻断效应可保护 DUV LED 免受误加反向偏压的损坏。因此，所制备器件在 AC 偏压条件下实现了稳定的半波整流，峰峰值电压差高达 60 V，从而在 50 Hz 频率下经过 20 000 次循环后，器件表现出高度稳定的电流波形。降低的器件电容带来了约 300 MHz 的更高 −3 dB 调制带宽（f−3 dB），当芯片尺寸进一步减小时，这使 f−3 dB > 800 MHz 成为可能。"
-  },
-  {
-    "id": "d0382c980293",
-    "category": "其他前沿",
-    "date": "2026-06-26",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "The Journal of Physical Chemistry Letters",
-    "issn": "1948-7185",
-    "impactFactor": 6.4,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "eth",
-        "name": "ETH Zurich（Norris/Kovalenko）",
-        "region": "国际顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "From Exciton to Tetraexciton: Final-State Doublets and 1P Addition Energies in a Weakly Confined Perovskite Quantum Dot",
-    "authors": "Davide Zenatti, Priya Nagpal, Arnab Ghosh, Dallas P. Strandell, Dmitry N. Dirin, Maksym V. Kovalenko et al.",
-    "abstract": "Multiexciton photophysics in quantum dots remains understood mainly through the biexciton, while higher multiexcitons have remained obscured by rapid Auger decay and spectral congestion. Here we use time-resolved photoluminescence to resolve the multiexciton ladder in weakly confined 18 nm CsPbBr3 perovskite quantum dots, from the exciton through at least the tetraexciton. The exciton and biexciton emit as single transitions, whereas the triexciton and tetraexciton each appear as doublets. These doublets reveal distinct correlated final states, while the evolution from 3X to 4X exposes 1P addition energies that are not simply linearly additive. The higher multiexciton ladder therefore does not follow a rigid shell-filling sequence but evolves with exciton number through occupation-dependent many-body interactions. In this weakly confined regime, the higher manifold is best viewed as a correlated, lattice-dressed artificial atom whose internal structure becomes directly visible only at the triexciton and tetraexciton levels.",
-    "tags": [],
-    "doi": "10.1021/acs.jpclett.6c01392",
-    "url": "https://doi.org/10.1021/acs.jpclett.6c01392",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "从激子到四激子：弱限域钙钛矿量子点中的末态二重态与1P添加能",
-    "abstractZh": "量子点中的多激子光物理目前主要通过双激子来理解，而更高阶多激子则因快速俄歇衰减和光谱拥挤而难以解析。本文利用时间分辨光致发光，在弱限域的18 nm CsPbBr3钙钛矿量子点中解析出多激子阶梯，涵盖从激子到至少四激子的过程。激子和双激子均以单一跃迁形式发光，而三激子和四激子则各自表现为二重态。这些二重态揭示了不同的关联末态，同时从3X到4X的演化暴露出并非简单线性叠加的1P添加能。因此，更高阶多激子阶梯并不遵循刚性的壳层填充序列，而是通过依赖占据的多体相互作用随激子数演化。在该弱限域体系中，更高能级组最好被视为一个关联的、晶格缀饰的人工原子，其内部结构仅在三激子和四激子能级上才直接可见。"
   }
 ]

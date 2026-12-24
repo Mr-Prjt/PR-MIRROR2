@@ -1,5 +1,36 @@
 [
   {
+    "id": "d0382c980293",
+    "category": "其他前沿",
+    "date": "2026-06-26",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "The Journal of Physical Chemistry Letters",
+    "issn": "1948-7185",
+    "impactFactor": 6.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "From Exciton to Tetraexciton: Final-State Doublets and 1P Addition Energies in a Weakly Confined Perovskite Quantum Dot",
+    "authors": "Davide Zenatti, Priya Nagpal, Arnab Ghosh, Dallas P. Strandell, Dmitry N. Dirin, Maksym V. Kovalenko et al.",
+    "abstract": "Multiexciton photophysics in quantum dots remains understood mainly through the biexciton, while higher multiexcitons have remained obscured by rapid Auger decay and spectral congestion. Here we use time-resolved photoluminescence to resolve the multiexciton ladder in weakly confined 18 nm CsPbBr3 perovskite quantum dots, from the exciton through at least the tetraexciton. The exciton and biexciton emit as single transitions, whereas the triexciton and tetraexciton each appear as doublets. These doublets reveal distinct correlated final states, while the evolution from 3X to 4X exposes 1P addition energies that are not simply linearly additive. The higher multiexciton ladder therefore does not follow a rigid shell-filling sequence but evolves with exciton number through occupation-dependent many-body interactions. In this weakly confined regime, the higher manifold is best viewed as a correlated, lattice-dressed artificial atom whose internal structure becomes directly visible only at the triexciton and tetraexciton levels.",
+    "tags": [],
+    "doi": "10.1021/acs.jpclett.6c01392",
+    "url": "https://doi.org/10.1021/acs.jpclett.6c01392",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "从激子到四激子：弱限域钙钛矿量子点中的末态二重态与1P添加能",
+    "abstractZh": "量子点中的多激子光物理目前主要通过双激子来理解，而更高阶多激子则因快速俄歇衰减和光谱拥挤而难以解析。本文利用时间分辨光致发光，在弱限域的18 nm CsPbBr3钙钛矿量子点中解析出多激子阶梯，涵盖从激子到至少四激子的过程。激子和双激子均以单一跃迁形式发光，而三激子和四激子则各自表现为二重态。这些二重态揭示了不同的关联末态，同时从3X到4X的演化暴露出并非简单线性叠加的1P添加能。因此，更高阶多激子阶梯并不遵循刚性的壳层填充序列，而是通过依赖占据的多体相互作用随激子数演化。在该弱限域体系中，更高能级组最好被视为一个关联的、晶格缀饰的人工原子，其内部结构仅在三激子和四激子能级上才直接可见。"
+  },
+  {
     "id": "7c1b9904f4d8",
     "category": "其他前沿",
     "date": "2026-06-25",
