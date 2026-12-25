@@ -1849,6 +1849,61 @@
     "abstractZh": "本研究评估了来自双孢蘑菇[Portobello品种]的天然提取物作为染料敏化太阳能电池[DSSCs]光敏剂的光电化学性能。采用介孔TiO2制备光阳极，并对活性炭对电极进行催化热活化。在自然太阳辐照[930 W/m]下的光电表征表明，DOPA-黑色素发色团促进了有效的电荷注入。原型器件实现了最高开路电压[Voc]为34.2 mV、填充因子[FF]为0.454，以及总功率转换效率[η]为0.0374%。这些结果证实了粗真菌生物质用于可持续光电器件的稳定性和技术可行性，并为未纯化生物敏化剂设定了实验基线。"
   },
   {
+    "id": "85493b05800b",
+    "category": "太阳能电池",
+    "date": "2026-12-24",
+    "fetchedAt": "2026-12-25T10:02:03+08:00",
+    "journal": "Science",
+    "issn": "0036-8075",
+    "impactFactor": 44.8,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules",
+    "authors": "Yangyang Liu, Zhen-Yang Suo, Jian-An Li, Yaoyao Zhang, Xiaowei Li, Lingyuan Wang et al.",
+    "abstract": "The inhomogeneous adsorption and uneven coverage of self-assembled molecules (SAMs) remain a critical challenge in the scalable fabrication of perovskite solar devices. We report a physical strategy for SAM homogenization by applying an electric field during the scalable coating of SAMs. Dissociated SAM ions in methanol respond to an optimal electric field applied by blade coating and facilitate the uniform adsorption and robust anchoring of SAM ions on conductive substrates, which improves deposition homogeneity and stabilizes the device interface. Stabilized power conversion efficiencies of 27.4 and 25.4% (certified) were achieved for ambient blade-coated perovskite cells and modules (more than 20 square centimeters), respectively. The solar cells retained 93.7% of the initial efficiency after 2300 hours of maximum power point tracking at 85°C and 50% relative humidity.",
+    "tags": [
+      "Perovskite Solar",
+      "SAM"
+    ],
+    "doi": "10.1126/science.aei7982",
+    "url": "https://doi.org/10.1126/science.aei7982",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "电场均质化自组装分子实现高效、耐用的钙钛矿组件",
+    "abstractZh": "自组装分子（SAMs）的非均匀吸附与覆盖不均是钙钛矿太阳能器件规模化制备中的关键挑战。我们报道了一种通过在SAMs规模化涂布过程中施加电场来实现SAM均质化的物理策略。甲醇中解离的SAM离子可响应刮涂过程中施加的最佳电场，从而促进SAM离子在导电基底上的均匀吸附与稳固锚定，进而改善沉积均匀性并稳定器件界面。大气环境下刮涂制备的钙钛矿电池及组件（面积超过20平方厘米）分别实现了27.4%和25.4%（认证）的稳定功率转换效率。在85°C和50%相对湿度下进行最大功率点跟踪2300小时后，太阳能电池仍保持初始效率的93.7%。"
+  },
+  {
+    "id": "c662cd694875",
+    "category": "太阳能电池",
+    "date": "2026-12-24",
+    "fetchedAt": "2026-12-25T10:02:03+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Interpenetrating Complementary SAM Enables Efficient Perovskite Photovoltaics",
+    "authors": "Xing‐Yu Lu, Chun‐Hao Chen, Huan Xu, Kai Jin, Xin Chen, Lei Huang et al.",
+    "abstract": "ABSTRACT Self‑assembled monolayers (SAMs) have played a pivotal role in enabling recent breakthroughs in perovskite solar cells while unresolved challenges such as incomplete coverage and interfacial defects still remain. Here, we develop a binary SAM strategy by combining 4‐(7H‐dibenzo[c,g]carbazol‐7‐yl)butyl (4PADCB) with 2‐[4‐(3‐phosphonopropoxy)phenyl]ethan‐1‐aminium iodide (PPO‐PEAI) for buried interface engineering. PPO‐PEAI, serving as an auxiliary SAM molecule, infiltrates into the molecular interstices of 4PADCB, forming a structurally complementary interpenetrated binary SAM system supported by multiple complementary characterization techniques. 4PADCB and PPO‐PEAI covalently anchor to the substrate via phosphonic acid groups, substantially improving film uniformity and substrate coverage while optimizing hole transport through enhanced π–π interactions. The PPO‐PEAI hybrid SAM enables the champion device to attain a power conversion efficiency (PCE) of 27.08% with a higher device yield, together with significantly improved operational stability characterized by 92.1% efficiency retention after 1000 h without encapsulation. The finding in this work offers an interpenetrating molecular strategy to address the longstanding issue of incomplete SAM coverage while advancing the rational design of structurally complementary SAM architectures.",
+    "tags": [
+      "Perovskite Solar",
+      "SAM",
+      "Stability"
+    ],
+    "doi": "10.1002/adfm.80444",
+    "url": "https://doi.org/10.1002/adfm.80444",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "互穿互补SAM实现高效钙钛矿光伏",
+    "abstractZh": "摘要：自组装单分子层（SAM）在推动钙钛矿太阳能电池近期突破方面发挥了关键作用，但覆盖率不完整和界面缺陷等尚未解决的挑战依然存在。在此，我们提出一种二元SAM策略，将4-(7H-二苯并[c,g]咔唑-7-基)丁基（4PADCB）与2-[4-(3-膦酰基丙氧基)苯基]乙-1-铵碘化物（PPO-PEAI）结合用于埋底界面工程。PPO-PEAI作为辅助SAM分子渗入4PADCB的分子间隙，在多种互补表征技术的支持下形成结构互补的互穿二元SAM体系。4PADCB和PPO-PEAI通过膦酸基团共价锚定于基底，显著改善薄膜均匀性和基底覆盖率，同时通过增强的π–π相互作用优化空穴传输。PPO-PEAI杂化SAM使冠军器件实现27.08%的功率转换效率（PCE）和更高的器件良率，同时工作稳定性显著提升，未封装器件在1000 h后仍保持92.1%的效率。本工作的发现提供了一种互穿分子策略，可解决SAM覆盖率不完整这一长期问题，同时推进结构互补SAM架构的理性设计。"
+  },
+  {
     "id": "dc1489d5df4b",
     "category": "太阳能电池",
     "date": "2026-12-23",
@@ -1876,6 +1931,61 @@
     "abstractZh": "摘要：采用自组装单分子层（SAMs）作为空穴传输层的倒置钙钛矿太阳能电池已实现显著的光电转换效率，但SAMs聚集和结晶调控能力有限仍制约其进一步发展。尽管离子添加剂已被探索，但多数策略主要依赖阳离子，而阴离子作为惰性抗衡离子在很大程度上仍未得到充分利用。在此，我们提出一种基于空间解耦的阴–阳离子协同调控策略，将磷酸烯醇式丙酮酸三(环己基铵)盐（P-3C）引入SAMs中。P-3C的阳离子和阴离子通过溶液中的静电相互作用协同抑制SAMs聚集。随后，阴离子锚定在NiOx基底上以增强SAMs覆盖度，而阳离子在表面富集并选择性吸附于钙钛矿(100)晶面，诱导择优结晶并缓解残余应力。这种协同调控显著降低了界面缺陷，延长了载流子寿命，并增强了空穴提取以抑制非辐射复合。因此，经协同调控的器件实现了27.01%的效率（认证稳态效率为26.49%），而封装器件在85°C下连续最大功率点跟踪1500 h后仍保持初始效率的92.8%。本工作凸显了离子添加剂中阴离子官能团尚未被充分挖掘的潜力，并提供了一种空间解耦策略，可同时优化SAMs组装与钙钛矿结晶，从而用于高性能倒置器件。"
   },
   {
+    "id": "02888bf0bec8",
+    "category": "其他前沿",
+    "date": "2026-12-23",
+    "fetchedAt": "2026-12-25T10:02:03+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "northwestern",
+        "name": "西北大学（Sargent）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Substituted Polyaniline Electrodes for Electrochemical CO 2 Capture in the Presence of Oxygen",
+    "authors": "Yiwei Zheng, Xijun Wang, Zeyan Liu, Shuang Yang, Hongmin An, Jaerim Kim et al.",
+    "abstract": "Solubility and oxygen sensitivity limit the use of dissolved redox-active sorbents for electrochemical CO2 capture. We compared polyaniline (PANI) with four derivatives bearing electron-donating (OCH3, CH3) or electron-withdrawing (Cl, Br) groups in a membrane-electrode assembly. Half-wave potentials ranged from 0.37 V (PANI-OCH3) to 0.79 V (PANI-Br) versus RHE in 0.5 M H2SO4. At 50 mA/cm2 in simulated flue gas (4% CO2, 5% O2), PANI-Br captured 33% of the CO2 fed during the capture step at 3.6 GJ/ton (91% peak removal; 15% over the full capture-release cycle). Lowering the gas flow increased capture efficiency to 55% at 4.8 GJ/ton and 92% at 5.9 GJ/ton. At 7.5 sccm, the cell retained 94% of its initial capture capacity over 510 h while energy cost rose from 2.3 to 5.8 GJ/ton (average 4.6 GJ/ton). Adding 5% O2 lowered the release-to-capture ratio by 50%-60% for the OCH3 and CH3 derivatives and unsubstituted PANI, and by 10% for the Cl derivative. PANI-Br retained its oxygen-free ratio within measurement uncertainty. Rotating ring-disk electrode measurements detected oxygen reduction for PANI-Br, PANI-H, PANI-OCH3, and Vulcan carbon. PANI-Br had the highest Coulombic efficiency in oxygen-free gas. The origin of its oxygen tolerance remains unresolved.",
+    "tags": [],
+    "doi": "10.1002/adma.76196",
+    "url": "https://doi.org/10.1002/adma.76196",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "取代聚苯胺电极用于氧气存在下的电化学CO2捕集",
+    "abstractZh": "溶解度和氧敏感性限制了溶解型氧化还原活性吸附剂在电化学CO2捕集中的应用。我们在膜电极组件中比较了聚苯胺（PANI）与四种分别带有给电子基团（OCH3、CH3）或吸电子基团（Cl、Br）的衍生物。在0.5 M H2SO4中，相对于RHE，其半波电位范围为0.37 V（PANI-OCH3）至0.79 V（PANI-Br）。在模拟烟气（4% CO2、5% O2）中，以50 mA/cm2运行时，PANI-Br在捕集步骤中捕集了进气CO2的33%，能耗为3.6 GJ/ton（峰值去除率为91%；整个捕集–释放循环中为15%）。降低气体流量可将捕集效率提高至55%（4.8 GJ/ton）和92%（5.9 GJ/ton）。在7.5 sccm下，该电池在510 h内保持了初始捕集容量的94%，同时能耗从2.3 GJ/ton升至5.8 GJ/ton（平均4.6 GJ/ton）。添加5% O2使OCH3和CH3衍生物及未取代PANI的释放/捕集比降低50%–60%，使Cl衍生物降低10%。PANI-Br在测量不确定度范围内保持了其无氧条件下的比值。旋转环盘电极测量检测到PANI-Br、PANI-H、PANI-OCH3和Vulcan炭存在氧还原。PANI-Br在无氧气体中具有最高的库仑效率。其耐氧性的来源仍未得到阐明。"
+  },
+  {
+    "id": "dfdad3372426",
+    "category": "太阳能电池",
+    "date": "2026-12-23",
+    "fetchedAt": "2026-12-25T10:02:03+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "In Situ Growth of Mesoporous Transition Metal Dichalcogenides on Multidimensional Functional Layer: Wavelength‐Selective Response Enables Multilevel Key Wrap",
+    "authors": "Tuo Zhang, Yuan Ren, Xueqiong Cui, Rongkun Lin, Qiongfeng Shi, Li Tao",
+    "abstract": "ABSTRACT Transition metal dichalcogenides (TMDCs) are promising for optoelectronics due to their tunable bandgaps and high carrier mobility, and nanostructural engineering can further boost their light absorption and response. Yet, preparing mesoporous TMDCs films remains challenging because of complicated procedures, strong substrate dependence, and limited structural diversity. To address these issues, we develop an in situ micelle electrochemical method to synthesize mesoporous Group 10 TMDCs films, achieving the first growth of such high‐quality films on prefabricated three‐dimensional scaffolds with varied dimensions and compositions. The resulting mPdTe 2 /TiO 2 heterojunction exhibits pronounced wavelength‐selective photoresponse across 365–980 nm, driven by coupled pyroelectric and photovoltaic effects, with a fast response time of 0.83 ms. Moreover, exploiting these distinct response characteristics and incorporating physical unclonable function (PUF) technology, we establish a hardware‐based dynamic multilevel key wrap (MLKW) system. This work offers a versatile fabrication route for mesoporous TMDCs films and demonstrates their potential in multifunctional optoelectronic systems, with promising applications in secure information processing and intelligent sensing.",
+    "tags": [],
+    "doi": "10.1002/adma.76198",
+    "url": "https://doi.org/10.1002/adma.76198",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "多维功能层上介孔过渡金属二硫属化物的原位生长：波长选择性响应实现多级密钥封装",
+    "abstractZh": "过渡金属二硫属化物（TMDCs）因其带隙可调和高载流子迁移率而在光电子学中颇具前景，纳米结构工程可进一步提升其光吸收与响应。然而，制备介孔TMDCs薄膜仍面临挑战，原因在于工艺复杂、对基底依赖性强以及结构多样性有限。为解决这些问题，我们开发了一种原位胶束电化学方法合成介孔第10族TMDCs薄膜，首次在具有不同维度和组成的预制三维骨架上实现此类高质量薄膜的生长。所得mPdTe2/TiO2异质结在365–980 nm范围内表现出显著的波长选择性光响应，该响应由热释电与光伏效应耦合驱动，响应时间快至0.83 ms。此外，利用这些独特响应特性并结合物理不可克隆函数（PUF）技术，我们建立了一种基于硬件的动态多级密钥封装（MLKW）系统。本工作为介孔TMDCs薄膜提供了一种通用制备路线，并展示了其在多功能光电子系统中的潜力，在安全信息处理和智能传感方面具有广阔应用前景。"
+  },
+  {
     "id": "fee7fc9cdfa6",
     "category": "太阳能电池",
     "date": "2026-12-23",
@@ -1901,6 +2011,37 @@
     ],
     "titleZh": "芳香铵盐共沉积耦合SAM组装与钙钛矿结晶用于倒置钙钛矿太阳能电池",
     "abstractZh": "自组装单分子层（SAMs）已成为倒置钙钛矿太阳能电池中高效的空穴选择性接触，但其分子级厚度使器件性能对覆盖不完全、组装不均匀以及与上层钙钛矿的化学相容性不足高度敏感。在此，我们通过将4-氨基吡啶二氢碘酸盐（4-APDI）引入(4-(3,6-二苯基-9H-咔唑-9-基)丁基)膦酸（Ph-4PACz）沉积溶液，开发了一种分子共沉积策略，以将SAM组装与后续钙钛矿结晶相耦合。光谱测量和理论计算支持了4-APDI与Ph-4PACz之间的相互作用以及在氧化铟锡上的更强分子吸附。共沉积层表现出改善的抗DMF冲洗能力，并降低了局部表面高度和电势起伏。4-APDI与钙钛矿前驱体物种的相互作用进一步有助于后续成膜过程中的结晶调控。这些耦合效应促进了均匀的钙钛矿成核、增大了晶粒、抑制了残留富PbI2相，并改善了埋底界面的形貌与电子均匀性。1.58 eV器件实现了26.20%的PCE。将该策略拓展至1.53 eV组分后，获得了27.22%的最高PCE。这项工作提供了一种实用的分子共沉积方法，可在不引入额外工艺步骤的情况下改善SAM基埋底接触的结构与电子连续性。"
+  },
+  {
+    "id": "82e3852916b2",
+    "category": "其他前沿",
+    "date": "2026-12-23",
+    "fetchedAt": "2026-12-25T10:02:03+08:00",
+    "journal": "Journal of the American Chemical Society",
+    "issn": "0002-7863",
+    "impactFactor": 14.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "ugent",
+        "name": "根特大学（Hens）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "InP Quantum Dots: From Atomistic Reconstruction to Optoelectronic Properties",
+    "authors": "Norick De Vlamynck, Juliette Zito, Kim Corinna Dümbgen, Nadine J. Schrenker, Jordi Llusar, Ece Arslan Irmak et al.",
+    "abstract": "The molecular orbitals of semiconductor nanocrystals or quantum dots (QDs) strongly depend on the size, shape, and surface termination of the crystallite. However, directly relating the energy level structure to an atomically precise QD geometry has remained an outstanding challenge. Here, we reconstruct the geometry of InP QDs from quantitative scanning transmission electron microscopy (STEM) images by means of atom counting and molecular dynamics simulations. We identify six structural features, which include In-terminated (111) and (100) facets, a stacking fault, and P-terminated (̅-111) facets. According to density functional theory (DFT) calculations, this surface termination gives rise to delocalized conduction-band orbitals and a broad band of occupied surface-localized orbitals above the InP bulk valence-band edge. While showing no measurable photoluminescence, femtosecond pulsed excitation of InP QDs leads to a well-defined band-edge bleach, even when using below-band-gap pump light, that persists for several nanoseconds. We argue that this observation agrees with the computational prediction of well-defined, unoccupied conduction-band orbitals and occupied surface-localized orbitals. This demonstrated interplay between the experimentally verified geometry and energy level structure creates a new paradigm for analyzing surface geometry/electronic structure relations in QDs.",
+    "tags": [],
+    "doi": "10.1021/jacs.6c23183",
+    "url": "https://doi.org/10.1021/jacs.6c23183",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "InP 量子点：从原子级重构到光电性质",
+    "abstractZh": "半导体纳米晶或量子点（QDs）的分子轨道强烈依赖于微晶的尺寸、形状和表面终止方式。然而，将能级结构直接与原子级精确的 QD 几何构型相关联仍是一项尚未解决的挑战。在此，我们通过原子计数和分子动力学模拟，从定量扫描透射电子显微镜（STEM）图像中重构了 InP QD 的几何构型。我们识别出六种结构特征，包括 In 终止的 (111) 和 (100) 晶面、一个层错以及 P 终止的 (̅-111) 晶面。根据密度泛函理论（DFT）计算，这种表面终止产生了离域的导带轨道，以及位于 InP 体相价带边缘之上的宽泛的占据表面局域轨道带。尽管未表现出可测量的光致发光，但对 InP QD 进行飞秒脉冲激发会产生明确的带边漂白，即使使用低于带隙的泵浦光也是如此，且该漂白可持续数纳秒。我们认为，这一观察结果与计算预测的明确且未占据的导带轨道以及占据的表面局域轨道相符。这种经实验验证的几何构型与能级结构之间相互作用关系的证实，为分析 QD 中表面几何构型/电子结构关系开辟了新的范式。"
   },
   {
     "id": "e10b060c04fe",
@@ -13353,69 +13494,5 @@
       "openalex_backfill"
     ],
     "titleZh": "构建全固态Z型CdZnS/CNT/CuCo2S4异质结用于增强光催化产氢与四环素降解"
-  },
-  {
-    "id": "2d3dc5e75d0c",
-    "category": "其他前沿",
-    "date": "2026-06-27",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "FlexMat.",
-    "issn": "2836-9106",
-    "impactFactor": 19.0,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "henu",
-        "name": "河南大学（杜祖亮/申怀彬）",
-        "region": "国内顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Recent progress and challenges in top‐emitting quantum dot light‐emitting diodes",
-    "authors": "Chengyi Chen, Yuqi Liang, Mian Wei, Qiulei Xu, Hailong Zhang, Zhenghui Wu et al.",
-    "abstract": "Top‐emitting quantum‐dot light‐emitting diodes (TE‐QLEDs) have been recognized as a key architecture for next‐generation displays, as they overcome substrate‐mode losses in bottom‐emitting devices, enable high aperture ratios, and are compatible with complementary metal–oxide–semiconductor backplanes. The reflective bottom electrode and semi‐transparent top electrode in TE‐QLEDs inherently form an optical microcavity, which can enhance resonant emission, improve color purity, and increase directionality. However, strong microcavity effects also induce angular‐dependent emission, viewing‐angle color shifts, and sensitivity to structural variations. In parallel, device lifetime remains limited by top‐electrode–induced damage, microcavity–transport coupling–related charge imbalance, and heat accumulation under high‐brightness operation. This review summarizes recent progress in TE‐QLEDs, covering device architectures and applications, microcavity effects, angular emission behavior, and operational stability. Strategies for improving light extraction, suppressing angular color shifts, and extending device lifetime through optical–electrical–thermal co‐optimization are systematically discussed. Finally, remaining challenges and future research directions toward achieving reliable, high‐performance TE‐QLEDs are outlined.",
-    "tags": [
-      "Stability"
-    ],
-    "doi": "10.1002/flm2.70108",
-    "url": "https://doi.org/10.1002/flm2.70108",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "顶发射量子点发光二极管的最新进展与挑战",
-    "abstractZh": "顶发射量子点发光二极管（TE-QLED）已被视为下一代显示器的关键架构，因为它们克服了底发射器件中的衬底模式损耗，能够实现高开口率，并与互补金属氧化物半导体背板兼容。TE-QLED 中的反射式底电极和半透明顶电极本质上构成光学微腔，可增强谐振发射、改善色纯度并提高方向性。然而，强微腔效应也会引入角度依赖发射、视角色偏以及对结构变化敏感等问题。与此同时，器件寿命仍受顶电极诱导损伤、微腔-传输耦合相关的电荷不平衡以及高亮度工作下热积累的限制。本综述总结了 TE-QLED 的最新进展，涵盖器件架构与应用、微腔效应、角度发射行为和工作稳定性。系统讨论了通过光-电-热协同优化来提升光提取、抑制视角色偏并延长器件寿命的策略。最后，概述了实现可靠、高性能 TE-QLED 仍面临的挑战和未来研究方向。"
-  },
-  {
-    "id": "093931652ed8",
-    "category": "其他前沿",
-    "date": "2026-06-27",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Laser & Photonics Review",
-    "issn": "1863-8880",
-    "impactFactor": 9.8,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "sustech",
-        "name": "南方科技大学（孙小卫/陈树明）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Dual–Functional Ultra–Wide Bandgap AlGaN Material for Making Electrically Self–Protective Deep–Ultraviolet Optoelectronic Devices With Improved Frequency Responsivity",
-    "authors": "Chunshuang Chu, Conglin He, Kangkai Tian, Xuliang Wei, Yonghui Zhang, Ke Jiang et al.",
-    "abstract": "We propose a Al 0.65 Ga 0.35 N ultra‐widebandgap semiconductor‐based monolithic integrated optoelectronic device. The prototype optoelectronic device integrates a deep ultraviolet light‐emitting diode (DUV LED) and a Schottky barrier diode (SBD) on the same chip, which simultaneously achieves light emission and current rectification in alternating current (AC) operation conditions. The integrated device produces 279 nm electroluminescence when operated in the positive half‐cycle for the AC bias. The SBD operates in blocking mode when the device is in the negative half‐cycle for the AC bias. The breakdown voltage is −49 V, while the leakage current for the integrated device is 1.78 × 10 −10 A/cm 2 at the bias of −5 V. The leakage current is lower than 3.8 × 10 −3 A/cm 2 even at the bias of −30 V. Such an excellent blocking effect protects DUV LED from being damaged by the mistaken reverse bias. Therefore, the fabricated device achieves stable half‐wave rectification in AC bias conditions with a peak‐to‐peak voltage difference up to 60 V, such that under 20 000 cycles at the frequency of 50 Hz, the device demonstrates a highly stable current waveform. The reduced device capacitance generates an increased −3 dB modulation bandwidth (f −3 dB) of ∼300 MHz, which poses the possibility of f −3 dB > 800 MHz when the chip size further decreases.",
-    "tags": [],
-    "doi": "10.1002/lpor.71475",
-    "url": "https://doi.org/10.1002/lpor.71475",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "用于制备具有改进频率响应度的电学自保护深紫外光电器件的双功能超宽禁带 AlGaN 材料",
-    "abstractZh": "我们提出了一种基于 Al0.65Ga0.35N 超宽禁带半导体的单片集成光电器件。该原型光电器件将深紫外发光二极管（DUV LED）和肖特基势垒二极管（SBD）集成在同一芯片上，在交流（AC）工作条件下同时实现发光和电流整流。该集成器件在 AC 偏压正半周工作时产生 279 nm 电致发光。当器件处于 AC 偏压负半周时，SBD 工作在阻断模式。击穿电压为 −49 V，而集成器件在 −5 V 偏压下的泄漏电流为 1.78 × 10⁻¹⁰ A/cm²。即使在 −30 V 偏压下，泄漏电流也低于 3.8 × 10⁻³ A/cm²。这种优异的阻断效应可保护 DUV LED 免受误加反向偏压的损坏。因此，所制备器件在 AC 偏压条件下实现了稳定的半波整流，峰峰值电压差高达 60 V，从而在 50 Hz 频率下经过 20 000 次循环后，器件表现出高度稳定的电流波形。降低的器件电容带来了约 300 MHz 的更高 −3 dB 调制带宽（f−3 dB），当芯片尺寸进一步减小时，这使 f−3 dB > 800 MHz 成为可能。"
   }
 ]

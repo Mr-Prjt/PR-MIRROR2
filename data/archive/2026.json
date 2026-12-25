@@ -1,5 +1,69 @@
 [
   {
+    "id": "2d3dc5e75d0c",
+    "category": "其他前沿",
+    "date": "2026-06-27",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "FlexMat.",
+    "issn": "2836-9106",
+    "impactFactor": 19.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Recent progress and challenges in top‐emitting quantum dot light‐emitting diodes",
+    "authors": "Chengyi Chen, Yuqi Liang, Mian Wei, Qiulei Xu, Hailong Zhang, Zhenghui Wu et al.",
+    "abstract": "Top‐emitting quantum‐dot light‐emitting diodes (TE‐QLEDs) have been recognized as a key architecture for next‐generation displays, as they overcome substrate‐mode losses in bottom‐emitting devices, enable high aperture ratios, and are compatible with complementary metal–oxide–semiconductor backplanes. The reflective bottom electrode and semi‐transparent top electrode in TE‐QLEDs inherently form an optical microcavity, which can enhance resonant emission, improve color purity, and increase directionality. However, strong microcavity effects also induce angular‐dependent emission, viewing‐angle color shifts, and sensitivity to structural variations. In parallel, device lifetime remains limited by top‐electrode–induced damage, microcavity–transport coupling–related charge imbalance, and heat accumulation under high‐brightness operation. This review summarizes recent progress in TE‐QLEDs, covering device architectures and applications, microcavity effects, angular emission behavior, and operational stability. Strategies for improving light extraction, suppressing angular color shifts, and extending device lifetime through optical–electrical–thermal co‐optimization are systematically discussed. Finally, remaining challenges and future research directions toward achieving reliable, high‐performance TE‐QLEDs are outlined.",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1002/flm2.70108",
+    "url": "https://doi.org/10.1002/flm2.70108",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "顶发射量子点发光二极管的最新进展与挑战",
+    "abstractZh": "顶发射量子点发光二极管（TE-QLED）已被视为下一代显示器的关键架构，因为它们克服了底发射器件中的衬底模式损耗，能够实现高开口率，并与互补金属氧化物半导体背板兼容。TE-QLED 中的反射式底电极和半透明顶电极本质上构成光学微腔，可增强谐振发射、改善色纯度并提高方向性。然而，强微腔效应也会引入角度依赖发射、视角色偏以及对结构变化敏感等问题。与此同时，器件寿命仍受顶电极诱导损伤、微腔-传输耦合相关的电荷不平衡以及高亮度工作下热积累的限制。本综述总结了 TE-QLED 的最新进展，涵盖器件架构与应用、微腔效应、角度发射行为和工作稳定性。系统讨论了通过光-电-热协同优化来提升光提取、抑制视角色偏并延长器件寿命的策略。最后，概述了实现可靠、高性能 TE-QLED 仍面临的挑战和未来研究方向。"
+  },
+  {
+    "id": "093931652ed8",
+    "category": "其他前沿",
+    "date": "2026-06-27",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Laser & Photonics Review",
+    "issn": "1863-8880",
+    "impactFactor": 9.8,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Dual–Functional Ultra–Wide Bandgap AlGaN Material for Making Electrically Self–Protective Deep–Ultraviolet Optoelectronic Devices With Improved Frequency Responsivity",
+    "authors": "Chunshuang Chu, Conglin He, Kangkai Tian, Xuliang Wei, Yonghui Zhang, Ke Jiang et al.",
+    "abstract": "We propose a Al 0.65 Ga 0.35 N ultra‐widebandgap semiconductor‐based monolithic integrated optoelectronic device. The prototype optoelectronic device integrates a deep ultraviolet light‐emitting diode (DUV LED) and a Schottky barrier diode (SBD) on the same chip, which simultaneously achieves light emission and current rectification in alternating current (AC) operation conditions. The integrated device produces 279 nm electroluminescence when operated in the positive half‐cycle for the AC bias. The SBD operates in blocking mode when the device is in the negative half‐cycle for the AC bias. The breakdown voltage is −49 V, while the leakage current for the integrated device is 1.78 × 10 −10 A/cm 2 at the bias of −5 V. The leakage current is lower than 3.8 × 10 −3 A/cm 2 even at the bias of −30 V. Such an excellent blocking effect protects DUV LED from being damaged by the mistaken reverse bias. Therefore, the fabricated device achieves stable half‐wave rectification in AC bias conditions with a peak‐to‐peak voltage difference up to 60 V, such that under 20 000 cycles at the frequency of 50 Hz, the device demonstrates a highly stable current waveform. The reduced device capacitance generates an increased −3 dB modulation bandwidth (f −3 dB) of ∼300 MHz, which poses the possibility of f −3 dB > 800 MHz when the chip size further decreases.",
+    "tags": [],
+    "doi": "10.1002/lpor.71475",
+    "url": "https://doi.org/10.1002/lpor.71475",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "用于制备具有改进频率响应度的电学自保护深紫外光电器件的双功能超宽禁带 AlGaN 材料",
+    "abstractZh": "我们提出了一种基于 Al0.65Ga0.35N 超宽禁带半导体的单片集成光电器件。该原型光电器件将深紫外发光二极管（DUV LED）和肖特基势垒二极管（SBD）集成在同一芯片上，在交流（AC）工作条件下同时实现发光和电流整流。该集成器件在 AC 偏压正半周工作时产生 279 nm 电致发光。当器件处于 AC 偏压负半周时，SBD 工作在阻断模式。击穿电压为 −49 V，而集成器件在 −5 V 偏压下的泄漏电流为 1.78 × 10⁻¹⁰ A/cm²。即使在 −30 V 偏压下，泄漏电流也低于 3.8 × 10⁻³ A/cm²。这种优异的阻断效应可保护 DUV LED 免受误加反向偏压的损坏。因此，所制备器件在 AC 偏压条件下实现了稳定的半波整流，峰峰值电压差高达 60 V，从而在 50 Hz 频率下经过 20 000 次循环后，器件表现出高度稳定的电流波形。降低的器件电容带来了约 300 MHz 的更高 −3 dB 调制带宽（f−3 dB），当芯片尺寸进一步减小时，这使 f−3 dB > 800 MHz 成为可能。"
+  },
+  {
     "id": "d0382c980293",
     "category": "其他前沿",
     "date": "2026-06-26",
