@@ -1,5 +1,35 @@
 [
   {
+    "id": "b3fae45317c1",
+    "category": "太阳能电池",
+    "date": "2026-06-28",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "International Journal of Hydrogen Energy",
+    "issn": "0360-3199",
+    "impactFactor": 10.6,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "bjtu",
+        "name": "北京交通大学（唐爱伟/滕枫）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Construction of all-solid-state Z-scheme CdZnS/CNT/CuCo2S4 heterojunction for enhanced photocatalytic hydrogen production and tetracycline degradation",
+    "authors": "Yuqi Wang, Yu Li, Kaige Huang, Mengmeng Ma, Zhanwei Shen, Aiwei Tang et al.",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1016/j.ijhydene.2026.156213",
+    "url": "https://doi.org/10.1016/j.ijhydene.2026.156213",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "构建全固态Z型CdZnS/CNT/CuCo2S4异质结用于增强光催化产氢与四环素降解"
+  },
+  {
     "id": "2d3dc5e75d0c",
     "category": "其他前沿",
     "date": "2026-06-27",

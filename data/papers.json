@@ -842,6 +842,30 @@
     "abstractZh": "多共振热活化延迟荧光（MR-TADF）发射体因其平面分子骨架而面临聚集诱导猝灭和光谱展宽的挑战。本文报道了一种功能性双极性位阻单元POZ（2,8-二叔丁基-5H-二苯并磷杂吩嗪-10-氧化物），以解决上述问题。通过将POZ与1,3,5-三苯基三嗪（TRZ）受体或DtBuCzBN（BN）MR核心整合，开发了五种发射体，包括一个D-A型TADF分子（Ph-POZ-TRZ）和四个MR-TADF分子（Ph-POZ-BN、BN-POZ-Ph、BN-POZ-TRZ和BN-POZ-BN）。POZ中的sp3杂化磷中心诱导显著的分子扭转和折叠几何构型，显著增加分子间距离并抑制聚集。所得BN基发射体表现出优异的光谱稳定性，当掺杂浓度从1 wt%增加到30 wt%时，发射展宽小于3 nm。值得注意的是，BN-POZ-BN表现出叠加的双吸收特征，有利于实现8.93 nm的高效Förster共振能量转移距离，使器件获得28.9%的高EQEmax和较小的效率滚降（1000 cd m-2下为23.4%）。该工作证明POZ可作为高性能MR-TADF材料的多功能构建单元，具有抑制聚集和可调控能量转移特性。"
   },
   {
+    "id": "c71dadfbb1b2",
+    "category": "OLED",
+    "date": "2027-01-01",
+    "fetchedAt": "2026-12-26T09:57:19+08:00",
+    "journal": "Chemical Science",
+    "issn": "2041-6520",
+    "impactFactor": 7.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Triphenoxazoles: UV excitable molecular fluorescent dyes with tuneable and large pseudo-Stokes shifts",
+    "authors": "Greg O’Callaghan, Owen Jones, Michael Butlin, Karolis Virzbickas, Arunkumar Bupathy, Martin Walker et al.",
+    "abstract": "Organic fluorophores with large Stokes shifts that are highly tuneable via chemical substituents have proved elusive, despite being highly sought after for a variety of optoelectronic applications spanning materials and physical sciences, as well as biological sciences. Here, we report the synthesis, experimental characterisation and photophysical properties of a novel family of triphenylene derivatives, the triphenoxazoles TpOx-Ar, which demonstrate progressively larger pseudo-Stokes shifts as the Ar moiety traverses the acene series: Ph, 2-Np, 1-Np, 2-An, 9-An. The emitter with the longest-wavelength emission, TpOx-9-An (λ emis,max = 594 nm in ethyl acetate; λ abs,max = 254 nm), shows a pseudo-Stokes shift of 340 nm (22 500 cm-1), one of the largest known for a purely organic molecule. In addition, we present results from (time-dependent) density functional theory (DFT/TDDFT) calculations to elucidate the absorption and emission spectra for the series of triphenoxazoles through an interplay between electronic and steric factors. The large pseudo-Stokes shifts (and Stokes shifts) are predominantly attributed to variants of the photoinduced intramolecular charge transfer (ICT) mechanism, with an ICT mechanism mediated by planarisation primarily accounting for the largest shift for TpOx-9-An. With a twisted ground state, TpOx-9-An shows prominent dual fluorescence; the long-wavelength emission is assigned to a hybridised local and charge-transfer excited state mediated by planarisation, and the shorter-wavelength emission is assigned to a locally excited state. These molecular dyes hold promise as active elements in organoelectronics, as well as (biological) probes, where excitation from a single UV light source could facilitate emission from multiple dyes across the visible spectrum, and potentially into the infrared.",
+    "tags": [],
+    "doi": "10.1039/d6sc02509a",
+    "url": "https://doi.org/10.1039/d6sc02509a",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "三亚苯并噁唑：具有可调且大伪斯托克斯位移的紫外可激发分子荧光染料",
+    "abstractZh": "具有大斯托克斯位移且可通过化学取代基高度调控的有机荧光团一直难以实现，尽管其在跨越材料与物理科学以及生物科学的各种光电子应用中备受青睐。本文报道了一类新型三亚苯衍生物——三亚苯并噁唑 TpOx-Ar 的合成、实验表征及光物理性质；随着 Ar 基团沿并苯系列依次变化（Ph、2-Np、1-Np、2-An、9-An），其伪斯托克斯位移逐步增大。发射波长最长的发光体 TpOx-9-An（在乙酸乙酯中 λ emis,max = 594 nm；λ abs,max = 254 nm）表现出 340 nm（22 500 cm⁻¹）的伪斯托克斯位移，为已知纯有机分子中最大的之一。此外，我们给出了（含时）密度泛函理论（DFT/TDDFT）计算结果，通过电子与位阻因素的相互作用阐明该系列三亚苯并噁唑的吸收和发射光谱。大的伪斯托克斯位移（以及斯托克斯位移）主要归因于光诱导分子内电荷转移（ICT）机制的不同变体，其中由平面化介导的 ICT 机制主要解释了 TpOx-9-An 的最大位移。TpOx-9-An 具有扭曲的基态，表现出显著的双重荧光；长波长发射归属于由平面化介导的局域与电荷转移杂化激发态，较短波长发射归属于局域激发态。这些分子染料有望作为有机电子学中的活性元件以及（生物）探针，其中单个紫外光源的激发可促使多种染料在可见光谱乃至潜在的红外区域实现发射。"
+  },
+  {
     "id": "9c9faacf3919",
     "category": "OLED",
     "date": "2027-01-01",
@@ -1876,6 +1900,33 @@
     "abstractZh": "自组装分子（SAMs）的非均匀吸附与覆盖不均是钙钛矿太阳能器件规模化制备中的关键挑战。我们报道了一种通过在SAMs规模化涂布过程中施加电场来实现SAM均质化的物理策略。甲醇中解离的SAM离子可响应刮涂过程中施加的最佳电场，从而促进SAM离子在导电基底上的均匀吸附与稳固锚定，进而改善沉积均匀性并稳定器件界面。大气环境下刮涂制备的钙钛矿电池及组件（面积超过20平方厘米）分别实现了27.4%和25.4%（认证）的稳定功率转换效率。在85°C和50%相对湿度下进行最大功率点跟踪2300小时后，太阳能电池仍保持初始效率的93.7%。"
   },
   {
+    "id": "7d578bd44d70",
+    "category": "太阳能电池",
+    "date": "2026-12-24",
+    "fetchedAt": "2026-12-26T09:57:19+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Multifunctional Interfacial Polymerization Enables Champion Efficiency Over 27% in Inverted Perovskite Solar Cells",
+    "authors": "Jianting Huang, Zhongxin Wu, Lanmei Song, Jingcheng Zhang, Xincheng Dai, Yafeng Li et al.",
+    "abstract": "ABSTRACT The power conversion efficiency of perovskite solar cells (PSCs) has reached 28%, yet their operational instability remains a major impediment to commercialization. Two key challenges are the thermally induced aggregation of the PC 61 BM electron transport layer and severe interfacial recombination at the perovskite/PC 61 BM heterojunction. Herein, we develop a synergistic interface engineering strategy by incorporating dipentaerythritol (DPE) into the perovskite precursor and 4,4′‐diphenylmethane diisocyanate (MDI) into the PC 61 BM solution. During thermal annealing, DPE reacts with MDI via in situ crosslinking polymerization at the perovskite/PC 61 BM interface, forming a three‐dimensional polyurethane (DPMP) network. The resulting carbamate linkages (─NHCOO─) and C═O⋯Pb 2+ coordination can effectively passivate interfacial defects and suppress non‐radiative recombination. Meanwhile, the DPE also promotes oriented crystallization of the perovskite films with enlarged grains and optimized energy‐level alignment, facilitating charge extraction. Importantly, the crosslinked network firmly anchors PC 61 BM molecules, effectively inhibiting their thermal aggregation. Consequently, the optimized devices yield an efficiency of 27.09% alongside outstanding stability under 85°C thermal aging, continuous maximum power point tracking, and long‐term storage. This work demonstrates that in situ crosslinking polymerization at the perovskite/PC 61 BM interface offers a promising route toward robust and high‐performance PSCs.",
+    "tags": [
+      "Perovskite Solar",
+      "Passivation"
+    ],
+    "doi": "10.1002/adma.76223",
+    "url": "https://doi.org/10.1002/adma.76223",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "多功能界面聚合使反向钙钛矿太阳能电池的效率突破27%",
+    "abstractZh": "摘要：钙钛矿太阳能电池（PSC）的光电转换效率已达28%，但其运行稳定性仍是商业化进程的主要障碍。其中两个关键挑战是：PC61BM电子传输层的热诱导聚集，以及钙钛矿/PC61BM异质结处严重的界面复合。本文提出一种协同界面工程策略，将双季戊四醇（DPE）引入钙钛矿前驱体，并将4,4′-二苯基甲烷二异氰酸酯（MDI）引入PC61BM溶液。在热退火过程中，DPE与MDI在钙钛矿/PC61BM界面处通过原位交联聚合发生反应，形成三维聚氨酯（DPMP）网络。由此生成的氨基甲酸酯键（─NHCOO─）和C═O⋯Pb2+配位能够有效钝化界面缺陷并抑制非辐射复合。同时，DPE还促进钙钛矿薄膜的取向结晶，使晶粒尺寸增大并优化能级排列，从而有利于电荷提取。重要的是，交联网络牢牢锚定PC61BM分子，有效抑制其热聚集。因此，优化后的器件实现了27.09%的效率，并在85°C热老化、连续最大功率点跟踪和长期储存条件下表现出优异的稳定性。本工作表明，钙钛矿/PC61BM界面处的原位交联聚合为构建稳健且高性能的PSC提供了一条有前景的途径。"
+  },
+  {
     "id": "c662cd694875",
     "category": "太阳能电池",
     "date": "2026-12-24",
@@ -1902,6 +1953,91 @@
     ],
     "titleZh": "互穿互补SAM实现高效钙钛矿光伏",
     "abstractZh": "摘要：自组装单分子层（SAM）在推动钙钛矿太阳能电池近期突破方面发挥了关键作用，但覆盖率不完整和界面缺陷等尚未解决的挑战依然存在。在此，我们提出一种二元SAM策略，将4-(7H-二苯并[c,g]咔唑-7-基)丁基（4PADCB）与2-[4-(3-膦酰基丙氧基)苯基]乙-1-铵碘化物（PPO-PEAI）结合用于埋底界面工程。PPO-PEAI作为辅助SAM分子渗入4PADCB的分子间隙，在多种互补表征技术的支持下形成结构互补的互穿二元SAM体系。4PADCB和PPO-PEAI通过膦酸基团共价锚定于基底，显著改善薄膜均匀性和基底覆盖率，同时通过增强的π–π相互作用优化空穴传输。PPO-PEAI杂化SAM使冠军器件实现27.08%的功率转换效率（PCE）和更高的器件良率，同时工作稳定性显著提升，未封装器件在1000 h后仍保持92.1%的效率。本工作的发现提供了一种互穿分子策略，可解决SAM覆盖率不完整这一长期问题，同时推进结构互补SAM架构的理性设计。"
+  },
+  {
+    "id": "254b4799d04b",
+    "category": "太阳能电池",
+    "date": "2026-12-24",
+    "fetchedAt": "2026-12-26T09:57:19+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "A Bio‐Derived Molecular Regulator Coordinates Interfacial and Bulk Self‐Assembly in Organic Solar Cells",
+    "authors": "Wenchao Zhao, Chenxi He, Kai Zhang, Xiaoxiao Peng, Liujia Fan, Linghui Qi et al.",
+    "abstract": "ABSTRACT Simplifying organic solar‐cell fabrication requires the buried charge‐selective interface and the bulk heterojunction to form within the same drying process, although the two functional layers follow different assembly kinetics. Here we show that borneol, a bio‐derived small molecule, can coordinate these processes as a transient molecular regulator across multiple high‐performance organic solar cells. Borneol perturbs the association of carbazole phosphonic‐acid self‐assembled monolayer precursors, producing a more homogeneous hole‐selective interface, while delaying acceptor aggregation and redirecting donor–acceptor organization in the bulk. The resulting structural response is anisotropic, with markedly enhanced lateral lamellar coherence but little change in π–π stacking; the opposite response observed in neat acceptor films further indicates kinetic regulation rather than simple crystallization promotion. This coordinated film formation enables one‐step co‐deposited organic solar cells with efficiencies exceeding 20%, remains effective across several interfacial and photoactive materials, and is retained upon blade coating, yielding a 16.09% module over 12.0 cm 2 . These results identify kinetic coordination of interfacial and bulk assembly as a route to simplify organic photovoltaic processing without sacrificing nanoscale structural control.",
+    "tags": [
+      "OPV"
+    ],
+    "doi": "10.1002/adfm.80383",
+    "url": "https://doi.org/10.1002/adfm.80383",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "生物衍生分子调节剂协同调控有机太阳能电池的界面与体相自组装",
+    "abstractZh": "摘要：简化有机太阳能电池制备需要埋底电荷选择性界面与体异质结在同一干燥过程中形成，尽管这两个功能层遵循不同的组装动力学。本文表明，生物衍生小分子冰片可作为瞬态分子调节剂，在多种高性能有机太阳能电池中协调这些过程。冰片扰动咔唑膦酸自组装单层前驱体的缔合，从而形成更均匀的空穴选择性界面，同时延缓受体聚集并重定向体相中的给体–受体组织。所得结构响应具有各向异性，横向层状相干性显著增强，而π–π堆积几乎不变；在纯受体薄膜中观察到的相反响应进一步表明这是动力学调控而非简单的结晶促进。这种协同成膜过程使一步共沉积有机太阳能电池的效率超过20%，并在多种界面材料和光活性材料中保持有效，且在刮涂后仍得以保留，在12.0 cm²面积上获得16.09%的组件效率。这些结果表明，界面与体相组装的动力学协同是简化有机光伏加工而不牺牲纳米尺度结构控制的一条途径。"
+  },
+  {
+    "id": "0d81131ed760",
+    "category": "其他前沿",
+    "date": "2026-12-24",
+    "fetchedAt": "2026-12-26T09:57:19+08:00",
+    "journal": "The Journal of Physical Chemistry Letters",
+    "issn": "1948-7185",
+    "impactFactor": 6.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Magnetoluminescence of Excitons and Trions in Single CsPbBr3 Nanocrystals",
+    "authors": "Elena V. Shornikova, Danil O. Tolmachev, Dmitri R. Yakovlev, Dmitry N. Dirin, Taras V. Sekh, Maksym V. Kovalenko et al.",
+    "abstract": "The energy and spin level structure of excitons in single CsPbBr3 nanocrystals (NCs) is studied by means of confocal microscopy at cryogenic temperatures, applying also strong magnetic fields up to 9 T. At zero magnetic field, photoluminescence of neutral excitons from their bright triplet states and of charged excitons (trions) is detected due to the fluctuating residual charge carrier state in an NC. In magnetic fields exceeding 3 T, the dark singlet state of the neutral exciton becomes visible. The exciton and trion parameters are evaluated: the splitting between exciton bright states, the bright-dark exciton splitting, the exciton g-factor, and the trion binding energy for NCs with sizes of about 8.8 and 27 nm. The dynamics of NC charging and uncharging is monitored via the temporal switching between exciton and trion emission.",
+    "tags": [],
+    "doi": "10.1021/acs.jpclett.6c03865",
+    "url": "https://doi.org/10.1021/acs.jpclett.6c03865",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "单个CsPbBr3纳米晶中激子与三子的磁致发光",
+    "abstractZh": "采用共聚焦显微术在低温下研究了单个CsPbBr3纳米晶（NCs）中激子的能量与自旋能级结构，并施加高达9 T的强磁场。在零磁场下，由于纳米晶中残余载流子态存在涨落，检测到中性激子从其亮三重态发出的光致发光以及带电激子（三子）的光致发光。当磁场超过3 T时，中性激子的暗单重态变得可见。评估了尺寸约为8.8和27 nm的NCs的激子与三子参数，包括激子亮态之间的劈裂、亮-暗激子劈裂、激子g因子以及三子结合能。通过激子与三子发光之间的时间切换监测了NC的充电与去充电动力学。"
+  },
+  {
+    "id": "2df1af70679f",
+    "category": "OLED",
+    "date": "2026-12-24",
+    "fetchedAt": "2026-12-26T09:57:19+08:00",
+    "journal": "arXiv Preprint",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": true,
+    "groups": [],
+    "title": "Physics and applications of single-shot emission zone reconstruction in organic light-emitting diodes",
+    "authors": "Jinwon Jun, Kwangmo Yang, Ingyu Woo, Jaesang Lee",
+    "abstract": "In organic light-emitting diodes (OLEDs), the emission zone (EZ)--the spatial distribution of radiatively recombining excitons--governs efficiency, emission spectrum, and operational stability, yet identifying it within the multilayer cavity structure remains challenging. The sensing-layer method is invasive, laborious, and demanding for top-emitting and tandem OLEDs--important display architectures. Spectral decomposition avoids sensing layers, but multi-angle implementations require complex measurements, and single-spectrum implementations, demonstrated for specific stacks, leave general validity conditions undefined. Here, we identify when such reconstruction remains valid and build on it to present Single-Shot Spectral Decomposition (S3D). S3D tunes only the thickness of a charge transport layer (CTL), keeping its material unchanged, to let cavity interference encode exciton position in the emission spectrum. This is enabled by the injection-limited EZ invariance principle: when interfacial injection barriers are > 0.2 eV, the EZ remains nearly unchanged even when the CTL is thickened beyond 200 nm. Tikhonov-regularized inversion then recovers the EZ from the single spectrum without assuming a predefined shape. We cross-validate S3D against the sensing-layer method in blue thermally activated delayed fluorescent OLEDs and demonstrate it in top-emitting, tandem, red phosphorescent, and narrowband OLEDs. S3D offers a non-invasive platform for mapping excited states in microcavity electroluminescent devices.",
+    "tags": [
+      "OLED",
+      "Tandem",
+      "Stability"
+    ],
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.40375v1",
+    "sources": [
+      "arxiv"
+    ],
+    "titleZh": "有机发光二极管中单次发射区重建的物理与应用",
+    "abstractZh": "在有机发光二极管（OLED）中，发射区（EZ）——辐射复合激子的空间分布——决定效率、发射光谱和工作稳定性，但在多层微腔结构中识别它仍具挑战性。传感层方法具有侵入性、操作繁琐，并且对顶发射和叠层 OLED 等重要显示架构要求苛刻。光谱分解可避免使用传感层，但多角度实现需要复杂测量，而针对特定叠层演示的单光谱实现则未明确一般有效性条件。在此，我们确定了此类重建仍有效的条件，并在此基础上提出单次光谱分解（S3D）。S3D 仅调节电荷传输层（CTL）的厚度而不改变其材料，使微腔干涉将激子位置编码到发射光谱中。这得益于注入限制型 EZ 不变性原理：当界面注入势垒 > 0.2 eV 时，即使 CTL 增厚至 200 nm 以上，EZ 仍几乎不变。随后，Tikhonov 正则化反演可从单一光谱中恢复 EZ，而无需假设其具有预设形状。我们在蓝光热活化延迟荧光（TADF）OLED 中将 S3D 与传感层方法进行交叉验证，并在顶发射、叠层、红光磷光和窄带 OLED 中展示了其应用。S3D 为微腔电致发光器件中激发态分布测绘提供了一种非侵入式平台。"
   },
   {
     "id": "dc1489d5df4b",
@@ -13464,35 +13600,5 @@
     ],
     "titleZh": "边缘向上取向胶体CdSe纳米片促进垂直光电探测器实现更快响应",
     "abstractZh": "将具有均匀取向的自组装胶体纳米晶体集成到光电器件中，可能显著改善电荷传输过程。本工作为此利用液-气界面自组装技术，并在垂直构型光电探测器器件中选择性调控具有短链2-乙基己烷-1-硫醇（EHT）配体的CdSe纳米片（NPLs）的取向，表明与旋涂沉积的随机取向（RO）NPL薄膜相比，将CdSe NPLs选择性排列为边缘向上（EO）和面朝下（FO）两种不同组装体可大幅改善光导响应。我们的器件表明，EO纳米片显著提高响应速度，而RO则获得更高的光电流、响应度和探测率。由垂直膜厚相当的单层EO和三层FO NPL薄膜构成的组装器件，其上升/衰减时间常数分别表现出8 ms/11.3、13 ms/4.5和15.2 ms的优异光电流响应，相比之下RO的上升/衰减时间常数为17 ms/18和80 ms。尽管仅使用单层EO NPLs，我们仍实现了21.04 mA W⁻¹的响应度和5.77 × 10^10 Jones的探测率，与文献报道的CdSe基光电探测器的最佳结果相当。该工作通过调节二维量子结构的取向，为溶液加工光电探测器件中的电荷传输管理提供了关键见解，并为实现快速且原子级薄的功能光电器件铺平了道路。这也表明，除电荷传输路径外，晶面特异性金属-半导体界面是另一个关键因素，可在垂直构型光电探测器中调控界面电子结构和复合动力学。"
-  },
-  {
-    "id": "b3fae45317c1",
-    "category": "太阳能电池",
-    "date": "2026-06-28",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "International Journal of Hydrogen Energy",
-    "issn": "0360-3199",
-    "impactFactor": 10.6,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "bjtu",
-        "name": "北京交通大学（唐爱伟/滕枫）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Construction of all-solid-state Z-scheme CdZnS/CNT/CuCo2S4 heterojunction for enhanced photocatalytic hydrogen production and tetracycline degradation",
-    "authors": "Yuqi Wang, Yu Li, Kaige Huang, Mengmeng Ma, Zhanwei Shen, Aiwei Tang et al.",
-    "abstract": "",
-    "tags": [],
-    "doi": "10.1016/j.ijhydene.2026.156213",
-    "url": "https://doi.org/10.1016/j.ijhydene.2026.156213",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "构建全固态Z型CdZnS/CNT/CuCo2S4异质结用于增强光催化产氢与四环素降解"
   }
 ]
