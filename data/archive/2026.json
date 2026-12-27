@@ -1,5 +1,67 @@
 [
   {
+    "id": "58b23c36be6e",
+    "category": "太阳能电池",
+    "date": "2026-06-29",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Journal of the American Chemical Society",
+    "issn": "0002-7863",
+    "impactFactor": 14.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "zju",
+        "name": "浙江大学（金一政/彭笑刚）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Monodisperse Octahedral PbSe Nanocrystals Encased in Eight (111) Facets and Their Orthorhombic Superlattice",
+    "authors": "J F Zhu, Zhenming Cao, Taibao Wang, Wenyang Qin, Chunyan Wu, Lina Gao et al.",
+    "abstract": "Although they serve as the workhorse in the short-wavelength infrared window, performance of lead chalcogenide nanocrystals (NCs) in optoelectronic devices suffers from various atomic-level structural and electronic defects rooted in the facet-ligand interface. Considering the rock-salt structure, here we target the synthesis of PbSe NCs encased in eight (111) facets by introducing soluble chloride (or other halides) and alkanoate ions as mixed ligands in octadecene to release excessive strain within the conventional alkanoate ligand monolayer on the polar (111) facets. The resulting monodisperse octahedral PbSe NCs possess the defined (111) facets, as observed at a resolution of approximately one atomic layer by high-resolution transmission electron microscope (TEM), and a single facet-ligand coordination motif. The resulting NCs exhibit unique optical properties, formation of an orthorhombic three-dimensional superlattice, outstanding chemical stability against aerobic exposure, and excellent structural stability in solutions and thin films. As strong ligands, mixed alkanoate-chloride ligands yield small octahedral NCs─essential for high-efficiency photovoltaic devices─with high mass yields by controlling nucleation and growth. Results here reveal that ligand chemistry is the key toward atomically precise synthesis of colloidal NCs that are ideal for both fundamental research and technical applications.",
+    "tags": [],
+    "doi": "10.1021/jacs.6c06251",
+    "url": "https://doi.org/10.1021/jacs.6c06251",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "由八个(111)晶面包覆的单分散八面体PbSe纳米晶及其正交超晶格",
+    "abstractZh": "尽管铅硫族化合物纳米晶（NCs）是短波红外窗口的主力材料，但其在光电器件中的性能受到多种原子级结构与电子缺陷的影响，这些缺陷源于晶面-配体界面。考虑到岩盐结构，我们在此以合成由八个(111)晶面包覆的PbSe NCs为目标，通过在十八烯中引入可溶性氯化物（或其他卤化物）与烷酸根离子作为混合配体，以释放极性(111)晶面上常规烷酸配体单层内的过度应变。所得单分散八面体PbSe NCs具有明确的(111)晶面（通过高分辨透射电子显微镜（TEM）以约一个原子层的分辨率观察到），并具有单一的晶面-配体配位构型。所得NCs表现出独特的光学性质、可形成正交三维超晶格、优异的抗有氧暴露化学稳定性，以及在溶液和薄膜中优异的结构稳定性。作为强配体，混合的烷酸根-氯化物配体通过控制成核与生长，以高质量产率获得小的八面体NCs——这对于高效光伏器件至关重要。本文结果表明，配体化学是实现原子级精确合成胶体NCs的关键，而这类NCs对于基础研究和技术应用均十分理想。"
+  },
+  {
+    "id": "76cdd13a3735",
+    "category": "其他前沿",
+    "date": "2026-06-29",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "ACS Applied Materials & Interfaces",
+    "issn": "1944-8244",
+    "impactFactor": 8.3,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "ntu",
+        "name": "南洋理工大学（Demir）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Edge-Up Oriented Colloidal CdSe Nanoplatelets Facilitate Faster Response in Vertical Photodetectors",
+    "authors": "Mohammed Aziz Ibrahem, Mohsin Waris, Farzan Shabani, Md Rumon Miah, Emre Ünal, Betül Canımkurbey et al.",
+    "abstract": "Integrating self-assembled colloidal nanocrystals with uniform orientation into optoelectronic devices may allow for the significant improvement of charge transport processes. In this work, for this purpose, using the liquid-air interface self-assembly technique and selectively controlling the orientation of CdSe nanoplatelets (NPLs) with short 2-ethylhexane-1-thiol (EHT) ligands in a vertical-configuration photodetector device, we show that the photoconductivity response is substantially improved by the selective arrangement of CdSe NPLs into two distinct assemblies of edge-up (EO) and face-down (FO) orientations compared to the randomly oriented (RO) NPL film deposited by spin-coating. Our devices reveal that EO nanoplatelets significantly enhance response speed, while RO yields higher photocurrent, responsivity and detectivity. The assembled devices, consisting of one-monolayer EO and three-monolayer FO NPL films of comparable vertical film thickness, demonstrate superior photocurrent responses of 8 ms/11.3, 13 ms/4.5, and 15.2 ms for the rise/decay time constants, respectively, compared to 17 ms/18, and 80 ms for the RO for the rise/decay time constants. Despite using only a monolayer of EO NPLs, we achieved a responsivity of 21.04 mAW-1 and a detectivity of 5.77 × 1010 Jones, compared with the best results from CdSe-based photodetectors reported in the literature. This work provides critical insight for charge transportation management in solution-processed photodetection devices by adjusting the orientation of the two-dimensional quantum structures, paving the way toward fast and atomically thin functional optoelectronic devices. This also demonstrates that facet-specific metal-semiconductor interfaces are another critical factor, in addition to the charge transportation pathway, which can modulate the interfacial electronic structure and recombination dynamics in vertical configuration photodetectors.",
+    "tags": [],
+    "doi": "10.1021/acsami.6c04330",
+    "url": "https://doi.org/10.1021/acsami.6c04330",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "边缘向上取向胶体CdSe纳米片促进垂直光电探测器实现更快响应",
+    "abstractZh": "将具有均匀取向的自组装胶体纳米晶体集成到光电器件中，可能显著改善电荷传输过程。本工作为此利用液-气界面自组装技术，并在垂直构型光电探测器器件中选择性调控具有短链2-乙基己烷-1-硫醇（EHT）配体的CdSe纳米片（NPLs）的取向，表明与旋涂沉积的随机取向（RO）NPL薄膜相比，将CdSe NPLs选择性排列为边缘向上（EO）和面朝下（FO）两种不同组装体可大幅改善光导响应。我们的器件表明，EO纳米片显著提高响应速度，而RO则获得更高的光电流、响应度和探测率。由垂直膜厚相当的单层EO和三层FO NPL薄膜构成的组装器件，其上升/衰减时间常数分别表现出8 ms/11.3、13 ms/4.5和15.2 ms的优异光电流响应，相比之下RO的上升/衰减时间常数为17 ms/18和80 ms。尽管仅使用单层EO NPLs，我们仍实现了21.04 mA W⁻¹的响应度和5.77 × 10^10 Jones的探测率，与文献报道的CdSe基光电探测器的最佳结果相当。该工作通过调节二维量子结构的取向，为溶液加工光电探测器件中的电荷传输管理提供了关键见解，并为实现快速且原子级薄的功能光电器件铺平了道路。这也表明，除电荷传输路径外，晶面特异性金属-半导体界面是另一个关键因素，可在垂直构型光电探测器中调控界面电子结构和复合动力学。"
+  },
+  {
     "id": "b3fae45317c1",
     "category": "太阳能电池",
     "date": "2026-06-28",
