@@ -1873,6 +1873,59 @@
     "abstractZh": "本研究评估了来自双孢蘑菇[Portobello品种]的天然提取物作为染料敏化太阳能电池[DSSCs]光敏剂的光电化学性能。采用介孔TiO2制备光阳极，并对活性炭对电极进行催化热活化。在自然太阳辐照[930 W/m]下的光电表征表明，DOPA-黑色素发色团促进了有效的电荷注入。原型器件实现了最高开路电压[Voc]为34.2 mV、填充因子[FF]为0.454，以及总功率转换效率[η]为0.0374%。这些结果证实了粗真菌生物质用于可持续光电器件的稳定性和技术可行性，并为未纯化生物敏化剂设定了实验基线。"
   },
   {
+    "id": "a552e9b69624",
+    "category": "太阳能电池",
+    "date": "2026-12-28",
+    "fetchedAt": "2026-12-29T12:05:39+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Ink‐State Coordination Regulates Film Formation for High‐Efficiency Inverted Perovskite Solar Cells",
+    "authors": "Zhiqiang Wu, Siyuan Zhu, Tingting Ye, Hua Zhang, Chen Yin, Xinyu Gu et al.",
+    "abstract": "ABSTRACT Defects in halide perovskites are commonly addressed after film formation, yet many defect‐related losses originate during precursor conversion and crystallization. Here we report an ink‐state coordination strategy to modulate film formation and reduce defect‐related losses in inverted perovskite solar cells (PSCs). AGuS, a multifunctional supramolecular regulator, coordinates Pb‐containing intermediates and interacts with iodide‐containing species through N─H···I hydrogen bonding. These dual interactions organize solvated precursor complexes into supramolecular assemblies and redirect crystallization toward more ordered conversion and improved film quality. In the calculated surface model, AGuS stabilizes the local Pb‐I framework and raises the iodine‐vacancy formation energy from 3.54 to 3.74 eV. Inverted devices achieve a champion power conversion efficiency (PCE) of 27.04% (certified reverse‐scan efficiency of 26.81%) with improved continuous MPP tracking. This work establishes precursor coordination chemistry as a strategy for controlling defect evolution in perovskite photovoltaics.",
+    "tags": [
+      "Perovskite Solar"
+    ],
+    "doi": "10.1002/adma.76305",
+    "url": "https://doi.org/10.1002/adma.76305",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "墨水态配位调控薄膜形成以实现高效倒置钙钛矿太阳能电池",
+    "abstractZh": "摘要：卤化物钙钛矿中的缺陷通常在薄膜形成后进行处理，但许多与缺陷相关的损失起源于前驱体转化和结晶过程。在此，我们报道了一种墨水态配位策略，用于调控薄膜形成并降低倒置钙钛矿太阳能电池（PSC）中与缺陷相关的损失。多功能超分子调节剂AGuS可配位含Pb中间体，并通过N─H···I氢键与含碘物种相互作用。这些双重相互作用将溶剂化前驱体配合物组织为超分子组装体，并引导结晶向更有序的转化和更优的薄膜质量方向发展。在计算得到的表面模型中，AGuS稳定了局部Pb-I骨架，并将碘空位形成能从3.54 eV提高到3.74 eV。倒置器件实现了27.04%的最高功率转换效率（PCE，认证反扫效率为26.81%），并具有改善的连续MPP跟踪性能。本工作确立了前驱体配位化学作为一种调控钙钛矿光伏中缺陷演化的策略。"
+  },
+  {
+    "id": "d543003289ba",
+    "category": "太阳能电池",
+    "date": "2026-12-28",
+    "fetchedAt": "2026-12-29T12:05:39+08:00",
+    "journal": "ACS Energy Letters",
+    "issn": "2380-8195",
+    "impactFactor": 19.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Chemistry-Aware AI Identifies Promising Passivators for High-Performance Perovskite Solar Cells",
+    "authors": "Yeming Xian, Xueping Liu, Jiahao Xie, Xiaoming Wang, Haoran Chen, Abasi Abudulimu et al.",
+    "abstract": "Abstract Molecular passivators are essential for achieving high-performance perovskite solar cells. Here, we report a chemistry-aware artificial intelligence (AI) strategy integrating molecular-graph self-supervised learning trained on molecules from the PubChem database and general-purpose large language model-empowered adaptive agent skills that extract passivators reported in the literature to identify promising new passivators with their halide salts commercially available. Among the purchased candidates, four exhibited partial or complete solubility in the relevant solvent and were selected for experimental evaluation. All new salts showed passivation effects with 2-methylpropane-1,3-diamine dihydrochloride delivering the best device performance, outperforming state-of-the-art passivators previously reported for wide-bandgap perovskite solar cells. These results establish chemistry-aware AI as a powerful approach for navigating vast chemical space and accelerating the discovery of functional molecules for perovskite photovoltaic applications.",
+    "tags": [
+      "Perovskite Solar",
+      "Passivation"
+    ],
+    "doi": "10.1021/acsenergylett.6c03381",
+    "url": "https://doi.org/10.1021/acsenergylett.6c03381",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "化学感知人工智能识别用于高性能钙钛矿太阳能电池的有前景钝化剂",
+    "abstractZh": "分子钝化剂对于实现高性能钙钛矿太阳能电池至关重要。在此，我们报道了一种化学感知人工智能（AI）策略，该策略整合了在PubChem数据库分子上训练的分子图自监督学习，以及由通用大语言模型赋能的自适应智能体技能；后者用于提取文献中报道的钝化剂，从而识别出有前景且其卤化物盐可商业获得的新型钝化剂。在购买的候选物中，有四种在相关溶剂中表现出部分或完全溶解，并被选用于实验评估。所有新型盐均表现出钝化效果，其中2-甲基丙烷-1,3-二胺二盐酸盐实现了最佳器件性能，优于此前报道的用于宽带隙钙钛矿太阳能电池的最先进钝化剂。这些结果确立了化学感知AI作为一种强大方法，可用于探索广阔化学空间并加速发现用于钙钛矿光伏应用的功能分子。"
+  },
+  {
     "id": "85493b05800b",
     "category": "太阳能电池",
     "date": "2026-12-24",
@@ -13006,445 +13059,5 @@
     ],
     "titleZh": "闪锌矿原位微量元素组成及其地质意义：以滇东北会泽富锗铅锌矿床为例",
     "abstractZh": "会泽富锗铅锌矿床是川滇黔碳酸盐岩容矿铅锌成矿区的重要组成部分，也是滇东北铅锌矿集区最具代表性的超大型矿床之一。矿体主要赋存于NE向层间断裂带中。该矿床铅锌成矿过程可划分为白云石阶段（I）、闪锌矿-方铅矿阶段（II）、方铅矿-闪锌矿阶段（III）和黄铁矿-方解石阶段（IV）。在矿床地质研究基础上，利用LA-ICP-MS对不同阶段闪锌矿的微量元素组成进行原位微区分析和元素面扫，以揭示闪锌矿微量元素组成特征及赋存机制，理解成矿过程，并限定矿床成因类型。研究表明，闪锌矿颜色变化是多种微量元素含量、元素组合及元素间类质同象替代等多因素耦合作用的结果。Mn、Fe、Cu、Ga、Ge、Ag、Cd、In、Sn、Sb和Hg等微量元素以类质同象替代或纳米级矿物包裹体形式赋存于闪锌矿晶格中，而Pb主要以显微矿物包裹体（方铅矿）形式赋存于闪锌矿中。从成矿早期到晚期（SpI → SpII → SpIII），成矿温度（132–205 °C）和硫逸度（log10 fS2 = −15.29 ~ −19.89）均呈逐渐降低趋势。不同阶段闪锌矿结晶过程中，多种微量元素在显微尺度上表现出耦合多元素替代（SpI：Zn2+ ↔ (Fe2+, Mn2+, Cd2+)，2Zn2+ ↔ 2Ag+ + Ge2+；SpII：Zn2+ ↔ (Fe2+, Cd2+)，2Zn2+ ↔ 2Ag+ + Ge2+，3Zn2+ ↔ 2Cu2+ + Ge2+，3Zn2+ ↔ 2(Cu, Ag)2+ + Ge2+，2Zn2+ ↔ Ga3+ + Cu+，2Zn2+ ↔ Ga3+ + (Cu, Ag)+；SpIII：Zn2+ ↔ (Fe2+, Mn2+)，3Zn2+ ↔ 2Cu2+ + Ge2+，3Zn2+ ↔ 2(Cu, Ag)2+ + Ge2+）。Mn、Fe和Ge主要富集于SpI；Ga和Ag主要富集于SpII；Cd主要富集于SpI和SpII。通过将会泽富锗矿床闪锌矿微量元素特征与全球典型MVT、SEDEX、VMS、浅成低温热液型和矽卡岩型铅锌矿床进行对比，并结合矿床地质和地球化学特征，我们认为会泽铅锌矿床最应归类为中低温、碳酸盐岩容矿型铅锌矿床。"
-  },
-  {
-    "id": "4914c4f9534d",
-    "category": "其他前沿",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Nature",
-    "issn": "0028-0836",
-    "impactFactor": 50.5,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "shu",
-        "name": "上海大学（杨绪勇）",
-        "region": "国内顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Isomeric multi-hydrogen-bonding enables blue perovskite LEDs",
-    "authors": "Yuanzhi Wang, Chengxi Zhang, Yingguo Yang, Lingmei Kong, Bin Zhao, Z Y Liu et al.",
-    "abstract": "",
-    "tags": [],
-    "doi": "10.1038/s41586-026-10723-0",
-    "url": "https://doi.org/10.1038/s41586-026-10723-0",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "异构多氢键实现蓝色钙钛矿LED"
-  },
-  {
-    "id": "42eb0d7ef98c",
-    "category": "太阳能电池",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Joule",
-    "issn": "2542-4351",
-    "impactFactor": 38.6,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "northwestern",
-        "name": "西北大学（Sargent）",
-        "region": "国际顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Electrochemical reactions under reverse bias create additional mobile ions that enable hole tunneling in metal halide perovskite diodes",
-    "authors": "Kell Fremouw, Ryan A. DeCrescent, Xianfu Zhang, Yi Yang, Bin Chen, Daniel A. Morales Jr. et al.",
-    "abstract": "",
-    "tags": [],
-    "doi": "10.1016/j.joule.2026.102577",
-    "url": "https://doi.org/10.1016/j.joule.2026.102577",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "反向偏压下的电化学反应产生额外可移动离子，从而实现金属卤化物钙钛矿二极管中的空穴隧穿"
-  },
-  {
-    "id": "065475c3ace5",
-    "category": "LED",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Nature Nanotechnology",
-    "issn": "1748-3387",
-    "impactFactor": 38.3,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "snu",
-        "name": "首尔大学（李泰宇/Kwak）",
-        "region": "国际顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Halide-site-substituting spacer creates quasi-two-dimensional perovskites for vapour-deposited light-emitting diodes",
-    "authors": "Chan‐Yul Park, Joo Sung Kim, Xian Wei Chua, Eojin Yoon, Young‐Kwang Jung, Jaehyun Song et al.",
-    "abstract": "",
-    "tags": [],
-    "doi": "10.1038/s41565-026-02208-y",
-    "url": "https://doi.org/10.1038/s41565-026-02208-y",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "卤素位取代间隔基构建准二维钙钛矿用于蒸镀发光二极管"
-  },
-  {
-    "id": "c9cc2f0042bf",
-    "category": "其他前沿",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Advanced Materials",
-    "issn": "0935-9648",
-    "impactFactor": 27.4,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "eth",
-        "name": "ETH Zurich（Norris/Kovalenko）",
-        "region": "国际顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Reversible, Photo‐Induced Lattice Distortions in Halide Perovskites (Adv. Mater. 38/2026)",
-    "authors": "Mansha Dubey, Bekir Türedi, Andrii Kanak, Maksym V. Kovalenko, Marina S. Leite",
-    "abstract": "Halide Perovskites Single-crystal halide perovskites intrinsic soft lattice enables a unique photo-response: reversible, hysteresis-free lattice deformation. In situ laser-pump X-ray-probe measurements are realized to quantify the role of the cation on this photostriction phenomenon. More details can be found in the Research Article by Marina S. Leite and co-workers (DOI: 10.1002/adma.202521800).",
-    "tags": [],
-    "doi": "10.1002/adma.73865",
-    "url": "https://doi.org/10.1002/adma.73865",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "卤化物钙钛矿中可逆的光致晶格畸变（Adv. Mater. 38/2026）",
-    "abstractZh": "卤化物钙钛矿：单晶卤化物钙钛矿的本征软晶格使其具有独特的光响应：可逆、无迟滞的晶格形变。实现了原位激光泵浦-X射线探测测量，以量化阳离子在该光致伸缩现象中的作用。更多细节可参见 Marina S. Leite 及其合作者的研究论文（DOI: 10.1002/adma.202521800）。"
-  },
-  {
-    "id": "c16e836ec269",
-    "category": "其他前沿",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Advanced Functional Materials",
-    "issn": "1616-301X",
-    "impactFactor": 18.6,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "henu",
-        "name": "河南大学（杜祖亮/申怀彬）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "A Traditional Chinese Architectural Roof Tile‐Inspired Curved Piezoelectric‐Triboelectric Hybrid Energy Harvester",
-    "authors": "Lixiang Meng, Yuhan Lei, Mingli Zheng, Tianjie Bai, Qixiang Wang, Xue Shi et al.",
-    "abstract": "Hybrid nanogenerators demonstrate significant potential in extracting water droplet mechanical energy. However, conventional hybrid systems typically employ simple series or parallel integration methods, often overlooking the dynamic morphological evolution of droplets upon impact with the device surface. This oversight generally sacrifices the advantages of one of the units, hindering the synergistic optimization of the overall performance. Inspired by the architecture of ancient Chinese roof tiles, we present a curved piezoelectric‐triboelectric hybrid energy harvester. The curved structure not only reduces the effective contact area during the initial droplet impact stage, significantly enhancing the electrical output of the piezoelectric nanogenerator through stress concentration, but also increases the coverage area between the droplet and the triboelectric layer upon full spreading, thereby improving the output performance of the triboelectric nanogenerator. Compared with a planar counterpart, the curved piezoelectric component with engineered surface structure achieves an approximately 2400% increase in short‐circuit current, reaching a peak value of 12 µA. In parallel, the curved triboelectric component exhibits a 130% enhancement in both transferred charge and short‐circuit current. Finally, we demonstrate its potential application in the protection of ancient architectural heritage.",
-    "tags": [],
-    "doi": "10.1002/adfm.76944",
-    "url": "https://doi.org/10.1002/adfm.76944",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "受中国传统建筑屋瓦启发的曲面压电-摩擦电混合能量采集器",
-    "abstractZh": "混合纳米发电机在提取水滴机械能方面展现出显著潜力。然而，传统混合系统通常采用简单的串联或并联集成方式，往往忽视了水滴撞击器件表面后的动态形貌演化。这种忽视通常会牺牲其中一个单元的优势，阻碍整体性能的协同优化。受中国古代建筑屋瓦结构的启发，我们提出了一种曲面压电-摩擦电混合能量采集器。该曲面结构不仅在水滴初始撞击阶段减小有效接触面积，通过应力集中显著增强压电纳米发电机的电输出，而且在水滴完全铺展后增大其与摩擦电层之间的覆盖面积，从而提高摩擦电纳米发电机的输出性能。与平面结构相比，具有工程化表面结构的曲面压电组件实现了约2400%的短路电流提升，峰值达到12 µA。同时，曲面摩擦电组件的转移电荷和短路电流均提高了130%。最后，我们展示了其在古建筑遗产保护中的潜在应用。"
-  },
-  {
-    "id": "ca1198fb33f8",
-    "category": "QLED",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Reports on Progress in Physics",
-    "issn": "0034-4885",
-    "impactFactor": 16.2,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "snu",
-        "name": "首尔大学（李泰宇/Kwak）",
-        "region": "国际顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Machine-learning-enabled solvent engineering for uniform quantum dot packing in efficient and stable quantum-dot light-emitting diodes",
-    "authors": "Beomsoo Chun, Byong Jae Kim, Hyeongjin Kim, Jeong Han Song, Yeongsik Kim, Jaehoon Lim et al.",
-    "abstract": "Colloidal quantum dots (QDs) offer size-tunable optoelectronic properties and solution processability, yet achieving uniformly packed emissive layers remains a bottleneck for high-performance quantum-dot light-emitting diodes (QLEDs). Here, we report a machine learning -guided solvent optimization strategy to produce homogeneous QD films. Five representative solvent parameters are evaluated, and multiple regression models are trained against film uniformity derived from atomic force microscopy. Among them, support vector regression provides the highest predictive accuracy for film homogeneity. Guided by these predictions, we formulate a mixed solvent that closely matches the target profile, yielding superior packing homogeneity, which is confirmed by grazing-incidence small-angle x-ray scattering. QLEDs fabricated with this formulation exhibit an external quantum efficiency of 20.6% and an operational lifetime of 468.5 h at 20 000 cd m-2, surpassing all single-solvent controls. These findings establish packing homogeneity as a decisive factor for device performance and introduce a generalizable and scalable framework for data-driven design of solution-processed devices, holding strong potential for next-generation optoelectronic systems.",
-    "tags": [
-      "QLED",
-      "Stability"
-    ],
-    "doi": "10.1088/1361-6633/ae8470",
-    "url": "https://doi.org/10.1088/1361-6633/ae8470",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "机器学习驱动的溶剂工程实现均匀量子点堆积，用于高效稳定的量子点发光二极管",
-    "abstractZh": "胶体量子点（QDs）具有尺寸可调的光电性质和溶液加工性，但实现均匀堆积的发光层仍是高性能量子点发光二极管（QLEDs）的瓶颈。在此，我们报道一种机器学习引导的溶剂优化策略，用于制备均匀的QD薄膜。评估了五种代表性溶剂参数，并针对由原子力显微镜获得的薄膜均匀性训练了多个回归模型。其中，支持向量回归对薄膜均匀性提供最高预测精度。在这些预测指导下，我们配制了一种与目标特征高度匹配的混合溶剂，获得了优异的堆积均匀性，并由掠入射小角X射线散射确认。使用该配方制备的QLEDs在20 000 cd m-2下表现出20.6%的外量子效率和468.5 h的工作寿命，优于所有单一溶剂对照。这些发现确立了堆积均匀性是器件性能的决定性因素，并引入了一个可推广、可扩展的数据驱动框架用于溶液加工器件设计，对下一代光电子系统具有强大潜力。"
-  },
-  {
-    "id": "da0ae611dab3",
-    "category": "其他前沿",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Rare Metals",
-    "issn": "1001-0521",
-    "impactFactor": 13.9,
-    "ifEstimated": true,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "fzu",
-        "name": "福州大学（李福山）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Heterointerfaces and Sulfur Vacancies in MXene/MoS 2 @C for Boosted Ultra‐Broadband Electromagnetic Wave Absorption and Infrared Stealth Response",
-    "authors": "Hualong Yu, Liyuan Liu, Guohua Fan, J Jay Liu, Zhicheng Lu, Xiaoyang Yang et al.",
-    "abstract": "Ti 3 C 2 T x MXene shows significant potential in the field of electromagnetic wave absorption; however, the wave absorption performance was hindered due to the impedance mismatch, which was caused by its inherent high dielectric constant. In this work, Ti 3 C 2 T x MXene co‐assembled with molybdenum disulfide nanosheets and carbon coating layers (MXene/MoS 2 @C) was constructed via a simple one‐pot hydrothermal method. This uniquely designed structure features a large number of heterogeneous interfaces and sulfur vacancies. Through optimizing impedance matching and introducing multiple electromagnetic wave loss mechanisms, including multiple internal reflections, conductive losses, interface polarization, and dipole polarization, the gradual dissipation of energy was achieved. Ultimately, the MXene/MoS 2 @C composites demonstrated outstanding electromagnetic wave absorption performance, achieving a maximum effective absorption bandwidth (EAB) of 6.64 GHz at a thickness of 2.6 mm. Besides, the practicability of the MXene/MoS 2 @C composites was proved by the radar scattering cross‐sectional (RCS) emulation. Furthermore, this MXene/MoS 2 @C composite material exhibits excellent heat insulation properties and can maintain stable and reliable microwave absorption performance in high‐temperature environments, providing a certain potential solution for the field of infrared stealth. This straightforward, structurally designed strategy with defect engineering lights up the road for developing high‐performance Ti 3 C 2 T x MXene‐based electromagnetic wave absorbers.",
-    "tags": [],
-    "doi": "10.1002/rar2.70426",
-    "url": "https://doi.org/10.1002/rar2.70426",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "MXene/MoS2@C 中的异质界面与硫空位用于增强超宽带电磁波吸收与红外隐身响应",
-    "abstractZh": "Ti3C2Tx MXene 在电磁波吸收领域展现出巨大潜力；然而，其固有的高介电常数会导致阻抗失配，从而阻碍了吸波性能。本工作通过简单的一锅水热法构建了与二硫化钼纳米片和碳包覆层共组装的 Ti3C2Tx MXene（MXene/MoS2@C）。这种独特设计的结构具有大量异质界面和硫空位。通过优化阻抗匹配并引入多种电磁波损耗机制，包括多次内反射、导电损耗、界面极化和偶极极化，实现了能量的逐步耗散。最终，MXene/MoS2@C 复合材料表现出优异的电磁波吸收性能，在厚度为 2.6 mm 时最大有效吸收带宽（EAB）达到 6.64 GHz。此外，雷达散射截面（RCS）仿真证明了 MXene/MoS2@C 复合材料的实用性。此外，该 MXene/MoS2@C 复合材料具有优异的隔热性能，并能在高温环境中保持稳定可靠的微波吸收性能，为红外隐身领域提供了一定的潜在解决方案。这种具有缺陷工程的简便结构设计策略为开发高性能 Ti3C2Tx MXene 基电磁波吸收材料开辟了道路。"
-  },
-  {
-    "id": "3b56615a74b6",
-    "category": "太阳能电池",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Small",
-    "issn": "1613-6810",
-    "impactFactor": 13.0,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "snu",
-        "name": "首尔大学（李泰宇/Kwak）",
-        "region": "国际顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Mechanically Durable Intrinsically Stretchable Neuromorphic Devices via Molecular Microstructure Design",
-    "authors": "Kwan‐Nyeong Kim, Ho Eon Baek, Min‐Jun Choi, Min-Jun Sung, Seungwoo Lee, Chae-Yun Song et al.",
-    "abstract": "Intrinsically stretchable neuromorphic devices (ISNDs) have been widely investigated for intelligent wearable on-device computing. However, conventional material design strategies that soften the polymer conjugated moiety to impart stretchability have shown limited mechanical durability, typically 103 cycles at 50% strain, with severe electrical degradation. Here, we present a highly durable ISND that maintains stable electrical performance for up to 105 cycles at 50% strain, enabled by molecularly controlling chain stacking of the semiconducting polymer. This is achieved by incorporating a microstructure-controlling moiety into the polymer backbone, which modulates the chain packing from a bundle-like to a mesh-like structure. The resulting mesh-like morphology forms robust and long-range percolation networks that preserve charge transport pathways and structural integrity under mechanical deformation. Utilizing this material, we fabricate ISNDs that exhibit device-level stretchability of up to 150% and exceptional cyclic stability, with less than 15% variation in output current after 105 cycles at 50% strain. Furthermore, we demonstrate reliable on-device artificial intelligence using reservoir computing, with consistent classification accuracy maintained even after 105 mechanical cycling at 50% strain. This work offers a molecular design strategy for tuning semiconductor film morphology, achieving mechanical reliability in stretchable neuromorphic electronics for future wearable and biomedical systems.",
-    "tags": [
-      "Flexible"
-    ],
-    "doi": "10.1002/smll.202512071",
-    "url": "https://doi.org/10.1002/smll.202512071",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "基于分子微结构设计的高机械耐久本征可拉伸神经形态器件",
-    "abstractZh": "本征可拉伸神经形态器件（ISNDs）已在智能可穿戴端侧计算领域得到广泛研究。然而，传统通过软化聚合物共轭部分来赋予可拉伸性的材料设计策略存在机械耐久性有限的问题，通常仅为在50%应变下10^3次循环，并伴随严重的电学性能退化。在此，我们提出一种高耐久性ISND，通过分子层面调控半导体聚合物的链堆叠，使其在50%应变下可保持稳定电学性能长达10^5次循环。该策略通过将微结构调控基元引入聚合物主链，使链堆积由束状结构转变为网状结构。所得网状形貌形成稳固且长程的渗流网络，可在机械形变下保持电荷传输通路与结构完整性。利用该材料，我们制备的ISND展现出高达150%的器件级可拉伸性及优异的循环稳定性：在50%应变下经过10^5次循环后，输出电流变化小于15%。此外，我们利用储备池计算展示了可靠的端侧人工智能，即使在50%应变下经历10^5次机械循环后仍能保持一致的分类准确率。本工作提供了一种调控半导体薄膜形貌的分子设计策略，为实现面向未来可穿戴与生物医学系统的可拉伸神经形态电子器件中的机械可靠性提供了途径。"
-  },
-  {
-    "id": "74045a9ceb8a",
-    "category": "其他前沿",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "ACS Applied Materials & Interfaces",
-    "issn": "1944-8244",
-    "impactFactor": 8.3,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "bjtu",
-        "name": "北京交通大学（唐爱伟/滕枫）",
-        "region": "国内顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Broadband Photodetector Based on Monolayer MoS 2 Hybridized with Eco-Friendly CuInS 2 Quantum Dots for Weak-to-Strong Light Detection",
-    "authors": "Z.H. Liu, Wentao Niu, Tian Li, Chuanxi Ren, Jun Jing, Yufeng Hu et al.",
-    "abstract": "Monolayer molybdenum disulfide (MoS2) is a highly prominent material in optoelectronic devices, yet its intrinsic band structure limits its performance in the near-infrared regime. Here, we demonstrate a high-performance broadband photodetector based on monolayer MoS2 hybridized with eco-friendly CuInS2 quantum dots (CIS-QDs). The Type-II band alignment at the heterojunction interface enables efficient spatial separation of photogenerated carriers, while the CIS-QDs simultaneously passivate surface defects and induce n-type doping in the MoS2 channel. Consequently, the device exhibits a dramatically extended photoresponse spanning ultraviolet (395 nm) to NIR (980 nm), with the photocurrent enhanced by more than 2 orders of magnitude at 980 nm relative to pristine MoS2. The hybrid photodetector achieves a specific detectivity (D*) exceeding 1013 Jones at 395 and 625 nm, and a responsivity improvement of over 1 order of magnitude at 780 nm. These results validate the MoS2/CIS-QD heterostructure as a promising eco-friendly platform for high-performance broadband optoelectronic applications.",
-    "tags": [
-      "Passivation"
-    ],
-    "doi": "10.1021/acsami.6c06208",
-    "url": "https://doi.org/10.1021/acsami.6c06208",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "用于弱光至强光探测的基于单层MoS2与环保型CuInS2量子点杂化的宽带光电探测器",
-    "abstractZh": "单层二硫化钼（MoS2）是光电器件中极具前景的材料，但其本征能带结构限制了其在近红外波段的表现。在此，我们展示了一种基于单层MoS2与环保型CuInS2量子点（CIS-QDs）杂化的高性能宽带光电探测器。异质结界面处的Type-II能带排列可实现光生载流子的有效空间分离，同时CIS-QDs可钝化表面缺陷并在MoS2沟道中诱导n型掺杂。因此，该器件表现出从紫外（395 nm）延伸至近红外（980 nm）的显著扩展光响应，且相对于原始MoS2，在980 nm处的光电流提升超过2个数量级。该杂化光电探测器在395和625 nm处的比探测率（D*）超过10^13 Jones，并在780 nm处的响应度提升超过1个数量级。这些结果验证了MoS2/CIS-QD异质结构作为一种有前景的环保平台用于高性能宽带光电应用。"
-  },
-  {
-    "id": "558bc7ee3905",
-    "category": "其他前沿",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Open Access CRIS of the University of Bern",
-    "issn": "",
-    "impactFactor": null,
-    "ifEstimated": false,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "eth",
-        "name": "ETH Zurich（Norris/Kovalenko）",
-        "region": "国际顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Fourier pixels for bidirectional light control.",
-    "authors": "Yannik M. Glauser, Sander J. W. Vonk, David B. Seda, Hannah Niese, Boris De Jong, Matthieu F. Bidaut et al.",
-    "abstract": "Digital cameras1 and displays2 use picture elements (pixels3) that perform a single function: detecting or emitting light intensity. To exploit the full information content of electromagnetic waves, more advanced elements are required. This has driven the development of multifunctional components that, for example, simultaneously detect and emit intensity4,5 or extract intensity and spectral information6-8. However, no pixel exists that both senses and generates optical wavefronts with full control over amplitude, phase and polarization, limiting bidirectional control and feedback of sophisticated light fields. Here we present a route to such pixels by demonstrating a versatile platform of miniaturized diffractive elements based on Fourier optics9. We use plasmonic surface waves10, which propagate coherently11 and efficiently12-15 across metallic surfaces. When these plasmons are launched towards wavy microstructures16 designed with simple Fourier analysis, arbitrary and background-free optical wavefronts are generated. Conversely, incoming light can be sensed, and its amplitude, phase and polarization can be fully characterized. By combining or superposing several such components, we create multifunctional 'Fourier pixels' that provide compact and accurate control over the optical field. Our approach, which we extend to photonic waveguide modes, establishes a scalable, universal architecture for vectorially programmable pixels with applications in adaptive optics17,18, holographic displays19-21, optical communication22,23 and quantum information processing24.",
-    "tags": [],
-    "doi": "10.48620/99116",
-    "url": "https://doi.org/10.48620/99116",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "用于双向光控制的傅里叶像素",
-    "abstractZh": "数码相机和显示器使用的像素仅执行单一功能：探测或发射光强。要充分利用电磁波的全部信息内容，需要更先进的元件。这推动了多功能元件的发展，例如可同时探测和发射光强，或提取光强与光谱信息。然而，尚无像素能够同时感知并生成对振幅、相位和偏振具有完全控制能力的光波前，这限制了对复杂光场的双向控制和反馈。本文提出了一条实现此类像素的途径，展示了基于傅里叶光学的小型化衍射元件通用平台。我们利用等离激元表面波，其可在金属表面上相干且高效地传播。当这些等离激元被激发至通过简单傅里叶分析设计的波纹微结构时，可生成任意且无背景的光波前。反过来，入射光可被感知，其振幅、相位和偏振可被完全表征。通过组合或叠加若干此类元件，我们创造了多功能“傅里叶像素”，可对光场进行紧凑而精确的控制。我们将该方法扩展至光子波导模式，建立了一种可扩展的通用架构，用于矢量可编程像素，并应用于自适应光学、全息显示、光通信和量子信息处理。"
-  },
-  {
-    "id": "a6e06dd76129",
-    "category": "其他前沿",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Microscopy and Microanalysis",
-    "issn": "1431-9276",
-    "impactFactor": null,
-    "ifEstimated": false,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "uchicago",
-        "name": "芝加哥大学（Talapin）",
-        "region": "国际顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Probing Termination Registry and Surface Functionalization in MXenes",
-    "authors": "Fatemeh Karimi, Di Wang, Dmitri V. Talapin, Robert F. Klie",
-    "abstract": "MXenes are a rapidly expanding family of two-dimensional (2D) early transition-metal carbides and nitrides with the general formula Mn+1XnTx (n = 1–4), where M denotes an early transition metal (e.g., Ti, Zr, V, Nb, Ta), X is C and/or N, and T represents surface terminations such as –O, –F, or –Cl. Structurally, MXenes are derived from layered MAX phases and consist of n+1 close-packed M layers interleaved with nX layers, forming a hexagonal lattice with strong in-plane M–X bonding and termination-controlled surface chemistry. The combination of metallic conductivity, mechanical robustness, and chemically active surfaces has enabled applications spanning energy storage, composites, optoelectronics, and catalysis [1]. Recent work has significantly broadened both the synthetic and chemical scope of MXenes. Wang et al. demonstrated direct synthesis and chemical vapor deposition routes to 2D carbide and nitride MXenes, establishing vapor-phase pathways that bypass conventional MAX-phase etching and enable access to new morphologies and growth modes [2]. Kamysbayev et al. showed that MXene surface terminations can undergo covalent transformations, leading to profound changes in electronic structure, including the emergence of superconductivity, and highlighting the central role of surface bonding in governing physical properties [3]. More recently, Zhou et al. reported hybrid organic–inorganic MXenes with amido- and imido-type terminations, demonstrating that MXene surfaces can support stable covalent and coordination-like bonding motifs that bridge molecular organometallic chemistry and extended 2D solids [4]. Together, these studies establish MXenes as chemically programmable, molecule-like two-dimensional materials in which synthesis route, termination registry, and local bonding configuration critically determine structure, stability, and reactivity, underscoring the need for atomic-scale characterization by electron microscopy imaging and spectroscopy. In this work, we combine scanning electron microscopy (SEM), annular dark-field scanning transmission electron microscopy (ADF-STEM), energy-dispersive X-ray spectroscopy (EDS), and electron energy loss spectroscopy (EELS) to correlate morphology, atomic structure, and surface chemistry in directly synthesized halide-terminated MXenes and their organometallic derivatives. Room-temperature STEM imaging and spectroscopy were used to characterize inorganic, halide-terminated MXenes, while cryogenic measurements were performed on organically functionalized samples to mitigate electron-beam-induced damage and preserve carbon-based surface moieties. STEM imaging reveals an unconventional morphology in which thin MXene flakes assemble into microspherical aggregates (Fig. 1A), suggesting a vapor-phase mass-transport growth mechanism distinct from conventional etching routes. Atomic-resolution HAADF-STEM imaging of directly synthesized Ti2CCl2 and element-resolved EELS line scans across individual sheets directly map the spatial distribution of Ti and Cl, demonstrating that the metal bilayer is uniformly sandwiched by halide terminations (Fig. 1B, C). Extending this approach to electrochemically alkylated Nb2CClx MXenes, high-resolution cross-sectional STEM imaging resolves the stacked Nb2C layers with surface terminations, confirms preservation of the two-dimensional lattice, and reveals an increased interlayer spacing consistent with the accommodation of the organic terminations (Fig. 2A). Quantitative EDS analysis yields a Ti:Cl ratio of less than unity, indicating that a fraction of the Cl terminations has been replaced by organic octyl groups. EDS mapping further reveals the spatial distribution of both residual halide species and carbon-rich signals associated with grafted organic moieties between the sheets (Fig. 2B), consistent with homogeneous surface functionalization and a high degree of structural and chemical order. Together, these results demonstrate how correlated electron microscopy and spectroscopy establish the structural integrity, termination chemistry, and organometallic functionalization of MXenes, and highlight the central role of atomic-scale characterization in guiding the design of chemically active and catalytically relevant 2D carbides [6]. (A) HAADF-STEM image showing the morphology of directly synthesized MXenes, where thin flakes assemble into microspherical aggregates. (B) ADF-STEM cross-sectional view of a Ti2CCl2 MXene sheet; the dashed line indicates the direction of the EELS line scan. (C) Corresponding EELS line scan across the Ti2CCl2 sheet showing the Ti L-edge and Cl L-edge signals, confirming a Ti double layer sandwiched by Cl terminations. (A) HAADF-STEM image of alkylated Nb2CClx MXene, illustrating the preserved layered structure after surface functionalization. (B) Corresponding EDS elemental maps showing the spatial distribution of Nb, Cl, and C.",
-    "tags": [],
-    "doi": "10.1093/mam/ozag053.879",
-    "url": "https://doi.org/10.1093/mam/ozag053.879",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "探究 MXenes 中的终止基团排布与表面功能化",
-    "abstractZh": "MXenes 是一类快速发展的二维（2D）早期过渡金属碳化物和氮化物，通式为 Mn+1XnTx（n = 1–4），其中 M 表示早期过渡金属（如 Ti、Zr、V、Nb、Ta），X 为 C 和/或 N，T 表示 –O、–F 或 –Cl 等表面终止基团。在结构上，MXenes 由层状 MAX 相衍生而来，由 n+1 个密排 M 层与 n 个 X 层交替堆叠构成，形成具有强面内 M–X 键合和由终止基团调控的表面化学的六方晶格。金属导电性、机械稳健性和化学活性表面的结合，使其应用涵盖储能、复合材料、光电子学和催化等领域 [1]。近期工作显著拓展了 MXenes 的合成和化学范围。Wang 等人展示了二维碳化物和氮化物 MXenes 的直接合成和化学气相沉积路线，建立了绕过传统 MAX 相刻蚀的气相路径，并能够获得新形貌和生长模式 [2]。Kamysbayev 等人表明，MXene 表面终止基团可以发生共价转化，从而导致电子结构的深刻变化，包括超导性的出现，并凸显了表面键合在调控物理性质中的核心作用 [3]。最近，Zhou 等人报道了具有酰胺基型和亚胺基型终止基团的有机–无机杂化 MXenes，证明 MXene 表面可以支持稳定的共价键合和类配位键合基元，从而连接分子有机金属化学与扩展二维固体 [4]。这些研究共同确立了 MXenes 作为化学可编程的类分子二维材料，其中合成路线、终止基团排布和局域键合构型对结构、稳定性和反应性起关键决定作用，强调需要通过电子显微成像和谱学进行原子尺度表征。在本工作中，我们结合扫描电子显微镜（SEM）、环形暗场扫描透射电子显微镜（ADF-STEM）、能量色散 X 射线谱（EDS）和电子能量损失谱（EELS），将直接合成的卤化物终止 MXenes 及其有机金属衍生物的形貌、原子结构和表面化学关联起来。室温 STEM 成像和谱"
-  },
-  {
-    "id": "52a8047f0ff3",
-    "category": "其他前沿",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Microscopy and Microanalysis",
-    "issn": "1431-9276",
-    "impactFactor": null,
-    "ifEstimated": false,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "uchicago",
-        "name": "芝加哥大学（Talapin）",
-        "region": "国际顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Surface Chemistry–Controlled Morphology Evolution in Molten-Salt III–V Core–Shell Quantum Dots",
-    "authors": "Danial Zangeneh, Jun Hyuk Chang, Dmitri V. Talapin, Robert F. Klie",
-    "abstract": "III–V semiconductors, such as GaAs and InGaAs are central to modern optoelectronics due to their direct band gaps, high absorption coefficients, and efficient radiative recombination, which make them ideal for lasers, detectors, and LEDs. Their direct bandgap also enables strong quantum confinement and tunable optical properties when reduced to the quantum dot regime, offering a scalable route toward heavy-metal-free light emitters spanning the visible to near-infrared spectral ranges [1,2]. However, unlike II–VI systems, III–V quantum dots are particularly challenging to synthesize due to their strong covalent bonding and high surface dangling-bond density, which can lead to broad size distributions and inefficient photoluminescence [3]. Recent molten-salt-mediated synthetic approaches enable highly crystalline III–V nanocrystals with improved size and composition control, but achieving strong band-edge photoluminescence requires precise control over core–shell structure, lattice matching, and minimization of interfacial defects that can create nonradiative trap states [4,5]. In this contribution, we investigate how precursor chemistry and surface passivation govern shell morphology and interfacial coherence in GaAs and Ga-rich In1-xGaxAs quantum dots synthesized in inorganic molten salts. These III–V nanostructures provide a scalable platform for heavy-metal-free optoelectronic emitters, yet their optical performance is highly sensitive to atomic-scale interface structure. Atomic-resolution imaging and spectroscopy were performed using an aberration-corrected JEOL ARM200CF operated at 200 kV with an emission current of 14 μA. In STEM mode, a probe convergence semi-angle of 22 mrad was employed, and HAADF images were acquired using an inner collection angle of 75 mrad to obtain Z-contrast imaging of the core–shell structures. The microscope is equipped with an Oxford XMAX100TLE XEDS detector and a Gatan Continuum Gatan Imaging Filter spectrometer. Low-loss, core-loss, and high-loss EEL spectra were collected with energy dispersions ranging from 50 meV/channel to 0.75 eV/channel. The high-energy-resolution spectrum shown in Figure 2c was acquired at 50 meV/channel. Cryogenic measurements were conducted using a Gatan 636 double-tilt cryo holder to cool the samples to liquid nitrogen temperature. For Ga-rich In1-xGaxAs quantum dots, the choice of Zn precursor strongly influences shell growth. As shown in Figure 1a, synthesis using Zn(OA)2 and TOPSe produces tetrapod-like ZnSe morphologies with anisotropic arms extending from the InGaAs core, whereas growth with ZnCl2 and TOPSe yields predominantly spherical core–shell structures under identical temperature conditions (Figure 1b). These results demonstrate that precursor chemistry directs shell symmetry and nanocrystal geometry, indicating that surface kinetics during shell nucleation play a dominant role in structural evolution [5]. In GaAs systems, K2S treatment applied after core synthesis and prior to shell deposition significantly modifies subsequent shell formation. Cryo-STEM-XEDS line scans in Figure 2a,b show that while the Ga core profile remains unchanged, untreated samples exhibit irregular Se distributions consistent with non-uniform ZnSe coverage. Following K2S passivation, the Se signal becomes radially symmetric about the Ga core, confirming improved shell conformality. Spatially resolved S L2,3 EELS spectra acquired under cryogenic conditions from K2S-treated GaAs/ZnS quantum dots, shown in Figure 2c, further demonstrate a uniform sulfur distribution surrounding the core. The consistent L2,3 and post-edge fine structure across the shell region supports the formation of a chemically homogeneous and structurally coherent interface. These structural variations correlate with shell-dependent differences in band-edge emission observed by cryogenic photoluminescence and photoluminescence excitation measurements. Powder X-ray diffraction and X-ray photoelectron spectroscopy further confirm differences in lattice alignment and interfacial chemistry. Ongoing cathodoluminescence experiments aim to directly correlate shell morphology with emission behavior at the level of individual quantum dots. Together, these findings establish how surface chemistry and precursor selection control atomic-scale interface structure in molten-salt-derived III–V quantum dots and provide guidance for optimizing GaAs and In1-xGaxAs-based near-infrared emitters [6]. Effect of the Zn precursor on the morphology of In1-xGaxAs/ZnSe core–shell quantum dots. (a) HAADF-STEM images of QDs synthesized with Zn(OA)2 and TOPSe show the formation of tetrapod-like structures consisting of ZnSe arms extending from the InGaAs core. (b) In contrast, HAADF-STEM images of QDs prepared using ZnCl2 and TOPSe exhibit spherical morphologies. In both cases, the ZnSe shells were grown at 320 °C. Impact of K2S surface treatment on shell uniformity in GaAs/ZnSe core–shell quantum dots. (a) In the absence of K2S treatment, Cryo-STEM-XEDS line scans reveal a distinct Ga core but an irregular Se profile, consistent with uneven shell formation. (b) After K2S passivation, Cryo-STEM-XEDS line scans show that the Se distribution becomes radially symmetric about the Ga core, confirming uniform ZnSe shell growth. (c) Spatially resolved S L2,3 EELS spectra acquired under cryogenic conditions from K2S-treated GaAs/ZnS core–shell quantum dots show a uniform sulfur distribution surrounding the core. Blue markers indicate the L2,3 maxima, and green markers denote the post-edge maxima.",
-    "tags": [
-      "Passivation"
-    ],
-    "doi": "10.1093/mam/ozag053.909",
-    "url": "https://doi.org/10.1093/mam/ozag053.909",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "表面化学调控的熔盐法 III–V 核壳量子点形貌演变",
-    "abstractZh": "III–V 半导体（如 GaAs 和 InGaAs）因其直接带隙、高吸收系数和高效辐射复合，在现代光电子学中占据核心地位，是激光器、探测器和 LED 的理想材料。当尺寸减小至量子点尺度时，其直接带隙还可实现强量子限域和可调光学性质，为覆盖可见光至近红外光谱范围的无重金属发光器提供了一条可扩展途径 [1,2]。然而，与 II–VI 体系不同，III–V 量子点由于强共价键合和高表面悬挂键密度，合成尤为困难，这可能导致宽尺寸分布和低效光致发光 [3]。近期熔盐介导的合成方法可获得高结晶性 III–V 纳米晶，并改善尺寸和组成控制，但要实现强带边光致发光，仍需精确控制核壳结构、晶格匹配，并最小化可产生非辐射陷阱态的界面缺陷 [4,5]。本文研究前驱体化学与表面钝化如何调控无机熔盐中合成的 GaAs 和富 Ga 的 In1-xGaxAs 量子点的壳层形貌与界面共格性。这些 III–V 纳米结构为无重金属光电子发射器提供了可扩展平台，但其光学性能对原子尺度界面结构高度敏感。原子分辨率成像和谱学表征使用像差校正 JEOL ARM200CF 在 200 kV、发射电流 14 μA 下进行。在 STEM 模式下，采用 22 mrad 的探针会聚半角，并使用 75 mrad 的内收集角采集 HAADF 图像，以获得核壳结构的 Z 衬度成像。该显微镜配备 Oxford XMAX100TLE XEDS 探测器和 Gatan Continuum Gatan Imaging Filter 谱仪。以 50 meV/通道至 0.75 eV/通道的能量色散采集低损失、芯损失和高损失 EEL 谱。图 2c 所示的高能量分辨率谱在 50 meV/通道下采集。使用 Gatan 636 双倾冷冻样品杆将样品冷却至液氮温度进行低温测量。对于富 Ga 的 In1-xGaxAs 量子点，Zn 前驱体的选择"
-  },
-  {
-    "id": "e028679978f5",
-    "category": "其他前沿",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Microscopy and Microanalysis",
-    "issn": "1431-9276",
-    "impactFactor": null,
-    "ifEstimated": false,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "uchicago",
-        "name": "芝加哥大学（Talapin）",
-        "region": "国际顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Revealing the Atomic Structure and Elemental Distribution of Compositionally Complex III-V Nanocrystals by Scanning Transmission Electron Microscopy",
-    "authors": "Benjamin F. Hammel, Zirui Zhou, Justin C. Ondry, Dmitri V. Talapin, Sadegh Yazdi, Gordana Duković",
-    "abstract": "Molten salt cation exchanges have enabled the synthesis of gallium-containing III-V nanocrystals (NCs), including In1-xGaxP1-yAsy NCs [1]. The overall composition of the nanocrystals can be tuned by varying the reaction time and temperature [1,2]. However, less is understood about the elemental composition within the nanocrystals (NCs) and how this varies as a function of reaction conditions. As the local elemental distribution can influence the optoelectronic properties of compositionally complex NCs [3,4], it is important to characterize the elemental distribution with high spatial resolution. In this work, scanning transmission electron microscopy (STEM) was used to reveal the atomic structure and elemental distribution within a series of In1-xGaxP1-yAsy/ZnSe NCs, formed by the cation exchange of InP1-yAsy in a gallium-containing molten salt followed by the deposition of a thin ZnSe shell. Aberration-corrected, high angle annular dark field (HAADF-STEM) images of individual NCs were collected using a ThermoFisher Titan Themis STEM. HAADF-STEM imaging was performed at an accelerating voltage of 300kV. Samples were prepared by dropcasting solutions of NCs onto carbon film TEM grids, which results in the NCs adopting many different orientations. We focused our attention on NCs oriented on the <110> zone axis, which features distinct atomic dumbbells. The atomic columns in these dumbbells either contain all cations (In/Ga) or all anions (P/As); the atomic structure is interpreted further in our recently published work on In1-xGaxP1-yAsy NCs [5]. To aid in comparison, the images shown in Fig. 9a were rotated by aligning the Fast Fourier transform (FFT) of each image so that each NC was in the same orientation. Images of individual NCs illustrated that the tetrahedral morphology (Fig. 9a) and zinc blende crystal structure (Fig. 9b) are maintained throughout the cation exchange. Analysis of the atomic columns reveals lattice contraction and a decrease in HAADF intensity of In/Ga-containing atomic columns relative to P/As-containing atomic columns (Fig. 9c), changes which are consistent with the exchange of In atoms by Ga atoms. Energy dispersive x-ray spectroscopy (STEM-EDS) was used to characterize the elemental distribution within the NCs. STEM-EDS maps were collected using a ThermoFisher Titan Themis STEM equipped with Super-X quad EDS detectors and operated at an accelerating voltage of 80kV. The small size of the NCs studied here (<10nm) reduces the EDS signal that can be generated by reducing the probability of inelastic electron scattering, which reduces the signal generated per electron dose, in addition to increasing beam sensitivity, which constrains the total electron dose. In our study of In1-xGaxP1-yAsy NCs, we determined the optimal conditions for EDS experiments (i.e., those that maximize the EDS signal for a given electron dose) by performing an extensive survey of STEM-EDS conditions, varying accelerating voltage, beam current, and other variables [5]. We found that the conditions with the greatest EDS signal per dose were at an accelerating voltage of 80kV [5]. However, even under optimal conditions, the signal generated per NC was too low for robust elemental quantification within individual particles [5]. Inspired by methods in structural biology and from the spectroscopic single particle reconstruction of metal nanoparticles [6], we implemented a signal-averaging technique to obtain EDS maps with enough signal for elemental quantification [5]; here we describe the use of this method on In1-xGaxP1-yAsy/ZnSe. Custom Python scripts utilizing the open-source libraries ParticleSpy [7] and HyperSpy [8] allowed us to segment hundreds of In1-xGaxP1-yAsy/ZnSe NCs from large field-of-view EDS maps. The size and circularity of the NCs was measured, and NCs beyond one standard deviation of the mean size and circularity were excluded from further analysis. Averaging the signal across the remaining NCs enabled us to produce representative elemental maps (Fig. 10). The signal-averaged STEM-EDS maps reveal that Ga initially exchanges with In at the surface, before diffusing into the center of the NCs, resulting in a graded In/Ga distribution. As the cation exchange progresses, the elemental composition becomes more Ga-rich and homogeneous. However, even at late times there is still a gradient in the In/Ga elemental distribution. In our prior work on In1-xGaxP1-yAsy NCs, we used finite element analysis to simulate diffusion-limited cation exchange and found that the only way to match the experimentally observed elemental distributions was for the rate of diffusion to decrease significantly as a function of composition [5]. The origins of this progressively slower diffusion are not fully understood, though we suppose that local lattice contraction, specific bonding interactions, or the suppression of vacancy formation could possibly contribute to a decrease in diffusion rate as a function of composition [5]. Signal-averaged STEM-EDS maps were also generated for P and As; these maps reveal that the edges of the NCs are consistently P-rich, while the core is As-rich. The ability for signal averaging to reveal the elemental distribution, even for light elements like P, suggests that this method may be generally useful for quantifying elemental distribution in NCs with a broad range of compositions. The signal-averaging method implemented here reveals the elemental distribution within a series of In1-xGaxP1-yAsy/ZnSe NCs, demonstrating an unchanging gradient in the anion distribution and a gradient in the cation distribution that evolves as a function of annealing time. The signal-averaging method described here may be generally applicable for studying NCs of other compositions and with other spectroscopies, such as electron energy loss spectroscopy and cathodoluminescence, which can be collected simultaneously to HAADF-STEM and are generally limited by low signal [9]. (a) HAADF-STEM images and (b) magnified regions of In1-xGaxP1-yAsy/ZnSe NCs oriented on the <110> zone axis, from each reaction time point (left to right, 0h, 0.25h, 1h, 4h, 16h of annealing in molten salt). The area of the magnified region is indicated by the white squares and a Gaussian blur has been applied to the magnified image. (c) Line profiles of HAADF intensity taken from the magnified regions as indicated by the white bars. The right end of the dumbbells contains In/Ga, which have a greater atomic number than the left P/As end. The line profiles are labelled with the distances between the cation columns, indicated by the double-sided arrows. Signal-averaged images or elemental maps and line profiles for (a) HAADF intensity, and (b) In, (c) Ga, (d) P, and (e) As from In1-xGaxP1-yAsy/ZnSe NCs at each reaction time point (left to right, 0, 0.25h, 1h, 4h, 16h of annealing in molten salt). The number of NCs used for signal-averaging (N) is displayed in the bottom-right of the HAADF images. All HAADF images and elemental maps are at the same scale (i.e., the scale bar in the top left image is representative of all images and maps). The dashed white rectangle indicates the region where line profiles were taken. Line profiles are plotted in the right-most column, with the line color getting darker for later time points (i.e., 0h the lightest, 16h the darkest).",
-    "tags": [],
-    "doi": "10.1093/mam/ozag053.750",
-    "url": "https://doi.org/10.1093/mam/ozag053.750",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "利用扫描透射电子显微镜揭示成分复杂III-V族纳米晶的原子结构与元素分布",
-    "abstractZh": "熔盐阳离子交换法已能够合成含镓的III-V族纳米晶（NCs），包括In1-xGaxP1-yAsy NCs[1]。通过改变反应时间和温度可以调控纳米晶的整体组成[1,2]。然而，对于纳米晶（NCs）内部的元素组成及其随反应条件的变化规律，目前了解仍较少。由于局部元素分布会影响成分复杂NCs的光电性能[3,4]，因此以高空间分辨率表征元素分布十分重要。本工作利用扫描透射电子显微镜（STEM）揭示了一系列In1-xGaxP1-yAsy/ZnSe NCs内部的原子结构和元素分布；这些NCs是通过在含镓熔盐中对InP1-yAsy进行阳离子交换，随后沉积薄ZnSe壳层形成的。使用ThermoFisher Titan Themis STEM采集了单个NCs的像差校正高角环形暗场（HAADF-STEM）图像。HAADF-STEM成像在300 kV加速电压下进行。样品通过将NCs溶液滴铸到碳膜TEM载网上制备，这会使NCs呈现多种不同取向。我们将注意力集中在沿<110>晶带轴取向的NCs上，该取向具有明显的原子哑铃结构。这些哑铃结构中的原子柱要么全部由阳离子（In/Ga）组成，要么全部由阴离子（P/As）组成；原子结构的进一步解释见我们近期发表的关于In1-xGaxP1-yAsy NCs的工作[5]。为便于比较，图9a所示图像通过对齐每幅图像的快速傅里叶变换（FFT）进行了旋转，使每个NC处于相同取向。单个NCs的图像表明，在整个阳离子交换过程中，四面体形貌（图9a）和闪锌矿晶体结构（图9b）得以保持。对原子柱的分析表明，相对于含P/As的原子柱，含In/Ga的原子柱发生晶格收缩且HAADF强度降低（图9c），这些变化与In原子被Ga原子交换相一致。利用能量色散X射线光谱（STEM-EDS）表征NCs内的元素分布。STEM-EDS图谱使用配备Super-X四通道EDS探测器的ThermoFisher Titan Themis STEM采集，并运行"
-  },
-  {
-    "id": "47e4437b02a1",
-    "category": "其他前沿",
-    "date": "2026-07-01",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Journal of Materials Research and Technology",
-    "issn": "2238-7854",
-    "impactFactor": null,
-    "ifEstimated": false,
-    "quartile": "",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "fzu",
-        "name": "福州大学（李福山）",
-        "region": "国内顶尖",
-        "role": "合作参与"
-      }
-    ],
-    "title": "Effects of Mg and S content on the passive film characteristics and pitting corrosion behavior of 304 stainless steel",
-    "authors": "F S Li, Chengsong Liu, Xuezhong Huang, Yong Wang, Yao‐wu Wei, Hua Zhang et al.",
-    "abstract": "This study systematically investigated the effects of Mg and S contents on inclusion evolution, passive film characteristics, and pitting corrosion behavior in 304 stainless steel. Trace Mg addition modified SiO 2 –MnO inclusions into Mg-bearing oxides and promoted inclusion refinement and dispersion, while increasing S content facilitated MnS precipitation, enlarged inclusion size, and increased the population of potential pit initiation sites. In the Mg-treated steels, an appropriate Mg level improved pitting resistance, as evidenced by a higher pitting potential, lower corrosion current density, and larger polarization resistance, which was associated with refined inclusions, reduced local electrochemical heterogeneity, and the formation of a more compact passive film enriched in Cr 2 O 3 and O 2− . By contrast, increasing S content deteriorated corrosion resistance by promoting MnS-containing inclusions, increasing grain coarsening and interfacial heterogeneity, and producing a more hydrated passive film with higher fractions of hydroxide species. Under coupled Mg–S control, low-level additions favored the formation of MnS-coated oxide inclusions and yielded the best overall corrosion performance, whereas further increases in Mg and S weakened this beneficial effect. Scanning Kelvin probe force microscopy (SKPFM) and immersion observations further showed that the pitting response depended strongly on inclusion chemistry and interfacial architecture. The results indicate that an appropriate Mg–S combination can improve the pitting resistance of 304 stainless steel through concurrent regulation of inclusion characteristics and passive film stability.",
-    "tags": [],
-    "doi": "10.1016/j.jmrt.2026.07.070",
-    "url": "https://doi.org/10.1016/j.jmrt.2026.07.070",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "Mg和S含量对304不锈钢钝化膜特性及点蚀行为的影响",
-    "abstractZh": "本研究系统研究了Mg和S含量对304不锈钢中夹杂物演变、钝化膜特性及点蚀行为的影响。微量Mg添加将SiO2–MnO夹杂物改性为含Mg氧化物，并促进夹杂物细化和弥散分布；而S含量增加促进MnS析出，增大夹杂物尺寸并增加潜在点蚀萌生位点数量。在Mg处理钢中，适宜的Mg含量提高了耐点蚀性能，表现为更高的点蚀电位、更低的腐蚀电流密度和更大的极化电阻；这与夹杂物细化、局部电化学不均匀性降低以及形成更致密且富集Cr2O3和O2−的钝化膜有关。相比之下，S含量增加会通过促进含MnS夹杂物、加剧晶粒粗化和界面不均匀性，并形成含更高比例氢氧化物物种的水化程度更高的钝化膜，从而恶化耐腐蚀性能。在Mg–S耦合控制下，低水平添加有利于形成MnS包覆的氧化物夹杂，并获得最佳综合耐腐蚀性能，而进一步增加Mg和S则削弱这一有益作用。扫描开尔文探针力显微镜（SKPFM）和浸泡观察进一步表明，点蚀响应强烈依赖于夹杂物化学组成和界面结构。结果表明，适宜的Mg–S组合可通过协同调控夹杂物特征和钝化膜稳定性来提高304不锈钢的耐点蚀性能。"
   }
 ]
