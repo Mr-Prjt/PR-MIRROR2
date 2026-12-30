@@ -1,5 +1,36 @@
 [
   {
+    "id": "065add3c5a7d",
+    "category": "其他前沿",
+    "date": "2026-07-02",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Applied Sciences",
+    "issn": "2076-3417",
+    "impactFactor": 5.0,
+    "ifEstimated": true,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "fzu",
+        "name": "福州大学（李福山）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "In Situ Trace Element Composition of Sphalerite and Its Geological Significance: A Case Study from the Huize Ge-Rich Pb-Zn Deposit, NE Yunnan",
+    "authors": "F S Li, Runsheng Han, Yan Zhang, Hongwei Liu, Hanzhang Gu, Jiuli Yu et al.",
+    "abstract": "The Huize Ge-rich Pb-Zn deposit is an important part of the Sichuan–Yunnan–Guizhou carbonate-hosted Pb-Zn metallogenic area and is one of the most representative super-large deposits in the northeastern Yunnan Pb-Zn ore concentration area. The orebodies mainly occur in NE-trending interlayer fault zones. The Pb-Zn mineralization process of this deposit can be divided into the dolomite stage (I), sphalerite-galena stage (II), galena-sphalerite stage (III), and pyrite-calcite stage (IV). Based on a study of the deposit geology, we utilized LA-ICP-MS for in situ microanalysis of trace element compositions and element mapping of sphalerite from different stages to reveal the characteristics of the sphalerite trace element composition and occurrence mechanisms, understand the mineralization process, and constrain the genetic type of the deposit. This research shows that sphalerite color variations result from the multi-factor coupling of multiple trace element contents, element associations, and isomorphic substitutions among elements. Trace elements such as Mn, Fe, Cu, Ga, Ge, Ag, Cd, In, Sn, Sb, and Hg occur in the sphalerite lattice in the form of isomorphic substitutions or nanoscale mineral inclusions, whereas Pb occurs mainly as microscopic mineral inclusions (galena) in sphalerite. From the early to late stages of mineralization (SpI → SpII → SpIII), the mineralization temperature (132–205 °C) and sulfur fugacity (log10 fS2 = −15.29 to −19.89) both show a gradual decrease. During sphalerite crystallization in different stages, multiple trace elements exhibit coupled multi-element substitutions at the microscale: SpI: Zn2+ ↔ (Fe2+, Mn2+, Cd2+), 2Zn2+ ↔ 2Ag+ + Ge2+; SpII: Zn2+ ↔ (Fe2+, Cd2+), 2Zn2+ ↔ 2Ag+ + Ge2+, 3Zn2+ ↔ 2Cu2+ + Ge2+, 3Zn2+ ↔ 2(Cu, Ag)2+ + Ge2+, 2Zn2+ ↔ Ga3+ + Cu+, 2Zn2+ ↔ Ga3+ + (Cu, Ag)+; and SpIII: Zn2+ ↔ (Fe2+, Mn2+), 3Zn2+ ↔ 2Cu2+ + Ge2+, 3Zn2+ ↔ 2(Cu, Ag)2+ + Ge2+). Mn, Fe, and Ge are mainly enriched in SpI; Ga and Ag are mainly enriched in SpII; and Cd is mainly enriched in both SpI and SpII. By comparing the sphalerite trace elements signature of the Huize Ge-rich deposit with those of global typical MVT, SEDEX, VMS, epithermal, and skarn-type Pb-Zn deposits, and considering the deposit’s geological and geochemical characteristics, we suggest that the Huize Pb-Zn deposit is best classified as a medium- to low-temperature, carbonate-hosted Pb-Zn deposit.",
+    "tags": [],
+    "doi": "10.3390/app16136627",
+    "url": "https://doi.org/10.3390/app16136627",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "闪锌矿原位微量元素组成及其地质意义：以滇东北会泽富锗铅锌矿床为例",
+    "abstractZh": "会泽富锗铅锌矿床是川滇黔碳酸盐岩容矿铅锌成矿区的重要组成部分，也是滇东北铅锌矿集区最具代表性的超大型矿床之一。矿体主要赋存于NE向层间断裂带中。该矿床铅锌成矿过程可划分为白云石阶段（I）、闪锌矿-方铅矿阶段（II）、方铅矿-闪锌矿阶段（III）和黄铁矿-方解石阶段（IV）。在矿床地质研究基础上，利用LA-ICP-MS对不同阶段闪锌矿的微量元素组成进行原位微区分析和元素面扫，以揭示闪锌矿微量元素组成特征及赋存机制，理解成矿过程，并限定矿床成因类型。研究表明，闪锌矿颜色变化是多种微量元素含量、元素组合及元素间类质同象替代等多因素耦合作用的结果。Mn、Fe、Cu、Ga、Ge、Ag、Cd、In、Sn、Sb和Hg等微量元素以类质同象替代或纳米级矿物包裹体形式赋存于闪锌矿晶格中，而Pb主要以显微矿物包裹体（方铅矿）形式赋存于闪锌矿中。从成矿早期到晚期（SpI → SpII → SpIII），成矿温度（132–205 °C）和硫逸度（log10 fS2 = −15.29 ~ −19.89）均呈逐渐降低趋势。不同阶段闪锌矿结晶过程中，多种微量元素在显微尺度上表现出耦合多元素替代（SpI：Zn2+ ↔ (Fe2+, Mn2+, Cd2+)，2Zn2+ ↔ 2Ag+ + Ge2+；SpII：Zn2+ ↔ (Fe2+, Cd2+)，2Zn2+ ↔ 2Ag+ + Ge2+，3Zn2+ ↔ 2Cu2+ + Ge2+，3Zn2+ ↔ 2(Cu, Ag)2+ + Ge2+，2Zn2+ ↔ Ga3+ + Cu+，2Zn2+ ↔ Ga3+ + (Cu, Ag)+；SpIII：Zn2+ ↔ (Fe2+, Mn2+)，3Zn2+ ↔ 2Cu2+ + Ge2+，3Zn2+ ↔ 2(Cu, Ag)2+ + Ge2+）。Mn、Fe和Ge主要富集于SpI；Ga和Ag主要富集于SpII；Cd主要富集于SpI和SpII。通过将会泽富锗矿床闪锌矿微量元素特征与全球典型MVT、SEDEX、VMS、浅成低温热液型和矽卡岩型铅锌矿床进行对比，并结合矿床地质和地球化学特征，我们认为会泽铅锌矿床最应归类为中低温、碳酸盐岩容矿型铅锌矿床。"
+  },
+  {
     "id": "4914c4f9534d",
     "category": "其他前沿",
     "date": "2026-07-01",
