@@ -1,5 +1,70 @@
 [
   {
+    "id": "4f57987ba16e",
+    "category": "OLED",
+    "date": "2026-07-03",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nature Materials",
+    "issn": "1476-1122",
+    "impactFactor": 37.2,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Publisher Correction: Ultralow-voltage electrochemical organic light-emitting transistors with pinned and wide lateral recombination",
+    "authors": "Kwan‐Nyeong Kim, Huanyu Zhou, D Kim, Min-Jun Sung, Woo Jin Jeong, Dae‐Gyo Seo et al.",
+    "abstract": "",
+    "tags": [
+      "OLED"
+    ],
+    "doi": "10.1038/s41563-026-02684-6",
+    "url": "https://doi.org/10.1038/s41563-026-02684-6",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "出版商更正：具有钉扎且宽横向复合区的超低电压电化学有机发光晶体管"
+  },
+  {
+    "id": "5a2cdb81cd58",
+    "category": "QLED",
+    "date": "2026-07-03",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Small Methods",
+    "issn": "2366-9608",
+    "impactFactor": 10.7,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "henu",
+        "name": "河南大学（杜祖亮/申怀彬）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Dual‐Sided Interface Optimization Enables High‐Brightness All‐Solution‐Processed ZnMgO‐Based Green Perovskite QLEDs",
+    "authors": "Hailong Feng, Yuanzhang Zhao, Feilong Yu, Xiangyu Liu, Chaofang Zheng, G H Liu et al.",
+    "abstract": "The degradation of the underlying perovskite quantum dot (PQD) layers by the ZnMgO ink hinders the performance of all-solution-processed perovskite quantum dot light-emitting diodes (P-QLEDs). Herein, a novel dual-sided interface optimization is proposed for the fabrication of P-QLEDs: (i) cross-locking PQD surface ions with a robust zwitterionic ligand to boost their chemical and solvent tolerance; (ii) improving ink orthogonality via optimizing the solvent of ZnMgO to acetonitrile and eliminating residual hydroxyl groups from the ZnMgO surface. As a result, the ZnMgO is deposited on the PQD films without causing serious degradation, leading to improved carrier injection and radiative recombination. The optimized P-QLEDs achieve a maximum luminance of 134 920 cd m-2 and a peak external quantum efficiency (EQE) of 8.3%, ranking among the state-of-the-art all-solution-processed green-emitting devices.",
+    "tags": [
+      "QLED"
+    ],
+    "doi": "10.1002/smtd.70815",
+    "url": "https://doi.org/10.1002/smtd.70815",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "双面界面优化实现高亮度全溶液处理 ZnMgO 基绿色钙钛矿 QLED",
+    "abstractZh": "ZnMgO 墨水对底层钙钛矿量子点（PQD）层的降解阻碍了全溶液处理钙钛矿量子点发光二极管（P-QLED）的性能。本文提出一种新颖的双面界面优化策略用于制备 P-QLED：(i) 利用稳健的两性离子配体交联锁定 PQD 表面离子，以提高其化学稳定性和耐溶剂性；(ii) 通过将 ZnMgO 的溶剂优化为乙腈并消除 ZnMgO 表面的残留羟基，提高墨水正交性。结果，ZnMgO 沉积在 PQD 薄膜上而不会造成严重降解，从而改善载流子注入和辐射复合。优化后的 P-QLED 实现了 134 920 cd m-2 的最大亮度和 8.3% 的峰值外量子效率（EQE），跻身最先进的全溶液处理绿光器件之列。"
+  },
+  {
     "id": "065add3c5a7d",
     "category": "其他前沿",
     "date": "2026-07-02",

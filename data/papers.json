@@ -1878,6 +1878,135 @@
     "abstractZh": "一个统一的扩散–解离模型揭示了畴尺寸和激子寿命如何决定高效电荷产生所需的驱动力。更小的畴和更长寿命的激子能够在降低的 LE–CT 偏移下实现高效产生。"
   },
   {
+    "id": "7b0ca1f07666",
+    "category": "太阳能电池",
+    "date": "2026-12-30",
+    "fetchedAt": "2026-12-31T10:03:45+08:00",
+    "journal": "Advanced Energy Materials",
+    "issn": "1614-6832",
+    "impactFactor": 22.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Bread‐Waste Valorization to Acetate and Hydrogen via Paired Electrolysis Over Br‐Engineered Nickel Terephthalate Metal–Organic Frameworks",
+    "authors": "Ari Adrianto, Tatchamapan Yoskamtorn, Phiralang Marbaniang, Wathanyu Kao‐ian, Joongjai Panpranot, Wanwisa Limphirat et al.",
+    "abstract": "ABSTRACT Coupling waste valorization with hydrogen production provides an attractive route toward energy‐ and resource‐efficient chemical manufacturing. Here, dilute ethanol derived from bread waste is selectively upgraded to acetate with simultaneous H 2 production through paired ethanol oxidation and hydrogen evolution (EOR||HER), replacing the energy‐intensive oxygen evolution reaction. Nickel benzenedicarboxylate metal–organic frameworks grown directly on nickel foam are functionalized with −NH 2 , −NO 2 , and −Br linkers to modify the electronic and coordination environments of Ni centers. Br functionalization delivers the highest geometric EOR activity among the linker variants. The optimized Br loading achieves an acetate Faradaic efficiency of 88.0% at 1.435 V versus the reversible hydrogen electrode and the highest geometric acetate yield within the Br series. Ex situ X‐ray absorption spectroscopy reveals Ni─O bond elongation after electrolysis, while in situ Raman spectroscopy supports NiOOH‐like phase formation and a proposed C 2 pathway involving ethoxy‐ and acetaldehyde‐related species. With 1 m purified ethanol, the paired cell operates at 1.88 V, 33% below the water‐electrolysis benchmark. Undistilled bread‐fermentation broth (∼0.7 m ethanol) affords 72.4% acetate Faradaic efficiency (80.4% for purified 0.7 m ethanol) and 92.5% ± 6.7% H 2 Faradaic efficiency. A separate experiment with 1 m model ethanol demonstrates direct photovoltaic‐driven electrolysis under one‐sun illumination.",
+    "tags": [],
+    "doi": "10.1002/aenm.72021",
+    "url": "https://doi.org/10.1002/aenm.72021",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "通过Br工程化对苯二甲酸镍金属–有机框架的配对电解将面包废弃物高值化转化为乙酸和氢气",
+    "abstractZh": "摘要：将废弃物高值化与产氢耦合，为能量与资源高效的化学制造提供了一条有吸引力的路径。在此，由面包废弃物衍生的稀乙醇通过配对乙醇氧化与析氢（EOR||HER）被选择性升级为乙酸并同时生产H2，从而替代能耗高的析氧反应。直接在泡沫镍上生长的苯二甲酸镍金属–有机框架用−NH2、−NO2和−Br连接体功能化，以调控Ni中心的电子与配位环境。在连接体变体中，Br功能化表现出最高的几何EOR活性。优化的Br负载量在相对于可逆氢电极1.435 V下实现88.0%的乙酸法拉第效率，并在Br系列中获得最高的几何乙酸产率。非原位X射线吸收谱揭示电解后Ni─O键伸长，而原位拉曼光谱支持类NiOOH相的形成以及所提出的涉及乙氧基和乙醛相关物种的C2路径。使用1 m纯化乙醇时，配对电解池在1.88 V下运行，比水电解基准低33%。未蒸馏的面包发酵液（约0.7 m乙醇）实现72.4%的乙酸法拉第效率（纯化0.7 m乙醇为80.4%）和92.5% ± 6.7%的H2法拉第效率。使用1 m模型乙醇的单独实验证明了在1 sun光照下的直接光伏驱动电解。"
+  },
+  {
+    "id": "d3fa76b7350d",
+    "category": "太阳能电池",
+    "date": "2026-12-30",
+    "fetchedAt": "2026-12-31T10:03:45+08:00",
+    "journal": "Advanced Energy Materials",
+    "issn": "1614-6832",
+    "impactFactor": 22.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Wide‐Bandgap Chalcogenide Thin‐Film Solar Cells for Tandem Applications: Progress, Challenges, and Perspectives",
+    "authors": "Chenghan Zhao, Ao Wang, Chen Qian, Xiaojing Hao, Kaiwen Sun",
+    "abstract": "ABSTRACT Wide‐bandgap chalcogenide thin‐film solar cells have attracted increasing attention due to their potential applications as top cells in tandem solar cells. Among the most widely studied materials, pure sulfide kesterite Cu 2 ZnSnS 4 (CZTS), pure sulfide chalcopyrite Cu(In,Ga)S 2 (CIGS), and antimony sulfide Sb 2 S 3 represent three promising sulfide absorber materials for tandem top‐cell applications. Despite significant progress, developing tandem‐compatible top cells based on these sulfide absorbers remains challenging. Although Sb 2 S 3 is commonly developed in superstrate configurations on transparent conductive substrates, high‐efficiency CZTS and CIGS devices are typically fabricated on opaque Mo‐coated glass substrates. Therefore, realizing chalcogenide top cells requires not only high‐quality wide‐bandgap absorbers but also transparent back contacts that preserve efficient carrier collection and optical transmission. Despite growing research efforts devoted to this topic, device efficiencies remain limited, and the underlying causes of efficiency loss as well as potential strategies to overcome these challenges have not yet been systematically summarized. This review discusses the current progress, key challenges, and future opportunities in fabricating wide‐bandgap chalcogenide solar cells as high‐efficiency top‐cell candidates for silicon‐based tandem applications.",
+    "tags": [
+      "Tandem"
+    ],
+    "doi": "10.1002/aenm.72011",
+    "url": "https://doi.org/10.1002/aenm.72011",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "面向叠层应用的宽禁带硫属化物薄膜太阳能电池：进展、挑战与展望",
+    "abstractZh": "摘要：宽禁带硫属化物薄膜太阳能电池因其作为叠层太阳能电池顶电池的潜在应用而受到日益广泛的关注。在最为广泛研究的材料中，纯硫化物锌黄锡矿 Cu2ZnSnS4（CZTS）、纯硫化物黄铜矿 Cu(In,Ga)S2（CIGS）以及硫化锑 Sb2S3 是三种有望用于叠层顶电池的硫化物吸收层材料。尽管已取得显著进展，但基于这些硫化物吸收层开发与叠层兼容的顶电池仍面临挑战。虽然 Sb2S3 通常以超衬底构型制备在透明导电衬底上，但高效率 CZTS 和 CIGS 器件通常制备在镀 Mo 的不透明玻璃衬底上。因此，实现硫属化物顶电池不仅需要高质量宽禁带吸收层，还需要能够保持高效载流子收集和光学透射的透明背接触。尽管针对该主题的研究投入不断增加，器件效率仍然有限，而效率损失的深层原因以及克服这些挑战的潜在策略尚未得到系统总结。本综述讨论了制备宽禁带硫属化物太阳能电池作为硅基叠层应用高效顶电池候选材料的研究现状、关键挑战与未来机遇。"
+  },
+  {
+    "id": "af0bbd68ab34",
+    "category": "太阳能电池",
+    "date": "2026-12-30",
+    "fetchedAt": "2026-12-31T10:03:45+08:00",
+    "journal": "ACS Energy Letters",
+    "issn": "2380-8195",
+    "impactFactor": 19.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Rapid Self-Assembly of Hole-Selective Molecules for Perovskite Solar Cells and Modules",
+    "authors": "Chuan Peng, Yinghao Xu, Wenjiang Ye, Yingjie Hu, Yansong Ge, Yifan Liao et al.",
+    "abstract": "Abstract Self-assembled monolayers (SAMs) have enabled substantial gains in the power conversion efficiency (PCE) of perovskite photovoltaics, yet their rapid and uniform deposition over large areas remains challenging. Here, we report a rapid self-assembly (RSA) strategy that forms uniform SAMs within 5 s. A dilute precursor solution of 0.05 mM suppresses molecular aggregation and excess accumulation, while elevated-temperature processing accelerates interfacial assembly. The resulting SAM contacts provide uniform molecular coverage, strong substrate anchoring, and homogeneous surface potentials, which accelerate hole extraction and suppress trap-assisted interfacial recombination. Consequently, solar cells incorporating these contacts achieve a champion PCE of 27.03% (certified 26.38%), while modules with active areas of 14.40 and 700.00 cm2 deliver PCEs of 23.75 and 18.83%, respectively. Encapsulated modules retain over 93% of their initial PCE after 1000 h of operation. This strategy enables rapid, scalable fabrication of SAM contacts for efficient and stable perovskite photovoltaics.",
+    "tags": [
+      "Perovskite Solar",
+      "SAM"
+    ],
+    "doi": "10.1021/acsenergylett.6c03458",
+    "url": "https://doi.org/10.1021/acsenergylett.6c03458",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "用于钙钛矿太阳能电池及组件的空穴选择性分子快速自组装",
+    "abstractZh": "摘要：自组装单分子层（SAMs）已使钙钛矿光伏的功率转换效率（PCE）取得显著提升，但其在大面积上的快速、均匀沉积仍具挑战性。本文报道了一种快速自组装（RSA）策略，可在 5 s 内形成均匀的 SAMs。0.05 mM 的稀前驱体溶液抑制了分子聚集与过量堆积，而高温处理则加速了界面组装。所得 SAM 接触层具有均匀的分子覆盖、牢固的基底锚定和均匀的表面电势，从而加速空穴提取并抑制陷阱辅助的界面复合。因此，采用此类接触层的太阳能电池实现了 27.03% 的最高 PCE（认证效率 26.38%），而有效面积分别为 14.40 和 700.00 cm2 的组件则分别实现了 23.75% 和 18.83% 的 PCE。封装组件在运行 1000 h 后仍保持其初始 PCE 的 93% 以上。该策略能够快速、可规模化地制备 SAM 接触层，从而获得高效、稳定的钙钛矿光伏器件。"
+  },
+  {
+    "id": "ca3b600b6f27",
+    "category": "LED",
+    "date": "2026-12-30",
+    "fetchedAt": "2026-12-31T10:03:45+08:00",
+    "journal": "ACS Energy Letters",
+    "issn": "2380-8195",
+    "impactFactor": 19.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Charge-Carrier Dynamics of Metal-Halide Perovskites across the Time Scales",
+    "authors": "Arghya Sen, Sushant Ghimire, Eugen Klein, Mrinal Kanti Sikdar, Pannan I. Kyesmen, Riya Dutta et al.",
+    "abstract": "Abstract Metal-halide perovskites have become a multifunctional semiconductor platform for photovoltaics, light-emitting diodes, photodetectors, lasers, and optoelectronic quantum devices owing to their exceptional properties. Central to their performance is the evolution of photogenerated charge carriers, which spans an extraordinary temporal window from femtoseconds to milliseconds. This review provides a comprehensive overview of charge-carrier dynamics across all relevant timescales, beginning with hot-carrier thermalization and cooling, followed by exciton formation, carrier transport, trapping, and radiative/non-radiative recombination processes. We critically correlate these dynamics with dimensionality, composition, electronic structure, spin-orbit coupling, shape engineering, morphology, and defect physics across 3D, 2D, 1D, and 0D metal-halide perovskites. Particular emphasis is placed on understanding the origin of the reported variations in carrier lifetimes for similar systems, highlighting the roles of synthesis protocols, experimental conditions, and data-analysis methodologies. Finally, current challenges, emerging opportunities, and future directions for controlling charge-carrier dynamics and advancing next-generation perovskite optoelectronic technologies are discussed.",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1021/acsenergylett.6c03036",
+    "url": "https://doi.org/10.1021/acsenergylett.6c03036",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "金属卤化物钙钛矿跨时间尺度的电荷载流子动力学",
+    "abstractZh": "金属卤化物钙钛矿因其优异性质，已成为用于光伏、发光二极管、光电探测器、激光器及光电子量子器件的多功能半导体平台。其性能的核心在于光生电荷载流子的演化，该演化跨越从飞秒到毫秒的非凡时间窗口。本文全面综述所有相关时间尺度上的电荷载流子动力学，首先从热载流子热化与冷却开始，随后涵盖激子形成、载流子输运、俘获以及辐射/非辐射复合过程。我们批判性地将这些动力学与3D、2D、1D和0D金属卤化物钙钛矿的维度、组分、电子结构、自旋-轨道耦合、形状工程、形貌及缺陷物理相关联。特别强调理解相似体系中所报道载流子寿命差异的起源，突出合成方案、实验条件和数据分析方法的作用。最后，讨论控制电荷载流子动力学及推进下一代钙钛矿光电子技术所面临的当前挑战、新兴机遇和未来方向。"
+  },
+  {
+    "id": "b1e862886143",
+    "category": "LED",
+    "date": "2026-12-30",
+    "fetchedAt": "2026-12-31T10:03:45+08:00",
+    "journal": "Nano Letters",
+    "issn": "1530-6984",
+    "impactFactor": 9.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Microcavity-Engineered\nFull-Color Top-Emitting Quantum\nDot Light-Emitting Diodes via Electrophoretic Deposition",
+    "authors": "Hansol Seo, Soojeong Yim, Hee Won Son, Ganghyun Park, Byong Jae Kim, Yisu Kim et al.",
+    "abstract": "Abstract Color-specific microcavity design in full-color top-emitting quantum dot light-emitting diodes (QLEDs) benefits from subpixel-level thickness control in addition to lateral patterning. Here, we extend electrically addressed electrophoretic deposition (EPD) of ZnO electron transport layers (ETLs) from lateral patterning to local thickness tuning. Electrical addressing defines deposition sites, whereas deposition duration controls local ZnO thickness. Surface modification and aqueous process optimization enable uniform film formation. Simulation-guided ZnO thicknesses of approximately 65, 33, and 18 nm for red, green, and blue (RGB) devices, respectively, produce spectral narrowing relative to common-thickness controls and angle-dependent emission consistent with cavity simulations. Spatially confined ZnO ETLs suppress lateral conduction by approximately 5 orders of magnitude at 0.4 V μm–1 relative to a continuous ZnO layer. Sequential EPD of RGB quantum dot emissive layers enables multilayer full-color integration and selective electrical operation. This expanded processing functionality provides a solution-processable route to subpixel-specific microcavity engineering.",
+    "tags": [
+      "QLED"
+    ],
+    "doi": "10.1021/acs.nanolett.6c05296",
+    "url": "https://doi.org/10.1021/acs.nanolett.6c05296",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "电泳沉积构筑微腔工程化全彩顶发射量子点发光二极管",
+    "abstractZh": "摘要：在全彩顶发射量子点发光二极管（QLED）中，针对不同颜色的微腔设计除了横向图案化外，还受益于亚像素级厚度控制。本文中，我们将电寻址电泳沉积（EPD）制备ZnO电子传输层（ETL）从横向图案化拓展至局部厚度调控。电寻址限定沉积位点，而沉积时间控制局部ZnO厚度。表面改性和水相工艺优化实现了均匀成膜。经仿真指导，红、绿、蓝（RGB）器件的ZnO厚度分别约为65、33和18 nm，与等厚度对照相比可产生光谱窄化，并且角度依赖发光与腔模拟一致。相对于连续ZnO层，空间限域的ZnO ETL在0.4 V μm–1下将横向电导抑制约5个数量级。依次EPD沉积RGB量子点发光层可实现多层全彩集成和选择性电学驱动。这种扩展的加工功能为亚像素特异性微腔工程提供了一条可溶液加工的路径。"
+  },
+  {
     "id": "5f24b79dffd3",
     "category": "太阳能电池",
     "date": "2026-12-30",
@@ -2088,6 +2217,39 @@
     "abstractZh": "摘要：空穴传输层分布不均匀阻碍了电荷提取，并损害了倒置钙钛矿太阳能电池的效率与稳定性。在此，我们提出了一种基于阿仑膦酸（ALN）的埋底界面重构策略。清洗后，ALN 分子可渗入分子间隙，并填充由自组装分子（SAM）脱附所产生的缺陷位点。协同作用的双膦酸基团与 α-羟基部分与暴露的 Ni-OH 基团或配位不足的 Ni 位点形成稳固的多齿 P-O-M 锚定，从而重构出连续且致密的 NiOx/SAM/ALN 杂化界面，抑制界面缺陷并促进空穴提取。同时，锚定在界面缺陷位点上的 ALN 分子暴露出末端氨基，可与 Pb2+ 配位，从而作为界面结晶调控位点来提升薄膜结晶性。因此，经 ALN 修饰的倒置钙钛矿太阳能电池实现了 26.71% 的功率转换性能（认证效率为 26.39%），并在连续最大功率点跟踪 1400 h 后仍保持其初始效率的 93.3%。本工作为高效、稳定的倒置钙钛矿太阳能电池提供了一种新的界面设计理念。"
   },
   {
+    "id": "1d7e46a32da6",
+    "category": "OLED",
+    "date": "2026-12-29",
+    "fetchedAt": "2026-12-31T10:03:45+08:00",
+    "journal": "Advanced Optical Materials",
+    "issn": "2195-1071",
+    "impactFactor": 8.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "gxu",
+        "name": "广西大学（张恒）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Efficient and Stable Dual‐Sided Quantum‐Dot LEDs via Thermally Assembled Electrodes",
+    "authors": "Lirong Peng, Yuanjie Xia, Heng Zhang, Qiang Su",
+    "abstract": "The fabrication of dual‐sided quantum dot light‐emitting diodes (QLEDs) relies on vacuum deposition of interconnection electrodes, limiting manufacturing scalability and increasing production cost. Here, we report a low‐melting‐point alloy (LMPA)‐based thermal assembly strategy that enables the fabrication of dual‐sided QLEDs without deposited interconnection electrodes. Patterned LMPA electrodes are prepared through a mask‐assisted transfer process and thermally assembled with solution‐processed device stacks to form efficient electrical contacts. Compared with conventional evaporated Al electrodes, the LMPA‐based red‐emitting QLEDs exhibit a higher external quantum efficiency (EQE) of 25.51%, significantly reduced leakage current, and prolonged operational lifetime. Mechanistic studies reveal that the naturally formed surface oxide layer suppresses leakage current, while the reduced electron injection barrier indirectly facilitates hole injection, resulting in improved charge balance within the devices. Furthermore, the shared LMPA electrode enables vacuum‐free fabrication of dual‐sided QLEDs with independent dual‐color emission from opposite sides without optical crosstalk. Overall, this work develops a vacuum‐free fabrication strategy for dual‐sided QLEDs, which may also be feasible for other solution‐processed optoelectronic devices.",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1002/adom.72255",
+    "url": "https://doi.org/10.1002/adom.72255",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "基于热组装电极的高效稳定双面量子点发光二极管",
+    "abstractZh": "双面量子点发光二极管（QLED）的制备依赖于互连电极的真空沉积，这限制了制造可扩展性并增加了生产成本。本文报道了一种基于低熔点合金（LMPA）的热组装策略，可在无需沉积互连电极的情况下制备双面 QLED。图案化 LMPA 电极通过掩膜辅助转移工艺制备，并与溶液加工器件堆叠热组装形成高效电接触。与传统蒸镀 Al 电极相比，基于 LMPA 的红光 QLED 表现出更高的外量子效率（EQE）25.51%、显著降低的漏电流以及延长的工作寿命。机理研究表明，自然形成的表面氧化层可抑制漏电流，而降低的电子注入势垒间接促进空穴注入，从而改善器件内的电荷平衡。此外，共享的 LMPA 电极实现了双面 QLED 的无真空制备，两侧可独立发射双色光且无光学串扰。总体而言，本工作开发了一种双面 QLED 的无真空制备策略，该策略也可能适用于其他溶液加工光电器件。"
+  },
+  {
     "id": "a552e9b69624",
     "category": "太阳能电池",
     "date": "2026-12-28",
@@ -2221,6 +2383,39 @@
     ],
     "titleZh": "M系列受体中的N-芳基取代实现高产率吡咯稠合核心合成与高效有机太阳能电池",
     "abstractZh": "在保持高光伏性能的同时高效合成吡咯稠合核心，仍是稠环电子受体面临的一项挑战。本文在M系列受体中引入结构可调的N-芳基取代基，将高产率核心合成与对分子堆积和发光的调控相结合。烷氧基取代的苯胺可实现四重串联Buchwald-Hartwig胺化/环化，分离产率为80%–92%，而脂肪族伯胺2-辛基十二胺的产率为34%。这些受体保持溶液加工性，而烷氧基链的位置、密度和末端氟化的变化可调控构象运动、分子堆积和共混形貌，并伴随电荷转移和传输的相应变化。末端氟烷基化促进紧凑的face-on堆积和平衡传输，使M-dmPF在无添加剂二元太阳能电池中实现17.29%的功率转换效率，而N-烷基参比M-OD为16.29%。邻位取代的M-oP表现出受限的构象运动，纯膜光致发光量子产率为14.33%，相应二元器件中的非辐射能量损失为0.185 eV。作为低损失客体，M-oP使三元太阳能电池的效率达到20.18%。本工作确立了N-芳基取代基工程作为一种将高效核心合成与可调光物理性质和光伏性能相结合的策略。"
+  },
+  {
+    "id": "ea704db17d0e",
+    "category": "其他前沿",
+    "date": "2026-12-28",
+    "fetchedAt": "2026-12-31T10:03:45+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "sustech",
+        "name": "南方科技大学（孙小卫/陈树明）",
+        "region": "国内顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Ultra‐High‐Brightness Quantum Dot LEDs for AR/VR Displays",
+    "authors": "Jiahui Wei, Shuming Chen",
+    "abstract": "Ultra‐high‐brightness quantum dot light‐emitting diodes (QLEDs) are essential for augmented and virtual reality (AR/VR) displays, yet their luminance is fundamentally limited by current injection, quantum efficiency, light outcoupling, and emission directionality under high‐current operation. Here, we establish a multidimensional co‐optimization strategy to simultaneously optimize these four governing parameters. An asymmetric top‐emitting microcavity simultaneously compresses the emission solid angle and enhances light outcoupling, reducing the Lambertian factor to 0.2 and increasing the peak current efficiency to 133.1 cd A − 1. An aqueous treatment of the ZnMgO electron transport layer promotes charge injection, while a high‐thermal‐conductivity Si substrate suppresses heat accumulation during high‐current operation. Together, these synergistic optimizations deliver a record brightness of 1.23 × 10 7 cd m − 2, a 29‐fold improvement over the baseline device, together with a 23‐fold enhancement in operational lifetime at an initial brightness of 2 × 10 5 cd m − 2. The devices also maintain excellent visibility under 100,000 lux ambient illumination and can be patterned to 3 µm pixels (≈4000 pixels per inch), satisfying the stringent requirements of AR/VR displays. This work establishes a general strategy for realizing ultra‐high‐brightness QLEDs for next‐generation AR/VR displays.",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1002/adfm.80374",
+    "url": "https://doi.org/10.1002/adfm.80374",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "用于 AR/VR 显示的超高亮度量子点 LED",
+    "abstractZh": "超高亮度量子点发光二极管（QLED）是增强现实与虚拟现实（AR/VR）显示的核心器件，但在大电流工作下，其亮度从根本上受限于电流注入、量子效率、光耦合输出和发光方向性。本文提出一种多维协同优化策略，以同时优化上述四个主导参数。非对称顶发射微腔同时压缩发光立体角并增强光耦合输出，使朗伯因子降低至 0.2，峰值电流效率提升至 133.1 cd A⁻¹。对 ZnMgO 电子传输层进行水处理可促进电荷注入，而高导热 Si 衬底则抑制大电流工作过程中的热量积累。通过上述协同优化，器件实现了 1.23 × 10⁷ cd m⁻² 的创纪录亮度，较基准器件提升 29 倍；在 2 × 10⁵ cd m⁻² 的初始亮度下，工作寿命提升 23 倍。该器件在 100,000 lux 环境光照下仍保持优异可见性，并可图案化为 3 µm 像素（约 4000 像素每英寸），满足 AR/VR 显示的严苛要求。本工作为实现面向下一代 AR/VR 显示的超高亮度 QLED 建立了一种通用策略。"
   },
   {
     "id": "5bcb5e36d54d",
@@ -13295,70 +13490,5 @@
     ],
     "titleZh": "用于全方位压力传感与人机交互的多尺度人工蜘蛛网",
     "abstractZh": "柔性压力传感器是物联网系统中用于监测环境和生理信号的关键组件，然而，由于缺乏能够兼顾传感性能与鲁棒性的精细结构设计，同时实现高灵敏度、快速响应时间和高机械耐久性仍具挑战性。在此，我们展示了一种多尺度人工蜘蛛网（MASW），其通过铜网辅助静电纺丝可生物降解聚乳酸制备而成，形成能够高效传递应力并增强机械稳定性的纳米纤维网络。所得压力传感器同时表现出39.85 kPa⁻¹的高灵敏度、42 ms的快速响应以及在超过6000次加载循环中的高耐久性，从而能够可靠且多用途地实现神经网络辅助的多种生理信号实时监测，包括脉搏、呼吸和发声。此外，借助精确的关节运动信号采集，我们开发了一种人机交互系统，其在帕金森病精细运动康复方面具有潜在应用，显示出在可持续医疗保健和物联网系统中的广阔前景。"
-  },
-  {
-    "id": "4f57987ba16e",
-    "category": "OLED",
-    "date": "2026-07-03",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Nature Materials",
-    "issn": "1476-1122",
-    "impactFactor": 37.2,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "snu",
-        "name": "首尔大学（李泰宇/Kwak）",
-        "region": "国际顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Publisher Correction: Ultralow-voltage electrochemical organic light-emitting transistors with pinned and wide lateral recombination",
-    "authors": "Kwan‐Nyeong Kim, Huanyu Zhou, D Kim, Min-Jun Sung, Woo Jin Jeong, Dae‐Gyo Seo et al.",
-    "abstract": "",
-    "tags": [
-      "OLED"
-    ],
-    "doi": "10.1038/s41563-026-02684-6",
-    "url": "https://doi.org/10.1038/s41563-026-02684-6",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "出版商更正：具有钉扎且宽横向复合区的超低电压电化学有机发光晶体管"
-  },
-  {
-    "id": "5a2cdb81cd58",
-    "category": "QLED",
-    "date": "2026-07-03",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Small Methods",
-    "issn": "2366-9608",
-    "impactFactor": 10.7,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "henu",
-        "name": "河南大学（杜祖亮/申怀彬）",
-        "region": "国内顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Dual‐Sided Interface Optimization Enables High‐Brightness All‐Solution‐Processed ZnMgO‐Based Green Perovskite QLEDs",
-    "authors": "Hailong Feng, Yuanzhang Zhao, Feilong Yu, Xiangyu Liu, Chaofang Zheng, G H Liu et al.",
-    "abstract": "The degradation of the underlying perovskite quantum dot (PQD) layers by the ZnMgO ink hinders the performance of all-solution-processed perovskite quantum dot light-emitting diodes (P-QLEDs). Herein, a novel dual-sided interface optimization is proposed for the fabrication of P-QLEDs: (i) cross-locking PQD surface ions with a robust zwitterionic ligand to boost their chemical and solvent tolerance; (ii) improving ink orthogonality via optimizing the solvent of ZnMgO to acetonitrile and eliminating residual hydroxyl groups from the ZnMgO surface. As a result, the ZnMgO is deposited on the PQD films without causing serious degradation, leading to improved carrier injection and radiative recombination. The optimized P-QLEDs achieve a maximum luminance of 134 920 cd m-2 and a peak external quantum efficiency (EQE) of 8.3%, ranking among the state-of-the-art all-solution-processed green-emitting devices.",
-    "tags": [
-      "QLED"
-    ],
-    "doi": "10.1002/smtd.70815",
-    "url": "https://doi.org/10.1002/smtd.70815",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "双面界面优化实现高亮度全溶液处理 ZnMgO 基绿色钙钛矿 QLED",
-    "abstractZh": "ZnMgO 墨水对底层钙钛矿量子点（PQD）层的降解阻碍了全溶液处理钙钛矿量子点发光二极管（P-QLED）的性能。本文提出一种新颖的双面界面优化策略用于制备 P-QLED：(i) 利用稳健的两性离子配体交联锁定 PQD 表面离子，以提高其化学稳定性和耐溶剂性；(ii) 通过将 ZnMgO 的溶剂优化为乙腈并消除 ZnMgO 表面的残留羟基，提高墨水正交性。结果，ZnMgO 沉积在 PQD 薄膜上而不会造成严重降解，从而改善载流子注入和辐射复合。优化后的 P-QLED 实现了 134 920 cd m-2 的最大亮度和 8.3% 的峰值外量子效率（EQE），跻身最先进的全溶液处理绿光器件之列。"
   }
 ]
