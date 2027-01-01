@@ -1,5 +1,38 @@
 [
   {
+    "id": "b1a6ee80733c",
+    "category": "其他前沿",
+    "date": "2026-07-04",
+    "fetchedAt": "2026-12-11T11:46:09+08:00",
+    "journal": "Nature Communications",
+    "issn": "2041-1723",
+    "impactFactor": 14.7,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Multiscale artificial spider web for comprehensive pressure sensing and human-machine interaction",
+    "authors": "Jing Jie Dai, Kwan‐Nyeong Kim, Guangzhong Xie, Dong-Su Choi, Shee Chia Lee, Eojin Yoon et al.",
+    "abstract": "Flexible pressure sensors are key components of Internet of Things systems for monitoring environmental and physiological signals, yet simultaneously achieving a high sensitivity, a fast response time, and a high mechanical durability remains challenging owing to the lack of sophisticated structural designs that balance sensing performance and robustness. Here, we demonstrate a multiscale artificial spider web (MASW) fabricated via copper-mesh-assisted electrospinning of biodegradable polylactic acid, forming a nanofiber network that efficiently transmits stress while enhancing mechanical stability. The resulting pressure sensor simultaneously shows a high sensitivity of 39.85 [kPa]-1, a fast response of 42 ms and high durability over 6000 loading cycles, enabling reliable and versatile neural-network-assisted real-time monitoring of multiple physiological signals, including pulse, breathing, and vocalization. Furthermore, leveraging precise joint movement signal acquisition, a human-machine interaction system was developed with potential applications in fine motor rehabilitation for Parkinson's disease, suggesting strong promise for sustainable healthcare and IoT systems.",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "10.1038/s41467-026-74200-y",
+    "url": "https://doi.org/10.1038/s41467-026-74200-y",
+    "sources": [
+      "openalex_backfill"
+    ],
+    "titleZh": "用于全方位压力传感与人机交互的多尺度人工蜘蛛网",
+    "abstractZh": "柔性压力传感器是物联网系统中用于监测环境和生理信号的关键组件，然而，由于缺乏能够兼顾传感性能与鲁棒性的精细结构设计，同时实现高灵敏度、快速响应时间和高机械耐久性仍具挑战性。在此，我们展示了一种多尺度人工蜘蛛网（MASW），其通过铜网辅助静电纺丝可生物降解聚乳酸制备而成，形成能够高效传递应力并增强机械稳定性的纳米纤维网络。所得压力传感器同时表现出39.85 kPa⁻¹的高灵敏度、42 ms的快速响应以及在超过6000次加载循环中的高耐久性，从而能够可靠且多用途地实现神经网络辅助的多种生理信号实时监测，包括脉搏、呼吸和发声。此外，借助精确的关节运动信号采集，我们开发了一种人机交互系统，其在帕金森病精细运动康复方面具有潜在应用，显示出在可持续医疗保健和物联网系统中的广阔前景。"
+  },
+  {
     "id": "4f57987ba16e",
     "category": "OLED",
     "date": "2026-07-03",

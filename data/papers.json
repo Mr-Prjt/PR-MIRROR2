@@ -1878,6 +1878,40 @@
     "abstractZh": "一个统一的扩散–解离模型揭示了畴尺寸和激子寿命如何决定高效电荷产生所需的驱动力。更小的畴和更长寿命的激子能够在降低的 LE–CT 偏移下实现高效产生。"
   },
   {
+    "id": "728e1bb4c3ec",
+    "category": "LED",
+    "date": "2026-12-31",
+    "fetchedAt": "2027-01-01T10:19:33+08:00",
+    "journal": "ACS Applied Materials & Interfaces",
+    "issn": "1944-8244",
+    "impactFactor": 8.3,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "skku",
+        "name": "成均馆大学（Bae）",
+        "region": "国际顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "Improved Efficiency and Operational Stability of Inverted Top-Emitting Quantum Dot Light-Emitting Diodes Using a p -Doped Hole Injection Layer",
+    "authors": "Soobin Sim, Hyeonjun Lee, Jinsu Park, Wan Ki Bae, Hyunkoo Lee",
+    "abstract": "Insufficient hole injection remains a key challenge in inverted top-emitting quantum dot light-emitting diodes (QLEDs), leading to severe charge imbalance in the emitting layer. Although the introduction of a conventional hole injection layer (HIL) underneath the transparent top electrode has been widely investigated, efficient and balanced hole supply has not yet been fully achieved. Here, we investigate a CdSe/Cd1−xZnxSe/ZnSe1−ySy quantum dot based inverted top-emitting QLED employing a p-doped hole injection layer (HIL) based on 4,4′,4″-tri(N-carbazolyl)triphenylamine (TcTa) doped with 2-(7-dicyanomethylene-1,3,4,5,6,8,9,10-octafluoro-7H-pyrene-2-ylidene)-malononitrile (NDP-9), replacing a conventional molybdenum trioxide (MoO3) HIL. By optimizing the NDP-9 doping concentration, the QLED exhibits a reduced driving voltage and enhanced efficiency. The increased work function and hole conductivity of the NDP-9-doped TcTa HIL resulted in improved hole injection and charge balance. Notably, a device with a 50% NDP-9-doped TcTa HIL achieves a driving voltage of 3.0 V at 1,000 cd/m2 and a maximum external quantum efficiency of 24.51 ± 0.06%, compared to 5.0 V and 10.50 ± 1.54% for a MoO3-based device, along with an approximately 195-fold improvement in operational lifetime. These results demonstrate that p-doped organic HILs effectively mitigate charge imbalance, paving the way toward high-efficiency and stable inverted top-emitting QLEDs.",
+    "tags": [
+      "QLED",
+      "Stability"
+    ],
+    "doi": "10.1021/acsami.6c22890",
+    "url": "https://doi.org/10.1021/acsami.6c22890",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "采用p型掺杂空穴注入层提高倒置顶发射量子点发光二极管的效率与工作稳定性",
+    "abstractZh": "空穴注入不足仍是倒置顶发射量子点发光二极管（QLED）面临的关键挑战，会导致发光层中严重的电荷失衡。尽管在透明顶电极下方引入传统空穴注入层（HIL）已被广泛研究，但高效且平衡的空穴供给尚未完全实现。本文研究了一种基于CdSe/Cd1−xZnxSe/ZnSe1−ySy量子点的倒置顶发射QLED，其采用基于4,4′,4″-三(N-咔唑基)三苯胺（TcTa）并掺杂2-(7-二氰基亚甲基-1,3,4,5,6,8,9,10-八氟-7H-芘-2-亚基)-丙二腈（NDP-9）的p型掺杂空穴注入层（HIL），以替代传统的三氧化钼（MoO3）HIL。通过优化NDP-9掺杂浓度，该QLED表现出降低的驱动电压和提升的效率。NDP-9掺杂TcTa HIL的功函数和空穴电导率提高，从而改善了空穴注入和电荷平衡。值得注意的是，采用50% NDP-9掺杂TcTa HIL的器件在1,000 cd/m2下实现了3.0 V的驱动电压和24.51 ± 0.06%的最大外量子效率，而基于MoO3的器件分别为5.0 V和10.50 ± 1.54%，同时工作寿命提高了约195倍。这些结果表明，p型掺杂有机HIL能够有效缓解电荷失衡，为高效、稳定的倒置顶发射QLED铺平了道路。"
+  },
+  {
     "id": "7b0ca1f07666",
     "category": "太阳能电池",
     "date": "2026-12-30",
@@ -1926,6 +1960,32 @@
     ],
     "titleZh": "面向叠层应用的宽禁带硫属化物薄膜太阳能电池：进展、挑战与展望",
     "abstractZh": "摘要：宽禁带硫属化物薄膜太阳能电池因其作为叠层太阳能电池顶电池的潜在应用而受到日益广泛的关注。在最为广泛研究的材料中，纯硫化物锌黄锡矿 Cu2ZnSnS4（CZTS）、纯硫化物黄铜矿 Cu(In,Ga)S2（CIGS）以及硫化锑 Sb2S3 是三种有望用于叠层顶电池的硫化物吸收层材料。尽管已取得显著进展，但基于这些硫化物吸收层开发与叠层兼容的顶电池仍面临挑战。虽然 Sb2S3 通常以超衬底构型制备在透明导电衬底上，但高效率 CZTS 和 CIGS 器件通常制备在镀 Mo 的不透明玻璃衬底上。因此，实现硫属化物顶电池不仅需要高质量宽禁带吸收层，还需要能够保持高效载流子收集和光学透射的透明背接触。尽管针对该主题的研究投入不断增加，器件效率仍然有限，而效率损失的深层原因以及克服这些挑战的潜在策略尚未得到系统总结。本综述讨论了制备宽禁带硫属化物太阳能电池作为硅基叠层应用高效顶电池候选材料的研究现状、关键挑战与未来机遇。"
+  },
+  {
+    "id": "f225f51d16c9",
+    "category": "太阳能电池",
+    "date": "2026-12-30",
+    "fetchedAt": "2027-01-01T10:19:33+08:00",
+    "journal": "Advanced Energy Materials",
+    "issn": "1614-6832",
+    "impactFactor": 22.0,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Solvent‐Engineered Modular Down‐Conversion Strategy for 2D Perovskite Solar Cells With Over 20% Efficiency and Robust Stability",
+    "authors": "Jieyi Chen, Bowen Ruan, Zihao Zhai, Xiang Li, Shengkang Liu, Kai Ye et al.",
+    "abstract": "ABSTRACT 2D perovskite solar cells (PSCs) offer enhanced stability over three‐dimensional counterparts but suffer from limited efficiency and critical UV‐induced degradation. Here, we develop a solvent‐engineered strategy to construct MAPbBr 3 ‐embedded PVC composite films as modular down‐conversion coatings for 2D Dion–Jacobson (DJ) PSCs. By tuning the DMF:IPA ratio, hydrogen bonds between IPA and DMF weaken Pb 2+ ‐DMF coordination, establishing an ordered solvation environment that promotes synchronized nucleation, uniform spatial distribution, and defect suppression during crystallization, thereby enabling uniform embedding of MAPbBr 3 nanocrystals within the PVC matrix. The film delivers a photoluminescence quantum yield of 58.77% and a transmittance of 97.21%, together with excellent resistance to UV and moisture degradation. When simply mounted onto the illuminated side of (BDA)MA 4 Pb 5 I 16 ‐based ( n = 5) devices, the coating boosts the efficiency from 19.17% to 20.04%, ranking among the highest for DJ PSCs, while retaining 90.2% after 2500 h under one‐sun illumination and 90.5% after 1200 h under UV aging. Outdoor testing on large‐area perovskite modules confirms a consistent current enhancement under varying irradiance without compromising voltage, translating into a sustained ∼6% energy yield gain over 30 days. This work establishes a promising and non‐invasive platform for enhancing the efficiency and stability of 2D perovskite photovoltaics under real‐world conditions.",
+    "tags": [
+      "Perovskite Solar"
+    ],
+    "doi": "10.1002/aenm.71999",
+    "url": "https://doi.org/10.1002/aenm.71999",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "面向效率超过20%且稳定性优异的二维钙钛矿太阳能电池的溶剂工程化模块化下转换策略",
+    "abstractZh": "二维钙钛矿太阳能电池（PSCs）相比三维同类器件具有更高的稳定性，但存在效率有限以及紫外诱导降解严重的问题。本文开发了一种溶剂工程策略，构建MAPbBr3嵌入PVC的复合薄膜，作为二维Dion–Jacobson（DJ）PSCs的模块化下转换涂层。通过调控DMF:IPA比例，IPA与DMF之间的氢键削弱了Pb2+-DMF配位，形成有序溶剂化环境，从而促进结晶过程中的同步成核、均匀空间分布和缺陷抑制，进而实现MAPbBr3纳米晶在PVC基质中的均匀嵌入。该薄膜的光致发光量子产率为58.77%，透光率为97.21%，并具有优异的抗紫外和抗湿气降解能力。将其简单安装于(BDA)MA4Pb5I16基（n = 5）器件的受光侧后，涂层使效率从19.17%提升至20.04%，位列DJ PSCs最高效率之一；同时在一个太阳光强照射2500 h后仍保持90.2%的效率，在紫外老化1200 h后仍保持90.5%。对大面积钙钛矿组件进行的户外测试证实，在不同辐照度下均可实现一致的电流增强，且不损失电压，从而在30天内实现约6%的持续能量产率增益。这项工作为在真实工况下提升二维钙钛矿光伏器件的效率与稳定性建立了一个有前景且非侵入式的平台。"
   },
   {
     "id": "af0bbd68ab34",
@@ -1981,6 +2041,37 @@
     "abstractZh": "金属卤化物钙钛矿因其优异性质，已成为用于光伏、发光二极管、光电探测器、激光器及光电子量子器件的多功能半导体平台。其性能的核心在于光生电荷载流子的演化，该演化跨越从飞秒到毫秒的非凡时间窗口。本文全面综述所有相关时间尺度上的电荷载流子动力学，首先从热载流子热化与冷却开始，随后涵盖激子形成、载流子输运、俘获以及辐射/非辐射复合过程。我们批判性地将这些动力学与3D、2D、1D和0D金属卤化物钙钛矿的维度、组分、电子结构、自旋-轨道耦合、形状工程、形貌及缺陷物理相关联。特别强调理解相似体系中所报道载流子寿命差异的起源，突出合成方案、实验条件和数据分析方法的作用。最后，讨论控制电荷载流子动力学及推进下一代钙钛矿光电子技术所面临的当前挑战、新兴机遇和未来方向。"
   },
   {
+    "id": "9f81cf452b56",
+    "category": "其他前沿",
+    "date": "2026-12-30",
+    "fetchedAt": "2027-01-01T10:19:33+08:00",
+    "journal": "ACS Energy Letters",
+    "issn": "2380-8195",
+    "impactFactor": 19.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "eth",
+        "name": "ETH Zurich（Norris/Kovalenko）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
+    "title": "Lessons Learned from Processing LLZO Solid-State Electrolytes",
+    "authors": "Kostiantyn V. Kravchyk, Huanyu Zhang, Maksym V. Kovalenko",
+    "abstract": "",
+    "tags": [],
+    "doi": "10.1021/acsenergylett.6c03096",
+    "url": "https://doi.org/10.1021/acsenergylett.6c03096",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "LLZO 固态电解质制备工艺的经验总结",
+    "abstractZh": ""
+  },
+  {
     "id": "b1e862886143",
     "category": "LED",
     "date": "2026-12-30",
@@ -1991,7 +2082,14 @@
     "ifEstimated": false,
     "quartile": "Q1",
     "isPreprint": false,
-    "groups": [],
+    "groups": [
+      {
+        "groupId": "snu",
+        "name": "首尔大学（李泰宇/Kwak）",
+        "region": "国际顶尖",
+        "role": "本组主导"
+      }
+    ],
     "title": "Microcavity-Engineered\nFull-Color Top-Emitting Quantum\nDot Light-Emitting Diodes via Electrophoretic Deposition",
     "authors": "Hansol Seo, Soojeong Yim, Hee Won Son, Ganghyun Park, Byong Jae Kim, Yisu Kim et al.",
     "abstract": "Abstract Color-specific microcavity design in full-color top-emitting quantum dot light-emitting diodes (QLEDs) benefits from subpixel-level thickness control in addition to lateral patterning. Here, we extend electrically addressed electrophoretic deposition (EPD) of ZnO electron transport layers (ETLs) from lateral patterning to local thickness tuning. Electrical addressing defines deposition sites, whereas deposition duration controls local ZnO thickness. Surface modification and aqueous process optimization enable uniform film formation. Simulation-guided ZnO thicknesses of approximately 65, 33, and 18 nm for red, green, and blue (RGB) devices, respectively, produce spectral narrowing relative to common-thickness controls and angle-dependent emission consistent with cavity simulations. Spatially confined ZnO ETLs suppress lateral conduction by approximately 5 orders of magnitude at 0.4 V μm–1 relative to a continuous ZnO layer. Sequential EPD of RGB quantum dot emissive layers enables multilayer full-color integration and selective electrical operation. This expanded processing functionality provides a solution-processable route to subpixel-specific microcavity engineering.",
@@ -2001,7 +2099,8 @@
     "doi": "10.1021/acs.nanolett.6c05296",
     "url": "https://doi.org/10.1021/acs.nanolett.6c05296",
     "sources": [
-      "crossref"
+      "crossref",
+      "openalex_group"
     ],
     "titleZh": "电泳沉积构筑微腔工程化全彩顶发射量子点发光二极管",
     "abstractZh": "摘要：在全彩顶发射量子点发光二极管（QLED）中，针对不同颜色的微腔设计除了横向图案化外，还受益于亚像素级厚度控制。本文中，我们将电寻址电泳沉积（EPD）制备ZnO电子传输层（ETL）从横向图案化拓展至局部厚度调控。电寻址限定沉积位点，而沉积时间控制局部ZnO厚度。表面改性和水相工艺优化实现了均匀成膜。经仿真指导，红、绿、蓝（RGB）器件的ZnO厚度分别约为65、33和18 nm，与等厚度对照相比可产生光谱窄化，并且角度依赖发光与腔模拟一致。相对于连续ZnO层，空间限域的ZnO ETL在0.4 V μm–1下将横向电导抑制约5个数量级。依次EPD沉积RGB量子点发光层可实现多层全彩集成和选择性电学驱动。这种扩展的加工功能为亚像素特异性微腔工程提供了一条可溶液加工的路径。"
@@ -2248,6 +2347,30 @@
     ],
     "titleZh": "基于热组装电极的高效稳定双面量子点发光二极管",
     "abstractZh": "双面量子点发光二极管（QLED）的制备依赖于互连电极的真空沉积，这限制了制造可扩展性并增加了生产成本。本文报道了一种基于低熔点合金（LMPA）的热组装策略，可在无需沉积互连电极的情况下制备双面 QLED。图案化 LMPA 电极通过掩膜辅助转移工艺制备，并与溶液加工器件堆叠热组装形成高效电接触。与传统蒸镀 Al 电极相比，基于 LMPA 的红光 QLED 表现出更高的外量子效率（EQE）25.51%、显著降低的漏电流以及延长的工作寿命。机理研究表明，自然形成的表面氧化层可抑制漏电流，而降低的电子注入势垒间接促进空穴注入，从而改善器件内的电荷平衡。此外，共享的 LMPA 电极实现了双面 QLED 的无真空制备，两侧可独立发射双色光且无光学串扰。总体而言，本工作开发了一种双面 QLED 的无真空制备策略，该策略也可能适用于其他溶液加工光电器件。"
+  },
+  {
+    "id": "bd60fd5131fe",
+    "category": "LED",
+    "date": "2026-12-29",
+    "fetchedAt": "2027-01-01T10:19:33+08:00",
+    "journal": "arXiv Preprint",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": true,
+    "groups": [],
+    "title": "Holistic Inverse Design of Metasurface-Integrated Light-Emitting Diodes Using a Differentiable Diffraction Matrix Method",
+    "authors": "Jinwoo Song, Chanhyung Park, Jeong Min Shin, Min Seok Jang",
+    "abstract": "Periodic corrugations in light-emitting diodes (LEDs) extract trapped light and shape its angular distribution. The emission depends on both the corrugation and the layer stack, but the two are usually designed sequentially because of the high computational cost. Here, a differentiable diffraction matrix method provides the gradient of angle-resolved light extraction efficiency with respect to all design parameters and thus enables holistic design, in which the corrugation and the layer stack are optimized together. Computing this gradient in two stages over groups of diffraction-coupled wavevectors keeps the memory of each parallel worker small. A small fictitious absorption added to the organic layers during optimization stabilizes convergence. A model organic LED optimized for forward emission extracts 16% more light within 15° of the normal than an optimized planar device. A second device, designed for directional emission with a one-dimensional freeform metasurface (metagrating), sends 19.0% of the light to the target side and 6.6% to the opposite side, mainly by extracting trapped light. Furthermore, holistic design outperforms a sequential design for 10 of 11 initial gratings. Treating the metasurface and layers as one system thus opens a practical route to LEDs with tailored emission.",
+    "tags": [],
+    "doi": "",
+    "url": "https://arxiv.org/abs/2612.46027v1",
+    "sources": [
+      "arxiv"
+    ],
+    "titleZh": "基于可微衍射矩阵方法的超表面集成发光二极管整体逆向设计",
+    "abstractZh": "发光二极管（LED）中的周期性波纹可提取被俘获的光并调控其角分布。发光特性同时取决于波纹结构与层堆叠，但由于计算成本高昂，二者通常被顺序设计。本文提出一种可微衍射矩阵方法，可给出角分辨光提取效率对所有设计参数的梯度，从而实现波纹与层堆叠协同优化的整体设计。通过对衍射耦合波矢分组、分两阶段计算该梯度，可使每个并行计算节点的内存占用保持在较低水平。在优化过程中向有机层引入少量虚拟吸收可稳定收敛。一个针对正向出光优化的模型有机 LED，其法线 15° 范围内的光提取量比优化后的平面器件高 16%。第二个器件采用一维自由曲面超表面（超光栅）实现定向出光，将 19.0% 的光送至目标侧、6.6% 送至对侧，主要通过提取被俘获的光实现。此外，在 11 种初始光栅中有 10 种，整体设计优于顺序设计。将超表面与各层视为一个整体系统，为定制出光特性的 LED 开辟了实用途径。"
   },
   {
     "id": "a552e9b69624",
@@ -13457,38 +13580,5 @@
     ],
     "titleZh": "基于新型蓝光发光化合物的微球激光发射",
     "abstractZh": "本研究结合具有高Q因子米氏共振的球形聚苯乙烯微谐振器与两种菲并咪唑衍生物掺杂剂（分别为深蓝光PI2PhDPO和天蓝光BSBDPA），研究了微激光器优异的激光性能。上述掺杂剂具有极高的量子产率、较低的非线性损耗（如减弱的单重态-三重态湮灭）以及高光稳定性。使用355 nm脉冲Nd:YAG激光泵浦不同微谐振器时，以BSBDPA为掺杂剂可获得激光阈值分布，其中位数为281 μJ cm−2，且激光线宽极窄（Q > 23 000）。另一方面，基于PI2PhDPO的微球表现出约97 μJ cm−2的最低中位激光阈值，并呈现深蓝光发射，其受仪器限制的Q因子大于约25 000。本文研究的微激光器凭借优异的增益特性和高Q光学腔，为实现由激光二极管泵浦的低阈值有机微激光器提供了有前景的平台。"
-  },
-  {
-    "id": "b1a6ee80733c",
-    "category": "其他前沿",
-    "date": "2026-07-04",
-    "fetchedAt": "2026-12-11T11:46:09+08:00",
-    "journal": "Nature Communications",
-    "issn": "2041-1723",
-    "impactFactor": 14.7,
-    "ifEstimated": false,
-    "quartile": "Q1",
-    "isPreprint": false,
-    "groups": [
-      {
-        "groupId": "snu",
-        "name": "首尔大学（李泰宇/Kwak）",
-        "region": "国际顶尖",
-        "role": "本组主导"
-      }
-    ],
-    "title": "Multiscale artificial spider web for comprehensive pressure sensing and human-machine interaction",
-    "authors": "Jing Jie Dai, Kwan‐Nyeong Kim, Guangzhong Xie, Dong-Su Choi, Shee Chia Lee, Eojin Yoon et al.",
-    "abstract": "Flexible pressure sensors are key components of Internet of Things systems for monitoring environmental and physiological signals, yet simultaneously achieving a high sensitivity, a fast response time, and a high mechanical durability remains challenging owing to the lack of sophisticated structural designs that balance sensing performance and robustness. Here, we demonstrate a multiscale artificial spider web (MASW) fabricated via copper-mesh-assisted electrospinning of biodegradable polylactic acid, forming a nanofiber network that efficiently transmits stress while enhancing mechanical stability. The resulting pressure sensor simultaneously shows a high sensitivity of 39.85 [kPa]-1, a fast response of 42 ms and high durability over 6000 loading cycles, enabling reliable and versatile neural-network-assisted real-time monitoring of multiple physiological signals, including pulse, breathing, and vocalization. Furthermore, leveraging precise joint movement signal acquisition, a human-machine interaction system was developed with potential applications in fine motor rehabilitation for Parkinson's disease, suggesting strong promise for sustainable healthcare and IoT systems.",
-    "tags": [
-      "Flexible"
-    ],
-    "doi": "10.1038/s41467-026-74200-y",
-    "url": "https://doi.org/10.1038/s41467-026-74200-y",
-    "sources": [
-      "openalex_backfill"
-    ],
-    "titleZh": "用于全方位压力传感与人机交互的多尺度人工蜘蛛网",
-    "abstractZh": "柔性压力传感器是物联网系统中用于监测环境和生理信号的关键组件，然而，由于缺乏能够兼顾传感性能与鲁棒性的精细结构设计，同时实现高灵敏度、快速响应时间和高机械耐久性仍具挑战性。在此，我们展示了一种多尺度人工蜘蛛网（MASW），其通过铜网辅助静电纺丝可生物降解聚乳酸制备而成，形成能够高效传递应力并增强机械稳定性的纳米纤维网络。所得压力传感器同时表现出39.85 kPa⁻¹的高灵敏度、42 ms的快速响应以及在超过6000次加载循环中的高耐久性，从而能够可靠且多用途地实现神经网络辅助的多种生理信号实时监测，包括脉搏、呼吸和发声。此外，借助精确的关节运动信号采集，我们开发了一种人机交互系统，其在帕金森病精细运动康复方面具有潜在应用，显示出在可持续医疗保健和物联网系统中的广阔前景。"
   }
 ]
