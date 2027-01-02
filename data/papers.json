@@ -99,6 +99,33 @@
     "abstractZh": "实验室中空气质量、温度和湿度的监测对于有效且可持续的环境评估至关重要。人工方法在通过电子设备呈现数据方面存在局限。本研究旨在设计并测试一套基于IoT的监测系统，采用NodeMCU ESP8266、MQ-135传感器、DHT11传感器、OLED显示屏和Blynk平台。系统开发遵循硬件开发生命周期（HDLC）方法，包括需求分析、设计、设备开发、集成、测试与评估。测试重点为传感器读数、OLED显示信息以及向Blynk的数据传输。温度读数范围为25.1至27.5 °C，Blynk显示湿度为54%、空气质量为65 ppm。这些结果为初步结果，因为空气质量值尚未与对比仪器进行验证。本研究的贡献在于将本地显示与基于互联网的监测应用集成用于实验室。该系统旨在显示传感器读数并将数据传输至监测平台。仍需进一步验证测量精度和数据传输稳定性，以实现全面的性能评估。"
   },
   {
+    "id": "ecf740ddae95",
+    "category": "太阳能电池",
+    "date": "2027-01-04",
+    "fetchedAt": "2027-01-02T10:20:23+08:00",
+    "journal": "Unknown Journal",
+    "issn": "",
+    "impactFactor": null,
+    "ifEstimated": false,
+    "quartile": "",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Computational Methods for Renewable Energy Systems: Solar Energy, Wind Energy, and Thermal Optimization",
+    "authors": "Shweta Gupta, Kavita Khatana Bhati, Jyoti Singh",
+    "abstract": "The increasing global demand for energy, the depletion of conventional fossil fuel resources, and the growing concerns associated with climate change have accelerated the transition towards renewable and sustainable energy technologies. Solar energy, wind energy, and advanced thermal energy systems have emerged as essential components of the global energy transition. However, improving the efficiency, reliability, economic feasibility, and long-term performance of these technologies requires sophisticated computational approaches capable of analysing complex physical phenomena, predicting system behaviour, and optimizing energy conversion processes. Numerical methods, mathematical modelling, computational fluid dynamics, artificial intelligence, and evolutionary optimization algorithms have therefore become indispensable tools in the design, development, and performance evaluation of modern renewable energy systems. The book Computational Methods for Renewable Energy Systems: Solar Energy, Wind Energy, and Thermal Optimization has been developed to provide a comprehensive understanding of the mathematical foundations, numerical techniques, computational modelling strategies, and optimization methodologies employed in renewable energy engineering. It emphasizes the integration of computational science with energy conversion technologies to address practical engineering challenges involving heat transfer, fluid flow, aerodynamic performance, photovoltaic characteristics, thermal storage, and energy-system optimization. The book introduces the theoretical principles of numerical simulation while demonstrating their relevance to the analysis and improvement of solar, wind, and thermal energy technologies. Particular attention is given to the application of finite difference, finite volume, and finite element methods, together with computational algorithms for solving coupled heat and mass transfer problems, numerical discretization, mesh generation, convergence assessment, sensitivity analysis, and uncertainty quantification. The first unit, Numerical Methods and Computational Modelling for Renewable Energy Systems, establishes the mathematical and computational foundations required for analysing renewable energy conversion processes. It introduces the mathematical formulation of energy systems and explains the application of finite difference, finite volume, and finite element methods to transient thermal modelling, fluid-flow simulation, and structural analysis. The unit further examines computational algorithms for coupled heat and mass transfer problems, numerical discretization, mesh generation, grid-independence studies, boundary conditions, convergence criteria, numerical stability, sensitivity analysis, and uncertainty quantification. These concepts provide the essential framework for developing reliable numerical models and interpreting computational results with appropriate accuracy. The second unit, Computational Modelling and Optimization of Solar Energy Systems, focuses on numerical simulation and performance optimization of photovoltaic and solar thermal technologies. It explores mathematical modelling of solar radiation, irradiance, and spectral distribution, followed by computational analysis of photovoltaic cells, modules, and arrays. Equivalent circuit models, parameter estimation techniques, perovskite solar cells, tandem configurations, and multijunction photovoltaic technologies are discussed in relation to their electrical and conversion characteristics. The unit also addresses partial shading analysis, maximum power point tracking algorithms, computational fluid dynamics of solar thermal collectors, photovoltaic–thermal systems, and concentrated solar power technologies. Furthermore, machine learning-based solar irradiance forecasting and photovoltaic performance prediction are introduced as advanced computational approaches for improving energy generation estimates and operational efficiency. The third unit, Computational Fluid Dynamics and Aerodynamic Optimization of Wind Energy Systems, examines the application of mathematical modelling and computational fluid dynamics to wind energy conversion. It presents the modelling of atmospheric wind flow, boundary-layer characteristics, wind turbine aerodynamics, and airfoil performance. Blade element momentum modelling is introduced for predicting aerodynamic efficiency and rotor performance, while horizontal-axis and vertical-axis wind turbine configurations are examined through numerical simulation. The unit also discusses turbulence modelling using Reynolds-Averaged Navier–Stokes (RANS), Large Eddy Simulation (LES), and hybrid computational approaches. Additional emphasis is placed on wind turbine wake modelling, aerodynamic interactions, structural and aeroelastic simulation of turbine blades, and computational optimization of blade geometry, pitch angle, and rotor speed. These approaches contribute to the development of efficient turbine configurations capable of operating under varying wind conditions. The fourth unit, Computational Thermodynamics and Heat Transfer Optimization, explores the numerical analysis of thermal processes that influence the performance of renewable energy conversion and storage technologies. It covers conduction, convection, and radiation heat transfer, including transient and multidimensional thermal modelling. Computational fluid dynamics is applied to turbulent flow and convective heat-transfer analysis, while conjugate heat transfer modelling is introduced to understand the interaction between solid structures and flowing fluids. The unit further examines numerical approaches for boiling, condensation, and two-phase thermal transport, together with the simulation of heat exchangers, microchannels, heat pipes, and thermal receivers. Numerical and evolutionary optimization algorithms are discussed for improving heat-transfer rates, minimizing thermal losses, and enhancing the overall thermal performance of energy systems. The fifth unit, Computational Modelling of Thermal Energy Storage Systems, addresses the mathematical and numerical techniques used to analyse and optimize advanced thermal energy storage technologies. It introduces sensible, latent, and thermochemical heat storage mechanisms, emphasizing their relevance to balancing energy supply and demand in renewable energy applications. Numerical simulation of phase change materials, melting–solidification processes, enthalpy-based modelling, and moving boundary problems are discussed to explain the complex thermal behaviour associated with phase transitions. The unit also examines packed-bed and thermochemical storage systems, multi-objective optimization of storage capacity and heat-transfer rates, and artificial intelligence-based prediction of thermal storage performance and degradation. These computational approaches support the development of efficient storage technologies for improving renewable energy utilization and system reliability. A significant feature of this book is its interdisciplinary approach, connecting numerical mathematics, computational thermodynamics, fluid mechanics, materials engineering, renewable energy technologies, and artificial intelligence. Rather than treating computational modelling as an isolated mathematical exercise, the book emphasizes its role in solving practical engineering problems. The integration of numerical simulation with machine learning and evolutionary optimization provides opportunities to investigate complex operating conditions, identify critical design parameters, evaluate alternative system configurations, and predict performance under changing environmental conditions. Such computational capabilities are increasingly important for developing intelligent, efficient, and sustainable energy infrastructure.",
+    "tags": [
+      "Perovskite Solar",
+      "Tandem"
+    ],
+    "doi": "10.59646/931",
+    "url": "https://doi.org/10.59646/931",
+    "sources": [
+      "openalex_domain"
+    ],
+    "titleZh": "可再生能源系统的计算方法：太阳能、风能与热优化",
+    "abstractZh": "全球能源需求的不断增长、传统化石燃料资源的枯竭以及与气候变化相关的日益担忧，加速了向可再生和可持续能源技术的转型。太阳能、风能和先进热能系统已成为全球能源转型的重要组成部分。然而，提高这些技术的效率、可靠性、经济可行性和长期性能，需要能够分析复杂物理现象、预测系统行为并优化能量转换过程的先进计算方法。因此，数值方法、数学建模、计算流体动力学、人工智能和进化优化算法已成为现代可再生能源系统设计、开发和性能评估中不可或缺的工具。《可再生能源系统的计算方法：太阳能、风能与热优化》一书旨在全面阐释可再生能源工程中所采用的数学基础、数值技术、计算建模策略和优化方法。该书强调计算科学与能量转换技术的融合，以解决涉及传热、流体流动、气动性能、光伏特性、储热和能源系统优化的实际工程挑战。本书介绍数值模拟的理论原理，同时展示其与太阳能、风能和热能技术分析及改进的相关性。书中特别关注有限差分法、有限体积法和有限元法的应用，以及用于求解耦合传热传质问题的计算算法、数值离散、网格生成、收敛性评估、灵敏度分析和不确定性量化。第一单元“可再生能源系统的数值方法与计算建模”建立了分析可再生能源转换过程所需的数学与计算基础。该单元介绍能源系统的数学表述，并解释有限差分法、有限体积法以及"
+  },
+  {
     "id": "8822480dbbe5",
     "category": "太阳能电池",
     "date": "2027-01-01",
@@ -741,6 +768,32 @@
     ],
     "titleZh": "埋底界面重构调控应变演化以实现高填充因子钙钛矿太阳能电池",
     "abstractZh": "FAPbI3薄膜中的残余应变会诱导晶格畸变，并加速α相向δ相的转变，从而限制钙钛矿太阳能电池的效率与运行稳定性。"
+  },
+  {
+    "id": "1723cf6b2471",
+    "category": "太阳能电池",
+    "date": "2027-01-01",
+    "fetchedAt": "2027-01-02T10:20:23+08:00",
+    "journal": "Nano Letters",
+    "issn": "1530-6984",
+    "impactFactor": 9.5,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "A Hybrid Photovoltaic–Hydrovoltaic\nCell with\nSynergistic and Complementary Power Generation",
+    "authors": "Yang Li, Shouwei Gao, Xuezhi Qin, Yijun Zeng, Wanghuai Xu, Yawei Feng et al.",
+    "abstract": "Abstract Harvesting renewable energy from solar holds immense potential for facilitating fossil fuel phaseout and enabling the transition to a sustainable power sector. Despite notable progress, solar photovoltaics still suffer from unfavorable heat accumulation-induced performance degradation and inherent output intermittency. Here, we develop a properly stacked hybrid photovoltaic–hydrovoltaic (PV–HV) cell that operates in a complementary and synergistic manner, showcasing an average power increment of approximately 11.6% as compared with that of single solar cell. This rational stacking configuration allows for a more appropriate operating temperature that not exceeds 42 °C for mounted solar cell, owing to the byproduct of “cooling effect” brought by the bottom hydrovoltaic cell during water evaporation. We envision that our hybrid tandem PV–HV cell not only shows excellent capability in maximally harvesting solar energy but also provides a paradigm shift in seamless integration of hybrid cells that achieves mutual reinforcement for both generator units.",
+    "tags": [
+      "Tandem"
+    ],
+    "doi": "10.1021/acs.nanolett.6c05667",
+    "url": "https://doi.org/10.1021/acs.nanolett.6c05667",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "一种具有协同互补发电能力的混合光伏–水伏电池",
+    "abstractZh": "摘要：从太阳能中收集可再生能源在促进化石燃料逐步淘汰和实现向可持续电力部门转型方面具有巨大潜力。尽管已取得显著进展，太阳能光伏仍受制于不利的热量积累引起的性能退化以及固有的输出间歇性。在此，我们开发了一种适当堆叠的混合光伏–水伏（PV–HV）电池，其以互补和协同的方式运行，与单个太阳能电池相比，平均功率提升约11.6%。这种合理的堆叠配置使安装的太阳能电池能够保持更合适的工作温度，不超过42 °C，这归因于底部水伏电池在水蒸发过程中产生的“冷却效应”副产品。我们设想，我们的混合叠层PV–HV电池不仅在最大化收集太阳能方面表现出优异能力，还为混合电池的无缝集成提供了范式转变，实现两个发电单元的相互增强。"
   },
   {
     "id": "5af3d5dc0850",
@@ -1878,6 +1931,89 @@
     "abstractZh": "一个统一的扩散–解离模型揭示了畴尺寸和激子寿命如何决定高效电荷产生所需的驱动力。更小的畴和更长寿命的激子能够在降低的 LE–CT 偏移下实现高效产生。"
   },
   {
+    "id": "2d8ac880b7d1",
+    "category": "其他前沿",
+    "date": "2026-12-31",
+    "fetchedAt": "2027-01-02T10:20:23+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [
+      {
+        "groupId": "fzu",
+        "name": "福州大学（李福山）",
+        "region": "国内顶尖",
+        "role": "合作参与"
+      }
+    ],
+    "title": "High‐Efficiency Circularly Polarized Quantum‐Dot LEDs Enabled by Chiral Perovskite Spin Filtering and Langmuir‐Blodgett‐Patterned Recombination Control",
+    "authors": "JiaQi Gao, Tianyong Guan, Chao Zhong, Xingke Zheng, Sheng Xu, Enguo Chen et al.",
+    "abstract": "Electrically driven circularly polarized light sources are promising for filter‐free polarized displays and near‐eye imaging. However, room‐temperature spin‐polarized light‐emitting diodes still struggle to combine efficient spin‐selective carrier transport with high electroluminescence efficiency, especially when low‐dimensional chiral metal halide perovskites are integrated into quantum‐dot (QD) light‐emitting diodes. Here, we present a region‐selective spin‐polarized QD light‐emitting diode architecture combining an R/S‐ (MBA) 2 PbI 4 chiral interlayer with a Langmuir‐Blodgett transfer‐printing patterned QD emissive layer. The R/S ‐(MBA) 2 PbI 4 layer (MBA + = α‐methylbenzylammonium) provides handedness‐dependent spin‐selective transport, while the patterned wide‐bandgap QD bank suppresses parasitic current through surrounding non‐emissive regions and directs carrier flow toward the red QD emissive regions. The optimized device achieves a turn‐on voltage of 2.2 V, a maximum luminance of 155 702 cd m − 2, and a peak external quantum efficiency (EQE) of 22.5%. At 6 V, the R‐ and S‐ configured devices exhibit circularly polarized electroluminescence (CP‐EL) of opposite handedness, with dissymmetry factors (g CP‐EL) of +2.97 × 10 − 2 and −3.79 × 10 − 2, respectively. This work demonstrates that integrating chiral spin‐selective transport with spatial current‐path regulation in the QD emissive layer provides a device‐level strategy for improving carrier utilization while retaining handedness‐dependent circularly polarized electroluminescence.",
+    "tags": [],
+    "doi": "10.1002/adfm.80390",
+    "url": "https://doi.org/10.1002/adfm.80390",
+    "sources": [
+      "openalex_group"
+    ],
+    "titleZh": "手性钙钛矿自旋过滤与Langmuir–Blodgett图案化复合调控实现的高效圆偏振量子点LED",
+    "abstractZh": "电驱动圆偏振光源在无滤光片偏振显示和近眼成像方面具有应用前景。然而，室温自旋偏振发光二极管仍难以将高效的自旋选择性载流子传输与高电致发光效率相结合，尤其是在将低维手性金属卤化物钙钛矿集成到量子点（QD）发光二极管中时。本文提出了一种区域选择性自旋偏振QD发光二极管架构，将R/S-(MBA)2PbI4手性中间层与Langmuir–Blodgett转移印刷图案化QD发光层相结合。R/S-(MBA)2PbI4层（MBA+ = α-甲基苄基铵）提供手性依赖的自旋选择性传输，而图案化宽带隙QD围坝可抑制流经周围非发光区域的寄生电流，并引导载流子流向红色QD发光区域。优化后的器件实现了2.2 V的开启电压、155 702 cd m−2的最大亮度和22.5%的峰值外量子效率（EQE）。在6 V下，R构型和S构型器件表现出相反手性的圆偏振电致发光（CP-EL），其不对称因子（g CP-EL）分别为+2.97 × 10−2和−3.79 × 10−2。本工作表明，将手性自旋选择性传输与QD发光层中的空间电流路径调控相结合，提供了一种在保持手性依赖圆偏振电致发光的同时提高载流子利用率的器件级策略。"
+  },
+  {
+    "id": "d28c7c87602b",
+    "category": "太阳能电池",
+    "date": "2026-12-31",
+    "fetchedAt": "2027-01-02T10:20:23+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Harnessing the Piezo‐Phototronic Effects in Perovskites for High‐Performance Optoelectronic Devices",
+    "authors": "Rimsha Raees, Tuan Sang Tran, Muhammad Tamoor Ansar, Munkhbayar Batmunkh, Peter Woodfield, Van Thanh Dau et al.",
+    "abstract": "ABSTRACT Perovskite materials have attracted considerable attention in optoelectronic devices owing to their strong light absorption, tunable bandgaps, structural flexibility, and outstanding charge‐transport properties. These characteristics make them promising candidates for photodetectors, solar cells, and light‐emitting diodes. However, device performance can be limited by charge‐carrier recombination, interfacial defects, material instability, and inefficient carrier transport, highlighting the need for effective strategies to enhance device efficiency, stability, and overall performance. The piezo‐phototronic effect (PPE), involving the coupling of mechanical deformation, photoexcitation, and electronic processes through piezoelectric and piezoresistive mechanisms, offers a promising approach to modulating and enhancing the performance of perovskite‐based optoelectronic devices. Herein, we review the fundamental aspects of perovskite materials and their optoelectronic applications, with particular emphasis on the mechanisms underlying PPE and the role of strain engineering in modulating device performance. This work distinguishes piezoelectric polarization originating in perovskites from that induced by auxiliary piezoelectric materials (e.g., ZnO and GaN), electrically poled ferroelectric polarization (e.g., in P(VDF‐TrFE)‐based systems), and strain‐induced electronic‐structure changes associated with piezoresistive effects. Recent advances in perovskite‐based optoelectronic devices are critically evaluated, focusing on piezoelectric‐ and piezoresistive‐mediated modulation, charge carrier dynamics, device performance, reproducibility, and operational stability.",
+    "tags": [
+      "Stability"
+    ],
+    "doi": "10.1002/adfm.80212",
+    "url": "https://doi.org/10.1002/adfm.80212",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "利用钙钛矿中的压电光电子效应实现高性能光电器件",
+    "abstractZh": "摘要：钙钛矿材料因其强光吸收、可调带隙、结构柔性和优异的电荷传输特性，在光电器件中受到广泛关注。这些特性使其成为光电探测器、太阳能电池和发光二极管的有前景候选材料。然而，器件性能可能受限于载流子复合、界面缺陷、材料不稳定性以及载流子传输效率低下，这凸显了需要有效策略来提升器件效率、稳定性和整体性能。压电光电子效应（PPE）通过压电和压阻机制将机械形变、光激发和电子过程耦合起来，为调控和提升钙钛矿基光电器件性能提供了一种有前景的方法。本文综述了钙钛矿材料的基础特性及其光电子应用，重点讨论了PPE的内在机制以及应变工程在调控器件性能中的作用。本工作将源于钙钛矿的压电极化与以下机制区分开来：由辅助压电材料（如ZnO和GaN）诱导的压电极化、经电学极化的铁电极化（如P(VDF-TrFE)基体系），以及与压阻效应相关的应变诱导电子结构变化。对钙钛矿基光电器件的最新进展进行了批判性评估，重点关注压电和压阻介导的调控、载流子动力学、器件性能、可重复性和工作稳定性。"
+  },
+  {
+    "id": "b79df3deedf1",
+    "category": "LED",
+    "date": "2026-12-31",
+    "fetchedAt": "2027-01-02T10:20:23+08:00",
+    "journal": "Advanced Functional Materials",
+    "issn": "1616-301X",
+    "impactFactor": 18.6,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Low‐Temperature In Situ Cross‐Linked Scaffolds for Efficient and Durable Flexible Sky‐Blue Perovskite LEDs",
+    "authors": "Song Zheng, Zhibin Wang, Hailiang Huang, Xin Zhou, Zhehong Zhou, Longqi Lin et al.",
+    "abstract": "ABSTRACT Flexible perovskite light‐emitting diodes (f‐PeLEDs) hold great promise for future displays, but their performance and durability are limited by defect‐related non‐radiative losses and the mechanical fragility of polycrystalline films. To address these challenges, we report a reinforced sky‐blue perovskite film incorporating a low‐temperature in situ cross‐linked scaffold, engineered using trimethylolpropane triacrylate (TMTA) and the initiator 2,2′‐azobis(2‐methylpropionitrile) (AIBN). The carbonyl groups of TMTA coordinate with Pb‐related sites, increasing the Br‐vacancy formation energy and suppressing antisite‐derived trap states. Concurrently, AIBN‐triggered polymerization converts TMTA into a three‐dimensional interpenetrating cross‐linked network that reorganizes precursor assemblies and improves spatial emission uniformity. This synergistic effect effectively suppresses non‐radiative recombination, ensures stable sky‐blue emission under thermal stress, and provides exceptional resistance to bending‑induced damage. The resulting f‐PeLEDs achieve a high wall‐plug efficiency of 22.7% and outstanding bending durability, maintaining 90% of their initial external quantum efficiency after 2000 cycles. This work provides a scaffold‐engineering strategy that simultaneously addresses the optoelectronic and mechanical limitations of blue f‐PeLEDs.",
+    "tags": [
+      "Flexible"
+    ],
+    "doi": "10.1002/adfm.80638",
+    "url": "https://doi.org/10.1002/adfm.80638",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "用于高效耐久柔性天蓝光钙钛矿LED的低温原位交联支架",
+    "abstractZh": "摘要：柔性钙钛矿发光二极管（f‐PeLEDs）在未来显示领域具有广阔前景，但其性能与耐久性受限于缺陷相关非辐射损失以及多晶薄膜的机械脆性。为应对这些挑战，我们报道了一种引入低温原位交联支架的增强型天蓝光钙钛矿薄膜，该支架采用三羟甲基丙烷三丙烯酸酯（TMTA）和引发剂2,2′‐偶氮二(2‐甲基丙腈)（AIBN）构建。TMTA的羰基与Pb相关位点配位，提高了Br空位形成能并抑制了反位缺陷衍生陷阱态。同时，AIBN触发的聚合将TMTA转化为三维互穿交联网络，该网络可重组前驱体组装体并改善空间发光均匀性。这种协同效应有效抑制了非辐射复合，确保天蓝光发射在热应力下保持稳定，并赋予薄膜优异的抗弯曲诱导损伤能力。所得f‐PeLEDs实现了高达22.7%的电光转换效率以及优异的弯曲耐久性，在2000次循环后仍保持初始外量子效率的90%。本工作提供了一种支架工程策略，可同时解决蓝光f‐PeLEDs的光电和机械限制。"
+  },
+  {
     "id": "728e1bb4c3ec",
     "category": "LED",
     "date": "2026-12-31",
@@ -1910,6 +2046,33 @@
     ],
     "titleZh": "采用p型掺杂空穴注入层提高倒置顶发射量子点发光二极管的效率与工作稳定性",
     "abstractZh": "空穴注入不足仍是倒置顶发射量子点发光二极管（QLED）面临的关键挑战，会导致发光层中严重的电荷失衡。尽管在透明顶电极下方引入传统空穴注入层（HIL）已被广泛研究，但高效且平衡的空穴供给尚未完全实现。本文研究了一种基于CdSe/Cd1−xZnxSe/ZnSe1−ySy量子点的倒置顶发射QLED，其采用基于4,4′,4″-三(N-咔唑基)三苯胺（TcTa）并掺杂2-(7-二氰基亚甲基-1,3,4,5,6,8,9,10-八氟-7H-芘-2-亚基)-丙二腈（NDP-9）的p型掺杂空穴注入层（HIL），以替代传统的三氧化钼（MoO3）HIL。通过优化NDP-9掺杂浓度，该QLED表现出降低的驱动电压和提升的效率。NDP-9掺杂TcTa HIL的功函数和空穴电导率提高，从而改善了空穴注入和电荷平衡。值得注意的是，采用50% NDP-9掺杂TcTa HIL的器件在1,000 cd/m2下实现了3.0 V的驱动电压和24.51 ± 0.06%的最大外量子效率，而基于MoO3的器件分别为5.0 V和10.50 ± 1.54%，同时工作寿命提高了约195倍。这些结果表明，p型掺杂有机HIL能够有效缓解电荷失衡，为高效、稳定的倒置顶发射QLED铺平了道路。"
+  },
+  {
+    "id": "0845668f8958",
+    "category": "太阳能电池",
+    "date": "2026-12-30",
+    "fetchedAt": "2027-01-02T10:20:23+08:00",
+    "journal": "Advanced Materials",
+    "issn": "0935-9648",
+    "impactFactor": 27.4,
+    "ifEstimated": false,
+    "quartile": "Q1",
+    "isPreprint": false,
+    "groups": [],
+    "title": "Electrically Driven Ionic Redistribution Stabilizes Perovskite/Silicon Tandems",
+    "authors": "Mengmeng Chu, Wenbin Yuan, Xiangyu Mi, Hyejeong Jin, Xiaowei Li, Qiqi Zhou et al.",
+    "abstract": "ABSTRACT Monolithic perovskite/silicon tandem solar cells (TSCs) are promising candidates for next‐generation photovoltaics, yet their practical deployment is limited by operational instability arising from ion migration under illumination and thermal stress. Here, an electrically driven defect reconfiguration strategy is developed to actively stabilize high‐efficiency TSCs by regulating ionic redistribution at buried interfaces. A certified power conversion efficiency (PCE) of 33.35% is achieved. Systematic degradation studies performed between 50 and 85°C reveal a two‐stage degradation pathway, consisting of reversible ionic redistribution followed by irreversible structural and chemical degradation. Correlative TEM‐EDS, XRD, XPS, AFM, SEM, and spatial PL/TRPL analyses demonstrate that interfacial halide accumulation and Pb‐rich reconstruction accelerate non radiative recombination, decreasing the average carrier lifetime from 84.28 to 67.86 ns. Applying a 100 kHz, 2 V square wave alternating current bias redistributes accumulated ions toward electrochemical equilibrium, reconstructs the interfacial electric field, and restores degraded devices to 97% of their initial efficiency within 10 min, while increasing the carrier lifetime to 77.35 ns and maintaining 91%–99% performance over repeated degradation and recovery cycles. This work establishes electrically driven ionic defect reconfiguration as an effective strategy for actively stabilizing perovskite/silicon tandem photovoltaics and provides a practical route toward reliable, high‐efficiency tandem solar cells.",
+    "tags": [
+      "Tandem",
+      "Stability"
+    ],
+    "doi": "10.1002/adma.76343",
+    "url": "https://doi.org/10.1002/adma.76343",
+    "sources": [
+      "crossref"
+    ],
+    "titleZh": "电驱动离子再分布稳定钙钛矿/硅叠层太阳能电池",
+    "abstractZh": "摘要：单片钙钛矿/硅叠层太阳能电池（TSC）是下一代光伏技术的有前景候选者，但其实际部署受限于光照和热应力下离子迁移引起的运行不稳定性。本文开发了一种电驱动缺陷重构策略，通过调控埋底界面处的离子再分布来主动稳定高效TSC，并实现了33.35%的认证功率转换效率（PCE）。在50至85°C范围内开展的系统退化研究表明，其退化路径分为两个阶段：可逆的离子再分布，随后是不可逆的结构与化学退化。关联TEM-EDS、XRD、XPS、AFM、SEM以及空间PL/TRPL分析表明，界面卤素积累和富Pb重构会加速非辐射复合，使平均载流子寿命从84.28 ns降至67.86 ns。施加100 kHz、2 V方波交流偏压可使积累的离子再分布并趋向电化学平衡，重构界面电场，并在10 min内使退化器件恢复至初始效率的97%，同时将载流子寿命提高至77.35 ns，并在反复退化与恢复循环中保持91%–99%的性能。这项工作确立了电驱动离子缺陷重构作为主动稳定钙钛矿/硅叠层光伏的有效策略，并为实现可靠、高效的叠层太阳能电池提供了实用途径。"
   },
   {
     "id": "7b0ca1f07666",

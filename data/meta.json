@@ -1,19 +1,19 @@
 {
-  "lastFetchDate": "2027-01-01",
-  "lastUpdated": "2027-01-01 10:19 (UTC+8)",
-  "totalPapers": 461,
-  "lastAddedCount": 4,
-  "journalCount": 122,
+  "lastFetchDate": "2027-01-02",
+  "lastUpdated": "2027-01-02 10:20 (UTC+8)",
+  "totalPapers": 467,
+  "lastAddedCount": 6,
+  "journalCount": 123,
   "categoryCounts": {
-    "太阳能电池": 186,
+    "太阳能电池": 190,
     "OLED": 40,
-    "其他前沿": 170,
+    "其他前沿": 171,
     "QLED": 25,
-    "LED": 40
+    "LED": 41
   },
   "groupCounts": {
     "henu": 10,
-    "fzu": 17,
+    "fzu": 18,
     "skku": 5,
     "eth": 47,
     "snu": 20,
